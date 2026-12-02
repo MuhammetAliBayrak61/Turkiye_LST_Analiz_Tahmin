@@ -1,0 +1,6 @@
+{
+  "source": "Measured archived/frozen-model evaluations only",
+  "matplotlib": "3.10.8",
+  "pandas": "2.2.3",
+  "training": false
+}

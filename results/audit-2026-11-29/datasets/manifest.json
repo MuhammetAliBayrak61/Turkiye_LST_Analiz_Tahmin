@@ -1,0 +1,91 @@
+{
+  "time": "2026-11-29T17:30:32.599455+00:00",
+  "data": [
+    {
+      "source_file": "data/modis.csv",
+      "sha256": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf",
+      "rows": 3171,
+      "cities": 3,
+      "first_date": "2003-01-01",
+      "last_date": "2025-12-27",
+      "valid_lst": 2558,
+      "missing_lst": 613
+    },
+    {
+      "source_file": "data/modis-multi.csv",
+      "sha256": "75480d435c13a358518183b39fafdf96dfb4080074cd729bbb307e12c2aa595d",
+      "rows": 1101,
+      "cities": 3,
+      "first_date": "2018-01-01",
+      "last_date": "2025-12-27",
+      "valid_lst": 905,
+      "missing_lst": 196
+    },
+    {
+      "source_file": "data/province-modis.csv",
+      "sha256": "41543010cb4f8648b23a7bb6431950003c4646f7f9ff643193761c1abe9864b6",
+      "rows": 27624,
+      "cities": 81,
+      "first_date": "2018-01-01",
+      "last_date": "2025-12-27",
+      "valid_lst": 27098,
+      "missing_lst": 526
+    },
+    {
+      "source_file": "results/audit-2026-11-29/incoming/province-modis-2026-11-17.csv",
+      "sha256": "03d4e5d35851452b9e975a01fe6625e8109a3b7e7cc24fc5a9754855fdbd5a30",
+      "rows": 30945,
+      "cities": 81,
+      "first_date": "2018-01-01",
+      "last_date": "2026-11-17",
+      "valid_lst": 30343,
+      "missing_lst": 602
+    }
+  ],
+  "spatial_experiments": 30,
+  "split_checks": "city/year holdout and inner site groups disjoint",
+  "benchmark_output_pairs_verified": 9,
+  "benchmark_timing_rerun": false,
+  "training_performed": false,
+  "files": {
+    "data/spatial-İstanbul.csv": "7bf92ae0829f3de5225eba9c65fa34fe8794e96bc842076b758dd6dd18021877",
+    "data/spatial-Erzurum.csv": "b09cb048f1f9824a305fe8443f16554bafc7d40e76afa680d13f8bc8a6eaea0d",
+    "data/spatial-Antalya.csv": "8733aa30062f87b53071e8e0e22185104f3515c8a08172aad419c7f9c235722c",
+    "data/provinces.geojson": "c88abb42790eabf40e82aaff9c66e5bf038caf36cb62c1eecc92cfc1ba586110",
+    "data/summer.csv": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911",
+    "data/modis-multi.csv": "75480d435c13a358518183b39fafdf96dfb4080074cd729bbb307e12c2aa595d",
+    "data/province-modis.csv": "41543010cb4f8648b23a7bb6431950003c4646f7f9ff643193761c1abe9864b6",
+    "data/modis.csv": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf",
+    "results/revision/spatial-blocked/İstanbul-A-XGBoost.joblib": "4693f13f95a543b1ec124df1ee746db2bd35458a6e80275540b01ac7a6883769",
+    "results/revision/spatial-blocked/Antalya-A-XGBoost.joblib": "549e8a18c710f933a0ecb5c52ff6c6d538c6069b17b2080c8b7e1b2dfb08623e",
+    "results/revision/spatial-blocked/Antalya-B-XGBoost.joblib": "8860bec81157472fc177a33646d881da799c136db1db4cdbbf8b40780558ab08",
+    "results/revision/spatial-blocked/Erzurum-B-LinearRegression.joblib": "fb37a38141297a78df6825b6490ff4c1626401e154dfa696da19a7c88d557da3",
+    "results/revision/spatial-blocked/Antalya-B-LinearRegression.joblib": "5d446bdc3c20f39cbb76bd46e1ec7048bcf51b5b11f5c883b0e6917917088657",
+    "results/revision/spatial-blocked/İstanbul-A-Ridge.joblib": "523cecbb15041f53c73732c063c5fe0beb320d61cd9dcb1769b85de4d60c67c5",
+    "results/revision/spatial-blocked/İstanbul-B-Ridge.joblib": "c4f534920f25fa050406960d762096b4478dcd7f0ab7af788f7b3d3b1300eda6",
+    "results/revision/spatial-blocked/Antalya-B-RandomForest.joblib": "05a51414337f44c92c19efa4a3b37109f542bd35e9a1348661318b40e1f3fa33",
+    "results/revision/spatial-blocked/İstanbul-B-RandomForest.joblib": "fb56aa3f28a747f9b6868ae8fea636b8555e2a570577987523e21ec61edf3e7c",
+    "results/revision/spatial-blocked/Antalya-A-LinearRegression.joblib": "7f93ca56dd8261cf0ca8ebdd25934c8c3981149f1204969fb0c4a7965b551ac7",
+    "results/revision/spatial-blocked/Antalya-A-Ridge.joblib": "db840bbcb75727c2b38e17a04e22b36e4934539eaeecbdd8c151e3f7f15f4f97",
+    "results/revision/spatial-blocked/Erzurum-B-RandomForest.joblib": "463bc9bcc3eb9a1875406ee5e702986744b43ba254b32e03d3039db34a1769f7",
+    "results/revision/spatial-blocked/İstanbul-A-RandomForest.joblib": "29403f84a5f7504adf34614f3db533c4fd0136d5828c3b12934fb1ee19c41259",
+    "results/revision/spatial-blocked/İstanbul-A-LinearRegression.joblib": "c162035f7b567ba4d132c42fd0c8323b80b59e20a0156bbb88251fadd7defc6e",
+    "results/revision/spatial-blocked/Erzurum-A-RandomForest.joblib": "30c1cb5e93fd4378166010f4de4833686fd85fc0fbe982e224161dcbf5ee1c81",
+    "results/revision/spatial-blocked/Erzurum-A-LinearRegression.joblib": "89bd080c0644f08e2fcf3fbef33b5f1f646d54ea21bf9002069743e2f057fc8f",
+    "results/revision/spatial-blocked/Antalya-A-RandomForest.joblib": "55a15705df1c5584e5ea2888a6f954f051929847839991545bf1d7f54cc0727a",
+    "results/revision/spatial-blocked/İstanbul-B-LinearRegression.joblib": "1e2c7a7f0d152f0ab2579492c5c5da19fe4f90f22339bcde830f4de8d82aee2b",
+    "results/revision/spatial-blocked/Antalya-B-Ridge.joblib": "acf1b0ca0e8d18ffcd83a60d38064c465e59f04d89d1b3e10ac5a2d181def89b",
+    "results/revision/spatial-blocked/Erzurum-B-XGBoost.joblib": "d39fb1d1a070512170af17620e89431359c0c60bf73b0af93e696eacae01df68",
+    "results/revision/spatial-blocked/Erzurum-A-Ridge.joblib": "d3417deff9249ee6d790d98067fefc4e3321309ff217281df4f6ff644e830962",
+    "results/revision/spatial-blocked/İstanbul-B-XGBoost.joblib": "5418670fbcc4a9e92cb6f851efbe3d84929b967d4ab7846574bd8848251976d7",
+    "results/revision/spatial-blocked/Erzurum-B-Ridge.joblib": "4a2669e4d8cf38af6154d0954e7386ab188eefa4a11fdb10e5ac8a703eb9ef97",
+    "results/revision/spatial-blocked/Erzurum-A-XGBoost.joblib": "08f281b7366aefba612d8b4f08a7d12785c264d093ee4f906e83e6134b86e01d",
+    "results/revision/benchmark-real/source.json": "e2045f851f2a5f812b0fa778076d3d18028c0e4207dac61555295bac9747e900",
+    "results/revision/benchmark-real/environment.json": "b85ae1bf0a2a4284bae359e0aa2fb3555ca249aedc6a35d7298e357c4651b3ae"
+  },
+  "limitations": [
+    "Historical raw satellite bytes are not all preserved; existing processed-file hashes are not proof of raw provenance.",
+    "Blocked results are retrospective analysis of the same test period, not a fresh confirmation set.",
+    "Historical benchmark omitted exact Java/Spark and physical RAM/CPU information; do not infer them from this machine."
+  ]
+}

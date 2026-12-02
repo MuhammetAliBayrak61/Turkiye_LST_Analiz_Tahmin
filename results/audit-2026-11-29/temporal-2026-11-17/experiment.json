@@ -1,0 +1,50 @@
+{
+  "created_at": "2026-11-29T17:26:02.531680+00:00",
+  "data_sha256": "03d4e5d35851452b9e975a01fe6625e8109a3b7e7cc24fc5a9754855fdbd5a30",
+  "start": "2026-01-01",
+  "last_observed": "2026-11-17",
+  "description": "Frozen models; targets after training-data cutoff; model creation timestamp is distinct from training-data period; no retraining",
+  "models": [
+    {
+      "model": "LSTM",
+      "rows": 12980,
+      "load_seconds": 0.8714002770000207,
+      "cold_prediction_seconds": 0.44150066600013815,
+      "warm_prediction_seconds": 0.0764620229999764,
+      "model_version": "a2b118b700d65c7355f0ad4b72110412e4fbd35bec1f43199d550416ec56fbc7",
+      "training_end_year": 2022,
+      "trained_at": "2026-11-22T11:21:10.343644+00:00"
+    },
+    {
+      "model": "XGBoost",
+      "rows": 12980,
+      "load_seconds": 0.006581487000175912,
+      "cold_prediction_seconds": 0.005820225999968898,
+      "warm_prediction_seconds": 0.005651232999980493,
+      "model_version": "3dbea3c085c552255453fd5c689989cb09089c6ca1347648d3baceeac686b4e4",
+      "training_end_year": 2022,
+      "trained_at": "2026-11-22T11:21:06.015234+00:00"
+    }
+  ],
+  "rows": 25960,
+  "cohorts": {
+    "common_three": {
+      "rows": 21468,
+      "first_target": "2026-01-01",
+      "last_target": "2026-06-26"
+    },
+    "paired_models": {
+      "rows": 25960,
+      "first_target": "2026-01-01",
+      "last_target": "2026-11-17"
+    },
+    "without_naive": {
+      "rows": 11648,
+      "first_target": "2026-01-09",
+      "last_target": "2026-11-17"
+    }
+  },
+  "legacy_contract": "backtest.csv and scores.csv contain common_three only",
+  "timing": "dates are MODIS composite starts; h means 1–4 composites, nominal 8–32 days; the last annual interval is shorter; inputs become available only after their composite ends, plus provider latency",
+  "limitation": "Retrospective evaluation, not evidence of a real-time historical deployment. No multiple-comparison correction. Short records give few independent time blocks."
+}

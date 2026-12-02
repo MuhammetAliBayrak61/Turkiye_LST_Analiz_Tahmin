@@ -1,0 +1,19 @@
+test_atomic_json_rejects_nan_without_replacing (test_integrity.IntegrityTests.test_atomic_json_rejects_nan_without_replacing) ... ok
+test_bad_preprocessing_width_rejected (test_integrity.IntegrityTests.test_bad_preprocessing_width_rejected) ... ok
+test_bad_quality_rejected (test_integrity.IntegrityTests.test_bad_quality_rejected) ... ok
+test_database_failure_preserves_previous_pointer_and_snapshot (test_integrity.IntegrityTests.test_database_failure_preserves_previous_pointer_and_snapshot) ... ok
+test_duplicate_date_rejected (test_integrity.IntegrityTests.test_duplicate_date_rejected) ... ok
+test_invalid_json_rejected (test_integrity.IntegrityTests.test_invalid_json_rejected) ... ok
+test_invalid_period_and_unsorted_rejected (test_integrity.IntegrityTests.test_invalid_period_and_unsorted_rejected) ... ok
+test_missing_manifest_rejected (test_integrity.IntegrityTests.test_missing_manifest_rejected) ... ok
+test_missing_period_preserved (test_integrity.IntegrityTests.test_missing_period_preserved) ... ok
+test_missing_weights_rejected (test_integrity.IntegrityTests.test_missing_weights_rejected) ... ok
+test_new_2026_data_and_last_valid_origin (test_integrity.IntegrityTests.test_new_2026_data_and_last_valid_origin) ... ok
+test_offline_html_hash_required_before_activation (test_integrity.IntegrityTests.test_offline_html_hash_required_before_activation) ... ok
+test_tampered_weights_or_preprocessor_rejected (test_integrity.IntegrityTests.test_tampered_weights_or_preprocessor_rejected) ... ok
+test_wrong_scope_or_features_rejected (test_integrity.IntegrityTests.test_wrong_scope_or_features_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.981s
+
+OK

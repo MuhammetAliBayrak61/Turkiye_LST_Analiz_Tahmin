@@ -1,0 +1,12 @@
+test_archive_outputs_unchanged_by_2026_candidate (test_validation.ValidationTests.test_archive_outputs_unchanged_by_2026_candidate) ... ok
+test_dynamic_world_requires_probability_mass (test_validation.ValidationTests.test_dynamic_world_requires_probability_mass) ... ok
+test_era5_kelvin_or_wrong_dewpoint_rejected (test_validation.ValidationTests.test_era5_kelvin_or_wrong_dewpoint_rejected) ... ok
+test_inner_folds_keep_repeated_sites_together (test_validation.ValidationTests.test_inner_folds_keep_repeated_sites_together) ... ok
+test_missing_features_reported_not_imputed (test_validation.ValidationTests.test_missing_features_reported_not_imputed) ... ok
+test_modis_qc_bits_and_temperature_range (test_validation.ValidationTests.test_modis_qc_bits_and_temperature_range) ... ok
+test_no_new_data_short_circuits (test_validation.ValidationTests.test_no_new_data_short_circuits) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.545s
+
+OK

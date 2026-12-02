@@ -1,0 +1,35 @@
+{
+  "scenario": "no_change",
+  "state": "success",
+  "tasks": [
+    {
+      "task_id": "aday_veri",
+      "state": "skipped",
+      "try_number": 0
+    },
+    {
+      "task_id": "kalite_kontrol",
+      "state": "skipped",
+      "try_number": 0
+    },
+    {
+      "task_id": "sabit_model_degerlendirme",
+      "state": "skipped",
+      "try_number": 0
+    },
+    {
+      "task_id": "yayin_adayi",
+      "state": "skipped",
+      "try_number": 0
+    },
+    {
+      "task_id": "yeni_veri_var_mi",
+      "state": "success",
+      "try_number": 1
+    }
+  ],
+  "airflow": "3.4.0",
+  "test_retry_delay_seconds": 60,
+  "production_publication": false,
+  "training": false
+}

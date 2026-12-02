@@ -1,0 +1,189 @@
+{
+  "source": "Planetary Computer",
+  "product": "MOD11A2.061 Terra",
+  "years": [
+    2026
+  ],
+  "downloaded_at": "2026-11-29T17:22:25.953155+00:00",
+  "items": 6,
+  "scene_ids": [
+    "MOD11A2.A2026321.h19v04.061.2026330041957",
+    "MOD11A2.A2026321.h19v05.061.2026330040213",
+    "MOD11A2.A2026321.h20v04.061.2026330041817",
+    "MOD11A2.A2026321.h20v05.061.2026330035652",
+    "MOD11A2.A2026321.h21v04.061.2026330040043",
+    "MOD11A2.A2026321.h21v05.061.2026330035727"
+  ],
+  "failures": [],
+  "seconds": 37.74458335200006,
+  "qc": "mandatory<=1,data_quality=0,LST_error<=2K; -90..85C; province_valid_fraction>=0.5",
+  "status": "validated_candidate",
+  "source_file": "results/audit-2026-11-29/incoming/province-modis-2026-11-17.csv",
+  "sha256": "03d4e5d35851452b9e975a01fe6625e8109a3b7e7cc24fc5a9754855fdbd5a30",
+  "rows": 30945,
+  "cities": 81,
+  "first_date": "2018-01-01",
+  "last_date": "2026-11-17",
+  "valid_lst": 30343,
+  "missing_lst": 602,
+  "baseline_sha256": "85443be59bd16fcbb387b5c2e48a0b4b19fc78063174fe180995970e3d137dbf",
+  "raw_provenance": [
+    {
+      "scene_id": "MOD11A2.A2026321.h19v04.061.2026330041957",
+      "downloaded_at": "2026-11-29T17:22:25.890406+00:00",
+      "raw_sha256": {
+        "LST_Day_1km": "53e4fac6fddc8995ce53b82cc1143d333d66fd016a6cd4d51725c9867110423b",
+        "QC_Day": "88c53309ea4a71eb15cd37893231af2e081e4c7d5b4003021a944b19a5d48960"
+      },
+      "aggregate_sha256": "c27dee35e4fd1df94bb364721e7b99f78e15c02323565bf206f95bb416c6eadb",
+      "assets": {
+        "LST_Day_1km": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/19/04/2026321/MOD11A2.A2026321.h19v04.061.2026330041957_LST_Day_1km.tif",
+        "QC_Day": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/19/04/2026321/MOD11A2.A2026321.h19v04.061.2026330041957_QC_Day.tif"
+      },
+      "grid_shape": [
+        1200,
+        1200
+      ],
+      "transform": [
+        926.6254331383333,
+        0.0,
+        1111950.519767,
+        0.0,
+        -926.625433139167,
+        5559752.598833
+      ],
+      "crs": "PROJCRS[\"unnamed\",BASEGEOGCRS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",ELLIPSOID[\"Custom spheroid\",6371007.181,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]],CONVERSION[\"unknown\",METHOD[\"Sinusoidal\"],PARAMETER[\"Longitude of natural origin\",0,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8802]],PARAMETER[\"False easting\",0,LENGTHUNIT[\"Meter\",1],ID[\"EPSG\",8806]],PARAMETER[\"False northing\",0,LENGTHUNIT[\"Meter\",1],ID[\"EPSG\",8807]]],CS[Cartesian,2],AXIS[\"(E)\",east,ORDER[1],LENGTHUNIT[\"Meter\",1]],AXIS[\"(N)\",north,ORDER[2],LENGTHUNIT[\"Meter\",1]]]"
+    },
+    {
+      "scene_id": "MOD11A2.A2026321.h19v05.061.2026330040213",
+      "downloaded_at": "2026-11-29T17:22:25.950623+00:00",
+      "raw_sha256": {
+        "LST_Day_1km": "118700c71528d960c38ebe0ee01e3ccd67803fc66a940268db42f42f0fa27e94",
+        "QC_Day": "3d085e0ac1dcb6777afc017e31eb3d58d6bf33386537da44551d58e9e37bfa2c"
+      },
+      "aggregate_sha256": "df5e00c86250c5437cdc4584ee55971953a00060be63607f07ddd6c4c51decc0",
+      "assets": {
+        "LST_Day_1km": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/19/05/2026321/MOD11A2.A2026321.h19v05.061.2026330040213_LST_Day_1km.tif",
+        "QC_Day": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/19/05/2026321/MOD11A2.A2026321.h19v05.061.2026330040213_QC_Day.tif"
+      },
+      "grid_shape": [
+        1200,
+        1200
+      ],
+      "transform": [
+        926.6254331383333,
+        0.0,
+        1111950.519767,
+        0.0,
+        -926.6254331383334,
+        4447802.079066
+      ],
+      "crs": "PROJCRS[\"unnamed\",BASEGEOGCRS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",ELLIPSOID[\"Custom spheroid\",6371007.181,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]],CONVERSION[\"unknown\",METHOD[\"Sinusoidal\"],PARAMETER[\"Longitude of natural origin\",0,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8802]],PARAMETER[\"False easting\",0,LENGTHUNIT[\"Meter\",1],ID[\"EPSG\",8806]],PARAMETER[\"False northing\",0,LENGTHUNIT[\"Meter\",1],ID[\"EPSG\",8807]]],CS[Cartesian,2],AXIS[\"(E)\",east,ORDER[1],LENGTHUNIT[\"Meter\",1]],AXIS[\"(N)\",north,ORDER[2],LENGTHUNIT[\"Meter\",1]]]"
+    },
+    {
+      "scene_id": "MOD11A2.A2026321.h20v04.061.2026330041817",
+      "downloaded_at": "2026-11-29T17:22:25.872530+00:00",
+      "raw_sha256": {
+        "LST_Day_1km": "1ec4daa692af94c3b267e079f72b4d293d5c08e40e5de4617faf024027e19f4d",
+        "QC_Day": "efed13926ee98231b425a1e439eaa315dd9ad7f6c05a88868c0e3c63f0550587"
+      },
+      "aggregate_sha256": "c359fcdd4572992c94d8671cc86863716b797ae11854b047234e0addc777ef77",
+      "assets": {
+        "LST_Day_1km": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/04/2026321/MOD11A2.A2026321.h20v04.061.2026330041817_LST_Day_1km.tif",
+        "QC_Day": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/04/2026321/MOD11A2.A2026321.h20v04.061.2026330041817_QC_Day.tif"
+      },
+      "grid_shape": [
+        1200,
+        1200
+      ],
+      "transform": [
+        926.6254331391666,
+        0.0,
+        2223901.039533,
+        0.0,
+        -926.625433139167,
+        5559752.598833
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]"
+    },
+    {
+      "scene_id": "MOD11A2.A2026321.h20v05.061.2026330035652",
+      "downloaded_at": "2026-11-29T17:22:25.872714+00:00",
+      "raw_sha256": {
+        "LST_Day_1km": "582b96095a74c02402e856dbcd8f663c5245c7a6b3c102c6608474365529b465",
+        "QC_Day": "6e6119767434fef2d9423ac1552b80793e406b4a49175b695db48da297b24c29"
+      },
+      "aggregate_sha256": "b474464a2b9753d6ad2f89f5b4ed8ca14f41e22aec382739c4698c92a19b7745",
+      "assets": {
+        "LST_Day_1km": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/05/2026321/MOD11A2.A2026321.h20v05.061.2026330035652_LST_Day_1km.tif",
+        "QC_Day": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/05/2026321/MOD11A2.A2026321.h20v05.061.2026330035652_QC_Day.tif"
+      },
+      "grid_shape": [
+        1200,
+        1200
+      ],
+      "transform": [
+        926.6254331391666,
+        0.0,
+        2223901.039533,
+        0.0,
+        -926.6254331383334,
+        4447802.079066
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]"
+    },
+    {
+      "scene_id": "MOD11A2.A2026321.h21v04.061.2026330040043",
+      "downloaded_at": "2026-11-29T17:22:25.890095+00:00",
+      "raw_sha256": {
+        "LST_Day_1km": "acc7b3dbf3e144433af71927065e14782e8d31509f08d787d3c0991492e1894d",
+        "QC_Day": "ca7ca036955e3e8c4731babb487f35195c15eb5abc320bade83820f37659f829"
+      },
+      "aggregate_sha256": "af5df03b4267d890a379cab37185a536fb4b1867d08004be4ea31368ad2b590b",
+      "assets": {
+        "LST_Day_1km": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/21/04/2026321/MOD11A2.A2026321.h21v04.061.2026330040043_LST_Day_1km.tif",
+        "QC_Day": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/21/04/2026321/MOD11A2.A2026321.h21v04.061.2026330040043_QC_Day.tif"
+      },
+      "grid_shape": [
+        1200,
+        1200
+      ],
+      "transform": [
+        926.6254331383334,
+        0.0,
+        3335851.5593,
+        0.0,
+        -926.625433139167,
+        5559752.598833
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]"
+    },
+    {
+      "scene_id": "MOD11A2.A2026321.h21v05.061.2026330035727",
+      "downloaded_at": "2026-11-29T17:22:25.884490+00:00",
+      "raw_sha256": {
+        "LST_Day_1km": "ab7d4d7a46cedf8e685e5f2fd9299d977b492e286dc6438e8db33db9b0adb590",
+        "QC_Day": "636aa172cc27b699a1af219be7dfe5e1ab504e1a6408fd3d3845053aa7aa13c2"
+      },
+      "aggregate_sha256": "6222ad084086f53f544f22e3d45e5b009b563fdbb05e61a1b74241ba8bf3b073",
+      "assets": {
+        "LST_Day_1km": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/21/05/2026321/MOD11A2.A2026321.h21v05.061.2026330035727_LST_Day_1km.tif",
+        "QC_Day": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/21/05/2026321/MOD11A2.A2026321.h21v05.061.2026330035727_QC_Day.tif"
+      },
+      "grid_shape": [
+        1200,
+        1200
+      ],
+      "transform": [
+        926.6254331383334,
+        0.0,
+        3335851.5593,
+        0.0,
+        -926.6254331383334,
+        4447802.079066
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]"
+    }
+  ],
+  "legacy_cached_scenes_without_raw_hash": 0
+}

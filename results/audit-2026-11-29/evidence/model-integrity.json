@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "records": [
+    {
+      "version": "d1f2e6d0618fbbdf27088d82552d9c8902ffec1ff67e7ed5d1d08c5556e156ed",
+      "trained_at": "2026-11-11T21:11:03.394969+00:00",
+      "training_end_year": 2021,
+      "archive_end": "2025-12-27",
+      "model": "LSTM",
+      "mode": "uni",
+      "scope": "point",
+      "features": [
+        "lst"
+      ]
+    },
+    {
+      "version": "5966432b0e057ec8d9d7a6d5830afbe487e3b687879abd230fadf7d6731c7498",
+      "trained_at": "2026-11-11T21:11:00.964418+00:00",
+      "training_end_year": 2021,
+      "archive_end": "2025-12-27",
+      "model": "XGBoost",
+      "mode": "uni",
+      "scope": "point",
+      "features": [
+        "lst"
+      ]
+    },
+    {
+      "version": "c939d1acde30b3ee22e7c5fe9fc9c1b447e98a0e0e7250912f4a5379b34ffba0",
+      "trained_at": "2026-11-11T21:03:09.376599+00:00",
+      "training_end_year": 2022,
+      "archive_end": "2025-12-27",
+      "model": "LSTM",
+      "mode": "common",
+      "scope": "point",
+      "features": [
+        "lst"
+      ]
+    },
+    {
+      "version": "1d73a1f5d1aed43cc7c0228bc508bba83fa229684a5316095e950484da3c202b",
+      "trained_at": "2026-11-11T21:03:09.887077+00:00",
+      "training_end_year": 2022,
+      "archive_end": "2025-12-27",
+      "model": "XGBoost",
+      "mode": "common",
+      "scope": "point",
+      "features": [
+        "lst"
+      ]
+    },
+    {
+      "version": "862bc78189b5ded5bba69c0a0b83e0b2af48e51dc36753d820e12f38083e4d2a",
+      "trained_at": "2026-11-11T21:11:11.358159+00:00",
+      "training_end_year": 2022,
+      "archive_end": "2025-12-27",
+      "model": "LSTM",
+      "mode": "multi",
+      "scope": "point",
+      "features": [
+        "lst",
+        "ndvi",
+        "ndbi",
+        "height",
+        "slope",
+        "air",
+        "dew"
+      ]
+    },
+    {
+      "version": "d142884b6e13459d380345a660c47abc754bc0b54c821c5a17fcd21d68060588",
+      "trained_at": "2026-11-11T21:11:09.722111+00:00",
+      "training_end_year": 2022,
+      "archive_end": "2025-12-27",
+      "model": "XGBoost",
+      "mode": "multi",
+      "scope": "point",
+      "features": [
+        "lst",
+        "ndvi",
+        "ndbi",
+        "height",
+        "slope",
+        "air",
+        "dew"
+      ]
+    },
+    {
+      "version": "a2b118b700d65c7355f0ad4b72110412e4fbd35bec1f43199d550416ec56fbc7",
+      "trained_at": "2026-11-22T11:21:10.343644+00:00",
+      "training_end_year": 2022,
+      "archive_end": "2025-12-27",
+      "model": "LSTM",
+      "mode": "province",
+      "scope": "province",
+      "features": [
+        "lst"
+      ]
+    },
+    {
+      "version": "3dbea3c085c552255453fd5c689989cb09089c6ca1347648d3baceeac686b4e4",
+      "trained_at": "2026-11-22T11:21:06.015234+00:00",
+      "training_end_year": 2022,
+      "archive_end": "2025-12-27",
+      "model": "XGBoost",
+      "mode": "province",
+      "scope": "province",
+      "features": [
+        "lst"
+      ]
+    }
+  ]
+}

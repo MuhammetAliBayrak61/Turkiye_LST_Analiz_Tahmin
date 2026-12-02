@@ -1,0 +1,32 @@
+{
+  "time": "2026-11-29T21:20:43.948048+00:00",
+  "phases": [
+    {
+      "phase": "detect",
+      "unchanged_receipt": true,
+      "outputs_rechecked": 0
+    },
+    {
+      "phase": "download",
+      "unchanged_receipt": true,
+      "outputs_rechecked": 2
+    },
+    {
+      "phase": "quality",
+      "unchanged_receipt": true,
+      "outputs_rechecked": 1
+    },
+    {
+      "phase": "evaluate",
+      "unchanged_receipt": true,
+      "outputs_rechecked": 13
+    },
+    {
+      "phase": "prepare",
+      "unchanged_receipt": true,
+      "outputs_rechecked": 8
+    }
+  ],
+  "refitted": false,
+  "republished": false
+}

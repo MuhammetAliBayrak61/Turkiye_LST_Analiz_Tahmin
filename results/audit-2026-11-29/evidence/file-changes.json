@@ -1,0 +1,277 @@
+[
+  {
+    "path": ".dockerignore",
+    "change": "Model/DB yedeği, anahtar ve geçici dosyaları imaj bağlamından dışlama.",
+    "validation": "Diff ve sakıncalı yol taraması; yeni imaj derlenmedi."
+  },
+  {
+    "path": ".github/workflows/test.yml",
+    "change": "Airflow 3 loader ve bağımlılık taraması; yeni imaj için tarama işi.",
+    "validation": "Yerel loader geçti; bu dalın uzak CI işi henüz koşmadı."
+  },
+  {
+    "path": ".gitignore",
+    "change": "Bundle, DB dump, özel anahtar ve logların yanlışlıkla eklenmesini engelleme.",
+    "validation": "382 Git blob örüntü taraması; tam güvenlik garantisi değildir."
+  },
+  {
+    "path": "Atlas_Denetim_2026_11_30.html",
+    "change": "Test edilen yeni adayın bağımsız, çevrimdışı demo kopyası.",
+    "validation": "Gerçek API üzerinde 7 Playwright; ayrıca file:// açılışı, dönem/kış uyarısı ve JS hatası kontrolü geçti."
+  },
+  {
+    "path": "CALISTIRMA.md",
+    "change": "Güncel bulguları ve sınırlılıkları yazma; eski raporu docs/archive altında koruma.",
+    "validation": "Kaynak CSV/JSON ve test kayıtlarıyla karşılaştırıldı; otomatik TÜBİTAK başvuru metni değildir."
+  },
+  {
+    "path": "DENEY_RAPORU.md",
+    "change": "Güncel bulguları ve sınırlılıkları yazma; eski raporu docs/archive altında koruma.",
+    "validation": "Kaynak CSV/JSON ve test kayıtlarıyla karşılaştırıldı; otomatik TÜBİTAK başvuru metni değildir."
+  },
+  {
+    "path": "DUZELTME_TAKIBI.md",
+    "change": "Güncel bulguları ve sınırlılıkları yazma; eski raporu docs/archive altında koruma.",
+    "validation": "Kaynak CSV/JSON ve test kayıtlarıyla karşılaştırıldı; otomatik TÜBİTAK başvuru metni değildir."
+  },
+  {
+    "path": "GELISTIRME_DURUMU.md",
+    "change": "Güncel bulguları ve sınırlılıkları yazma; eski raporu docs/archive altında koruma.",
+    "validation": "Kaynak CSV/JSON ve test kayıtlarıyla karşılaştırıldı; otomatik TÜBİTAK başvuru metni değildir."
+  },
+  {
+    "path": "ONCE_BUNU_OKU.txt",
+    "change": "Güncel bulguları ve sınırlılıkları yazma; eski raporu docs/archive altında koruma.",
+    "validation": "Kaynak CSV/JSON ve test kayıtlarıyla karşılaştırıldı; otomatik TÜBİTAK başvuru metni değildir."
+  },
+  {
+    "path": "README.md",
+    "change": "Güncel bulguları ve sınırlılıkları yazma; eski raporu docs/archive altında koruma.",
+    "validation": "Kaynak CSV/JSON ve test kayıtlarıyla karşılaştırıldı; otomatik TÜBİTAK başvuru metni değildir."
+  },
+  {
+    "path": "airflow/Dockerfile",
+    "change": "Airflow 3.4.0; ML ortamını /opt/research altında ayrı tutma.",
+    "validation": "Yerel ayrı ortamda görev testleri geçti; Docker imajı bu tur derlenmedi."
+  },
+  {
+    "path": "airflow/constraints-tested.txt",
+    "change": "İzole Airflow ortamının tam sürüm listesini sabitleme.",
+    "validation": "132 Python paketinde bildirilen açık bulunmadı; imaj/OS taraması değildir."
+  },
+  {
+    "path": "airflow/lst_pipeline.py",
+    "change": "Manuel beş aday görevi; max_active_runs=1; retry; yayın/eğitim ve DB erişimi yok.",
+    "validation": "dag.test başarı, failure ve no_change kanıtları. Scheduler/worker dağıtımı koşmadı."
+  },
+  {
+    "path": "airflow/requirements.txt",
+    "change": "Airflow 3.4.0, SMTP 3.2.2 ve dnspython 2.9.2 sürümleri.",
+    "validation": "Aynı sürümlerde loader, gerçek görev ve bağımlılık taraması."
+  },
+  {
+    "path": "api/Program.cs",
+    "change": "404 il yok, 409 sürüm değişti, 503 etkin yayın yok ayrımı; 429 ProblemDetails.",
+    "validation": "6 .NET ve gerçek izole DB/API durum kontrolleri geçti."
+  },
+  {
+    "path": "compose.research.yaml",
+    "change": "Salt okunur proje, ayrı aday alanı ve yeni v3 volume; DB bilgilerini kaldırma.",
+    "validation": "Statik inceleme; mevcut volume korunur. Compose çalıştırılmadı."
+  },
+  {
+    "path": "docs/AUDIT_2026_11_30.md",
+    "change": "Güncel bulguları ve sınırlılıkları yazma; eski raporu docs/archive altında koruma.",
+    "validation": "Kaynak CSV/JSON ve test kayıtlarıyla karşılaştırıldı; otomatik TÜBİTAK başvuru metni değildir."
+  },
+  {
+    "path": "docs/DEGISIKLIK_2026_11_30.md",
+    "change": "Güncel bulguları ve sınırlılıkları yazma; eski raporu docs/archive altında koruma.",
+    "validation": "Kaynak CSV/JSON ve test kayıtlarıyla karşılaştırıldı; otomatik TÜBİTAK başvuru metni değildir."
+  },
+  {
+    "path": "docs/GEE_KURULUM.md",
+    "change": "Gerçek erişim adımlarını koruma; eğitim için ayrıca onay gerektiğini açıklaştırma.",
+    "validation": "Şifre/token istenmedi; kurulum ve gerçek görev kullanıcı erişimi bekliyor."
+  },
+  {
+    "path": "docs/MIMARI_VE_KAYNAKLAR.md",
+    "change": "Güncel bulguları ve sınırlılıkları yazma; eski raporu docs/archive altında koruma.",
+    "validation": "Kaynak CSV/JSON ve test kayıtlarıyla karşılaştırıldı; otomatik TÜBİTAK başvuru metni değildir."
+  },
+  {
+    "path": "docs/TEKRAR_2026_11_30.md",
+    "change": "Güncel bulguları ve sınırlılıkları yazma; eski raporu docs/archive altında koruma.",
+    "validation": "Kaynak CSV/JSON ve test kayıtlarıyla karşılaştırıldı; otomatik TÜBİTAK başvuru metni değildir."
+  },
+  {
+    "path": "docs/VERI_SOZLUGU.md",
+    "change": "Güncel bulguları ve sınırlılıkları yazma; eski raporu docs/archive altında koruma.",
+    "validation": "Kaynak CSV/JSON ve test kayıtlarıyla karşılaştırıldı; otomatik TÜBİTAK başvuru metni değildir."
+  },
+  {
+    "path": "docs/plot_audit.py",
+    "change": "Gerçek kayıtlı CSV’lerden üç bilimsel grafiği PNG/SVG/PDF üretme.",
+    "validation": "9 grafik dosyası üretildi; veri SHA’sı method.json içinde; görsel kontrol yapıldı."
+  },
+  {
+    "path": "scripts/audit_existing.py",
+    "change": "Mevcut modelleri eğitmeden yükleyip veri/split/skor/kaynak incelemesini tekrar edilebilir yapma.",
+    "validation": "24 mekânsal model; 30 skor kombinasyonu; mevcut veri takvimi ve model SHA kontrolü."
+  },
+  {
+    "path": "scripts/benchmark_pixels.py",
+    "change": "Tam eski sahne kimlikleriyle seçime izin verme; eksik sahnede durma.",
+    "validation": "18 kayıtlı sahne incelendi; büyük CSV yeniden indirilmedi. CLI/sözdizimi kontrolü."
+  },
+  {
+    "path": "scripts/benchmark_repeated.py",
+    "change": "Yeni benchmarklarda Java, paket, RAM ve CPU ortamını kaydetme.",
+    "validation": "Kayıtlı 9 çıktı çifti 1e-9 içinde eşit; yeni zamanlama çalıştırılmadı."
+  },
+  {
+    "path": "scripts/boundaries.py",
+    "change": "Ayrı --output zorunluluğu ve eski dosyayı koruma.",
+    "validation": "Sözdizimi/CLI incelemesi; sınır indirme yeniden çalıştırılmadı."
+  },
+  {
+    "path": "scripts/dashboard_data.py",
+    "change": "Yeni değerlendirmeyi veri/model hash eşleşmesiyle ekleme; bağımsız mekânsal sonuçları seçme.",
+    "validation": "Aday snapshot üretimi, gerçek API ve tarayıcı doğrulaması."
+  },
+  {
+    "path": "scripts/data_quality.py",
+    "change": "Takvimde yok olan dönemi QC nedeniyle boş LST’den ayırma; saatli tarihleri reddetme.",
+    "validation": "7 kalite testi ve yeni tarih sözleşmesi; gerçek 2025/2026 takvim raporu."
+  },
+  {
+    "path": "scripts/earthengine_export.py",
+    "change": "MODIS ölçek/QC, geçerli/total piksel, kapsam ve kompozit tarihi sözleşmesini düzeltme.",
+    "validation": "Yerel şema kontrolleri; GEE görevi koşmadı: ERİŞİM BEKLENİYOR."
+  },
+  {
+    "path": "scripts/enrich_summer.py",
+    "change": "Kısmen boş Dynamic World olasılıklarındaki geçersiz değerleri de reddetme.",
+    "validation": "Sonsuz ve aralık dışı olasılık fikstürleri geçti; gerçek C/D indirilmedi."
+  },
+  {
+    "path": "scripts/evaluate_temporal.py",
+    "change": "Naive olmayan gerçek hedefleri koruma; atomik yeni çıktı; eğitim tarihi/kesim yılı ayrımı.",
+    "validation": "Eski 21.468 tahmin tolerans içinde eşleşti; 9 ve 17 Kasım gerçek gözlemleriyle frozen inference."
+  },
+  {
+    "path": "scripts/evaluation_cohorts.py",
+    "change": "Üç ortak model, iki ortak model ve naive bulunmayan örneklemleri ayırma; bias ve blok bootstrap.",
+    "validation": "Eksik referans, eşleşmeyen hedef, duplicate ve metrik testleri geçti; güven aralığı keşifseldir."
+  },
+  {
+    "path": "scripts/import_ee.py",
+    "change": "GEE CSV şemasını doğrudan il serisine uygun hale getirme; ayrı, atomik çıktı ve kaynak SHA.",
+    "validation": "Yerel sözleşme testleri; gerçek GEE CSV erişimi yok."
+  },
+  {
+    "path": "scripts/integration_check.py",
+    "change": "Üretim ortam değişkenlerini devralmayan geçici DB; dump/restore, rollback, kesinti, kapsam testleri; zorunlu yeni --out.",
+    "validation": "Gerçek izole PostGIS testi geçti; son çıktı-koruma kontrolü ayrıca geçti. Kullanıcı DB yedeği kullanılmadı."
+  },
+  {
+    "path": "scripts/isolated_pipeline.py",
+    "change": "İzole görev alanı, sabit komut listesi, kilit, atomik çıktı ve tekrar çalıştırma kayıtları.",
+    "validation": "Gerçek beş görev geçti. Son web/requirements hash koruması unit testinde doğrulandı; bu son eklemeden sonra DAG bütünü yeniden koşulmadı."
+  },
+  {
+    "path": "scripts/modis.py",
+    "change": "Tek piksel verisini mevcut arşiv yerine zorunlu yeni --output yoluna yazma.",
+    "validation": "Sözdizimi/CLI kontrolü; tek piksel indirme yeniden koşulmadı."
+  },
+  {
+    "path": "scripts/provenance.py",
+    "change": "Başarısız adayın yarım klasörünü temizleyip yalnızca yeni dizine atomik tamamlama.",
+    "validation": "Enjekte hata → geri alma → başarılı retry → mevcut çıktı reddi testi geçti."
+  },
+  {
+    "path": "scripts/province_archive.py",
+    "change": "Ham bant SHA, kaynak sahne/grid, izole cache, --after ve yalnız seçilen sahneleri birleştirme.",
+    "validation": "17 Kasım 6 gerçek karo/12 bant indirme; 81 il kaydı; yeni CSV kalite kontrolü."
+  },
+  {
+    "path": "scripts/publish.py",
+    "change": "Yayınlanabilir il/model/ufuk kapsamını koruma; beklenen aktif sürümü doğrulayan eski sürüme dönüş.",
+    "validation": "İzole DB’de kapsam azalması ve stale rollback reddi, başarılı geri dönüş. Üretim yayını yok."
+  },
+  {
+    "path": "scripts/run_update.py",
+    "change": "Yeni değerlendirme dizinini aday snapshot/HTML üretimine bağlama.",
+    "validation": "Gerçek aday üretildi; snapshot/API/tarayıcı eşleşmesi geçti."
+  },
+  {
+    "path": "scripts/snapshot.py",
+    "change": "Değerlendirme dizinini açık parametreyle alma.",
+    "validation": "Hash kontrollü snapshot ve bağımsız HTML üretimi."
+  },
+  {
+    "path": "scripts/spatial_data.py",
+    "change": "Mevcut veri dosyasının üzerine yazmayı reddetme.",
+    "validation": "Sözdizimi incelemesi; eski verinin SHA’sı değişmedi."
+  },
+  {
+    "path": "scripts/spatial_train.py",
+    "change": "Gelecek eğitimler için zorunlu ayrı --out, model/sonuçları aday altında tutma.",
+    "validation": "Sözdizimi/CLI; bu tur hiçbir eğitim yapılmadı."
+  },
+  {
+    "path": "scripts/summer_archive.py",
+    "change": "Çok yıllı mekânsal veriyi zorunlu yeni --output ile koruma.",
+    "validation": "Sözdizimi/CLI; mevcut çok yıllı verinin bağımsız analizi yapıldı, indirme tekrarlanmadı."
+  },
+  {
+    "path": "scripts/temporal_features.py",
+    "change": "Çok değişkenli veriyi zorunlu ayrı --output ile koruma.",
+    "validation": "Sözdizimi/CLI; mevcut MOD09A1 ve ERA5 kaynağı belgeli, yeniden indirme yok."
+  },
+  {
+    "path": "scripts/test_compose.ps1",
+    "change": "Benzersiz test proje adı; mevcut container/volume varsa durma.",
+    "validation": "Statik inceleme; PowerShell/Docker bulunmadığından çalışma kanıtı yok."
+  },
+  {
+    "path": "scripts/topography.py",
+    "change": "Ayrı --out, mevcut dosya koruması.",
+    "validation": "Sözdizimi/CLI; gerçek kaynak saf SRTM olarak sunulmadı."
+  },
+  {
+    "path": "scripts/update_forecasts.py",
+    "change": "Model oluşturma tarihi yanında training_end_year taşıma.",
+    "validation": "Yeni aday CSV/snapshot/arayüz alanı doğrulandı."
+  },
+  {
+    "path": "tests/airflow_acceptance.py",
+    "change": "Yeni test metadata alanı; gerçek success/no_change ve açık bozuk fikstürle failure senaryoları.",
+    "validation": "Üç senaryo Airflow 3.4.0 altında koştu; üretimden bağımsız."
+  },
+  {
+    "path": "tests/test_audit.py",
+    "change": "13 yeni regresyon/sözleşme/güvenlik testi; Windows’ta Linux Airflow symlink testi ayrı tutulur.",
+    "validation": "Linux’ta 13/13 geçti. Windows çalıştırılmadı; beklenen 12 test + 1 Linux test skip."
+  },
+  {
+    "path": "web/playwright.config.ts",
+    "change": "Yeni test raporunu ayrı ortam değişkeniyle yönlendirme.",
+    "validation": "Eski rapor korunarak yeni 7 test sonucu yazıldı."
+  },
+  {
+    "path": "web/src/Province.tsx",
+    "change": "2026 örneklemi/son hedef, MAE/R²/bias/kış hatası ve eğitim veri yılı gösterimi.",
+    "validation": "7 Playwright, çevrimdışı gerçek Erzurum h4 ekranı."
+  },
+  {
+    "path": "web/src/main.tsx",
+    "change": "Sonsuz/NaN metrikleri geçerli sayı gibi göstermeme; bağımsız veri yılı seçimi.",
+    "validation": "Derleme, gerçek API tarayıcı testi ve hata/yıl fikstürü."
+  },
+  {
+    "path": "web/tests/atlas.spec.ts",
+    "change": "Eksik değerlendirme, ayrı veri yılı ve yayın/API akışı regresyon kontrolleri.",
+    "validation": "7/7 geçti; fikstürler bilimsel veri olarak kullanılmadı."
+  }
+]

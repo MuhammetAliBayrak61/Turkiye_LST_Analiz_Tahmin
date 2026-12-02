@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "baseline_main": "15fcecd054c917a1bddea5aa46ee0773e731b937",
+  "branch": "audit/2026-11-29",
+  "protected_files_unchanged": 281,
+  "new_python_tests": 13,
+  "relevant_existing_python_tests": 21,
+  "dotnet_tests": 6,
+  "browser_tests": 7,
+  "http_contract_checks": 10,
+  "offline_browser": true,
+  "integration_output_guards": true,
+  "ruff": "passed",
+  "diff_check": "passed",
+  "scope": "New guards tested; full DAG not re-run after adding build-source hashes; no Docker/Windows/remote branch CI claim",
+  "pending": "See docs/AUDIT_2026_11_30.md: 15 explicitly outstanding items",
+  "prohibited_operations_performed": []
+}

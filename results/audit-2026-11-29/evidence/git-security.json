@@ -1,0 +1,7 @@
+{
+  "scope": "all reachable local Git history; pattern heuristic, not proof that no secret exists",
+  "blobs_scanned": 382,
+  "findings": [],
+  "sensitive_paths": [],
+  "large_files": []
+}

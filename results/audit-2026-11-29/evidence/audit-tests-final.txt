@@ -1,0 +1,18 @@
+test_ee_temporal_contract_is_directly_usable (test_audit.AccessAndSafetyTests.test_ee_temporal_contract_is_directly_usable) ... ok
+test_non_midnight_composite_is_rejected (test_audit.AccessAndSafetyTests.test_non_midnight_composite_is_rejected) ... ok
+test_partial_dynamic_world_values_are_validated (test_audit.AccessAndSafetyTests.test_partial_dynamic_world_values_are_validated) ... ok
+test_pipeline_lock_prevents_overlap (test_audit.AccessAndSafetyTests.test_pipeline_lock_prevents_overlap) ... ok
+test_pipeline_records_failure_and_accepts_retry (test_audit.AccessAndSafetyTests.test_pipeline_records_failure_and_accepts_retry) ... ok
+test_pipeline_rejects_project_writes_and_path_escape (test_audit.AccessAndSafetyTests.test_pipeline_rejects_project_writes_and_path_escape) ... ok
+test_publishable_families_detect_disabled_forecasts (test_audit.AccessAndSafetyTests.test_publishable_families_detect_disabled_forecasts) ... ok
+test_absent_naive_does_not_remove_real_model_targets (test_audit.CohortTests.test_absent_naive_does_not_remove_real_model_targets) ... ok
+test_bias_and_sample_counts (test_audit.CohortTests.test_bias_and_sample_counts) ... ok
+test_entirely_missing_reference_still_reports_both_models (test_audit.CohortTests.test_entirely_missing_reference_still_reports_both_models) ... ok
+test_failed_output_can_be_retried_without_overwriting (test_audit.CohortTests.test_failed_output_can_be_retried_without_overwriting) ... ok
+test_mismatched_actual_and_duplicate_keys_fail (test_audit.CohortTests.test_mismatched_actual_and_duplicate_keys_fail) ... ok
+test_only_identical_keys_are_paired (test_audit.CohortTests.test_only_identical_keys_are_paired) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.612s
+
+OK

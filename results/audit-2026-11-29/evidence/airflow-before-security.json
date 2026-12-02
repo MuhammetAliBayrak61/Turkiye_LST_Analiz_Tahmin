@@ -1,0 +1,1119 @@
+{
+  "version": "2.10.5",
+  "packages_with_advisories": 26,
+  "advisory_count": 159,
+  "packages": [
+    {
+      "name": "aiohttp",
+      "version": "3.11.11",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-1100",
+          "fix_versions": [
+            "3.13.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1101",
+          "fix_versions": [
+            "3.13.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1104",
+          "fix_versions": [
+            "3.12.14"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1106",
+          "fix_versions": [
+            "3.13.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1107",
+          "fix_versions": [
+            "3.13.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1099",
+          "fix_versions": [
+            "3.13.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1105",
+          "fix_versions": [
+            "3.13.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-237",
+          "fix_versions": [
+            "3.14.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1109",
+          "fix_versions": [
+            "3.13.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1097",
+          "fix_versions": [
+            "3.13.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2104",
+          "fix_versions": [
+            "3.14.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2103",
+          "fix_versions": [
+            "3.13.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2112",
+          "fix_versions": [
+            "3.14.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2111",
+          "fix_versions": [
+            "3.14.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2113",
+          "fix_versions": [
+            "3.14.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2102",
+          "fix_versions": [
+            "3.13.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2110",
+          "fix_versions": [
+            "3.14.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2109",
+          "fix_versions": [
+            "3.14.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2108",
+          "fix_versions": [
+            "3.14.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2105",
+          "fix_versions": [
+            "3.14.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2098",
+          "fix_versions": [
+            "3.13.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2096",
+          "fix_versions": [
+            "3.13.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2101",
+          "fix_versions": [
+            "3.13.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2095",
+          "fix_versions": [
+            "3.13.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2106",
+          "fix_versions": [
+            "3.14.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2100",
+          "fix_versions": [
+            "3.13.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2097",
+          "fix_versions": [
+            "3.13.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2107",
+          "fix_versions": [
+            "3.14.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2099",
+          "fix_versions": [
+            "3.13.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2094",
+          "fix_versions": [
+            "3.13.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3545",
+          "fix_versions": [
+            "3.14.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3546",
+          "fix_versions": [
+            "3.14.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3547",
+          "fix_versions": [
+            "3.14.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4366",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4365",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4368",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4369",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4370",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4367",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4371",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4389",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4394",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4393",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4391",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4395",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4392",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4398",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4400",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4397",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4399",
+          "fix_versions": [
+            "3.14.4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "anyio",
+      "version": "4.8.0",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-4025",
+          "fix_versions": [
+            "4.14.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4024",
+          "fix_versions": [
+            "4.14.2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "apache-airflow",
+      "version": "2.10.5",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-13",
+          "fix_versions": [
+            "3.2.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-10",
+          "fix_versions": [
+            "3.1.6"
+          ]
+        },
+        {
+          "id": "PYSEC-2023-314",
+          "fix_versions": [
+            "3.1.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-18",
+          "fix_versions": [
+            "3.2.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-173",
+          "fix_versions": [
+            "3.2.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-172",
+          "fix_versions": [
+            "3.2.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-186",
+          "fix_versions": [
+            "3.2.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-187",
+          "fix_versions": [
+            "3.2.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-181",
+          "fix_versions": [
+            "3.2.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2082",
+          "fix_versions": [
+            "3.3.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2083",
+          "fix_versions": [
+            "3.3.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2088",
+          "fix_versions": [
+            "3.3.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2086",
+          "fix_versions": [
+            "3.3.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2087",
+          "fix_versions": [
+            "3.3.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2348",
+          "fix_versions": [
+            "2.11.1",
+            "3.1.5rc1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2345",
+          "fix_versions": [
+            "3.2.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2344",
+          "fix_versions": [
+            "3.1.8"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2347",
+          "fix_versions": [
+            "2.11.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2353",
+          "fix_versions": [
+            "3.2.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2346",
+          "fix_versions": [
+            "3.2.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2351",
+          "fix_versions": [
+            "3.2.1rc1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2354",
+          "fix_versions": [
+            "3.2.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2356",
+          "fix_versions": [
+            "3.2.1rc1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2355",
+          "fix_versions": [
+            "2.11.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2343",
+          "fix_versions": [
+            "3.2.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3989",
+          "fix_versions": []
+        },
+        {
+          "id": "PYSEC-2026-3988",
+          "fix_versions": [
+            "3.3.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3710",
+          "fix_versions": [
+            "3.3.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3711",
+          "fix_versions": [
+            "3.3.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3706",
+          "fix_versions": [
+            "3.3.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3712",
+          "fix_versions": [
+            "3.3.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3705",
+          "fix_versions": [
+            "3.3.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3709",
+          "fix_versions": [
+            "3.3.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3806",
+          "fix_versions": [
+            "3.3.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3992",
+          "fix_versions": [
+            "3.3.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3994",
+          "fix_versions": [
+            "3.3.1"
+          ]
+        },
+        {
+          "id": "GHSA-5g2w-9f8g-g5q7",
+          "fix_versions": [
+            "3.1.7"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "apache-airflow-providers-common-sql",
+      "version": "1.21.0",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-1145",
+          "fix_versions": [
+            "1.24.1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "apache-airflow-providers-fab",
+      "version": "1.5.2",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-2366",
+          "fix_versions": [
+            "3.6.4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "apache-airflow-providers-ftp",
+      "version": "3.12.0",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-238",
+          "fix_versions": [
+            "3.15.1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "apache-airflow-providers-http",
+      "version": "5.0.0",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-2367",
+          "fix_versions": [
+            "6.0.0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2025.1.31",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-4320",
+          "fix_versions": [
+            "2026.10.18"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cryptography",
+      "version": "42.0.8",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-35",
+          "fix_versions": [
+            "46.0.6"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1284",
+          "fix_versions": [
+            "44.0.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2141",
+          "fix_versions": [
+            "46.0.5"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3553",
+          "fix_versions": [
+            "49.0.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3554",
+          "fix_versions": [
+            "49.0.0"
+          ]
+        },
+        {
+          "id": "GHSA-h4gh-qq45-vh27",
+          "fix_versions": [
+            "43.0.1"
+          ]
+        },
+        {
+          "id": "GHSA-537c-gmf6-5ccf",
+          "fix_versions": [
+            "48.0.1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dnspython",
+      "version": "2.7.0",
+      "advisories": [
+        {
+          "id": "GHSA-45c3-73f7-pv4m",
+          "fix_versions": [
+            "2.9.0"
+          ]
+        },
+        {
+          "id": "GHSA-vvf4-9x63-8xvv",
+          "fix_versions": [
+            "2.9.2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "flask",
+      "version": "2.2.5",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-2151",
+          "fix_versions": [
+            "3.1.3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "flask-appbuilder",
+      "version": "4.5.2",
+      "advisories": [
+        {
+          "id": "PYSEC-2025-15",
+          "fix_versions": [
+            "4.5.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1379",
+          "fix_versions": [
+            "4.6.2"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1378",
+          "fix_versions": [
+            "4.8.1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fsspec",
+      "version": "2025.2.0",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-4217",
+          "fix_versions": [
+            "2026.6.0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "h11",
+      "version": "0.14.0",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-348",
+          "fix_versions": [
+            "0.16.0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.10",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-215",
+          "fix_versions": [
+            "3.15"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jinja2",
+      "version": "3.1.5",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-1471",
+          "fix_versions": [
+            "3.1.6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mako",
+      "version": "1.3.8",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-2617",
+          "fix_versions": [
+            "1.3.12"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "marshmallow",
+      "version": "3.26.0",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-1605",
+          "fix_versions": [
+            "3.26.2",
+            "4.1.2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.27.0",
+      "advisories": [
+        {
+          "id": "GHSA-xcq7-p3pf-p88h",
+          "fix_versions": [
+            "1.45.1"
+          ]
+        },
+        {
+          "id": "GHSA-mf5v-w3w3-f6cg",
+          "fix_versions": [
+            "1.45.2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "protobuf",
+      "version": "4.25.6",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-1806",
+          "fix_versions": [
+            "4.25.8",
+            "5.29.5",
+            "6.31.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1805",
+          "fix_versions": [
+            "5.29.6",
+            "6.33.5"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pygments",
+      "version": "2.19.1",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-2987",
+          "fix_versions": [
+            "2.20.0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pyjwt",
+      "version": "2.10.1",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-120",
+          "fix_versions": [
+            "2.12.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2025-183",
+          "fix_versions": []
+        },
+        {
+          "id": "PYSEC-2026-179",
+          "fix_versions": [
+            "2.13.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-175",
+          "fix_versions": [
+            "2.13.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-177",
+          "fix_versions": [
+            "2.13.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-178",
+          "fix_versions": [
+            "2.13.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-176",
+          "fix_versions": [
+            "2.12.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4145",
+          "fix_versions": [
+            "2.14.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4149",
+          "fix_versions": [
+            "2.14.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4152",
+          "fix_versions": [
+            "2.14.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4144",
+          "fix_versions": [
+            "2.14.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4148",
+          "fix_versions": [
+            "2.14.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4140",
+          "fix_versions": [
+            "2.14.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4141",
+          "fix_versions": [
+            "2.15.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4147",
+          "fix_versions": [
+            "2.14.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4183",
+          "fix_versions": [
+            "2.15.0"
+          ]
+        },
+        {
+          "id": "GHSA-pxh4-856f-4h89",
+          "fix_versions": [
+            "2.14.0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "requests",
+      "version": "2.32.3",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-1872",
+          "fix_versions": [
+            "2.32.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2275",
+          "fix_versions": [
+            "2.33.0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sqlparse",
+      "version": "0.5.3",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-3698",
+          "fix_versions": [
+            "0.6.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3697",
+          "fix_versions": [
+            "0.6.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3699",
+          "fix_versions": [
+            "0.6.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3696",
+          "fix_versions": [
+            "0.6.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3923",
+          "fix_versions": [
+            "0.6.0"
+          ]
+        },
+        {
+          "id": "GHSA-27jp-wm6q-gp25",
+          "fix_versions": [
+            "0.5.4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "urllib3",
+      "version": "2.3.0",
+      "advisories": [
+        {
+          "id": "PYSEC-2026-141",
+          "fix_versions": [
+            "2.7.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1999",
+          "fix_versions": [
+            "2.5.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1998",
+          "fix_versions": [
+            "2.6.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1997",
+          "fix_versions": [
+            "2.5.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1994",
+          "fix_versions": [
+            "2.6.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-1996",
+          "fix_versions": [
+            "2.6.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4177",
+          "fix_versions": [
+            "2.8.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4175",
+          "fix_versions": [
+            "2.8.0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "werkzeug",
+      "version": "2.2.3",
+      "advisories": [
+        {
+          "id": "PYSEC-2023-221",
+          "fix_versions": [
+            "2.3.8",
+            "3.0.1"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2046",
+          "fix_versions": [
+            "3.1.4"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2045",
+          "fix_versions": [
+            "3.0.6"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2044",
+          "fix_versions": [
+            "3.1.5"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2043",
+          "fix_versions": [
+            "3.0.3"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-2320",
+          "fix_versions": [
+            "3.1.6"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-3417",
+          "fix_versions": [
+            "3.0.6"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4312",
+          "fix_versions": [
+            "3.1.9"
+          ]
+        }
+      ]
+    }
+  ]
+}

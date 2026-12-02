@@ -1,0 +1,19 @@
+services:
+  airflow:
+    build:
+      context: .
+      dockerfile: airflow/Dockerfile
+    command: standalone
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /project/airflow
+      LST_ROOT: /project
+      LST_PYTHON: /opt/research/bin/python
+      LST_WORK_ROOT: /opt/airflow/candidates
+    ports:
+      - "127.0.0.1:8081:8080"
+    volumes:
+      - .:/project:ro
+      - airflowcandidatev3:/opt/airflow
+volumes:
+  airflowcandidatev3:

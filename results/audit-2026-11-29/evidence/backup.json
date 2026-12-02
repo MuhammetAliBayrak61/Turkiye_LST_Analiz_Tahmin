@@ -1,0 +1,8 @@
+{
+  "baseline": "15fcecd054c917a1bddea5aa46ee0773e731b937",
+  "branch": "audit/2026-11-29",
+  "bundle_sha256": "dcec85c4530621b08b85c1a9f7e6ce461c717fbfc5e0844e2bce45227d890601",
+  "bundle_bytes": 31973422,
+  "restore_check": "passed",
+  "remote_latest_ci": "https://github.com/MuhammetAliBayrak61/Bitirme_Projesi/actions/runs/45844315353"
+}

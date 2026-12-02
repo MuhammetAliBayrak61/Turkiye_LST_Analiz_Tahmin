@@ -1,0 +1,48 @@
+{
+  "time": "2026-11-29T17:27:39.860264+00:00",
+  "matched_output_pairs": 9,
+  "tolerance": 1e-09,
+  "reran_timing": false,
+  "source": {
+    "source": "MOD11A2.061 Terra",
+    "scene_ids": [
+      "MOD11A2.A2026001.h19v04.061.2026010033255",
+      "MOD11A2.A2026153.h19v04.061.2026163175600",
+      "MOD11A2.A2026313.h19v04.061.2026323215512",
+      "MOD11A2.A2026001.h19v05.061.2026010033307",
+      "MOD11A2.A2026153.h19v05.061.2026163175645",
+      "MOD11A2.A2026313.h19v05.061.2026323214744",
+      "MOD11A2.A2026001.h20v04.061.2026010033243",
+      "MOD11A2.A2026153.h20v04.061.2026163175100",
+      "MOD11A2.A2026313.h20v04.061.2026323220007",
+      "MOD11A2.A2026001.h20v05.061.2026010033457",
+      "MOD11A2.A2026153.h20v05.061.2026163174709",
+      "MOD11A2.A2026313.h20v05.061.2026323214722",
+      "MOD11A2.A2026001.h21v04.061.2026010033435",
+      "MOD11A2.A2026153.h21v04.061.2026163172816",
+      "MOD11A2.A2026313.h21v04.061.2026323215224",
+      "MOD11A2.A2026001.h21v05.061.2026010033432",
+      "MOD11A2.A2026153.h21v05.061.2026163175602",
+      "MOD11A2.A2026313.h21v05.061.2026323214827"
+    ],
+    "dates": [
+      "2026-01-01",
+      "2026-06-02",
+      "2026-11-09"
+    ],
+    "rows": 2666362,
+    "sha256": "fd9d85f38083587f0677737a92babac6808a981b20c8ff0ce0dd290ec2de6d40",
+    "downloaded_at": "2026-11-22T23:13:07.454951+00:00",
+    "unit": "real QC-filtered pixel; no duplication"
+  },
+  "historic_environment": {
+    "time": "2026-11-22T23:15:34.401498+00:00",
+    "input_sha256": "fd9d85f38083587f0677737a92babac6808a981b20c8ff0ce0dd290ec2de6d40",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "logical_cpus": 9,
+    "spark_threads": 2,
+    "source": "distinct real MODIS pixels; never duplicated to inflate row count",
+    "method": "read CSV + group city/date + mean LST + materialize output; no persisted Spark cache"
+  }
+}

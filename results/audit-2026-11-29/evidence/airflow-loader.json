@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "tasks": [
+    "yeni_veri_var_mi",
+    "aday_veri",
+    "kalite_kontrol",
+    "sabit_model_degerlendirme",
+    "yayin_adayi"
+  ],
+  "max_active_runs": 1,
+  "schedule": null
+}

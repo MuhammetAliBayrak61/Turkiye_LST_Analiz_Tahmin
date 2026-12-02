@@ -1,0 +1,34 @@
+{
+  "airflow": "3.4.0",
+  "state": "success",
+  "tasks": [
+    {
+      "task_id": "aday_veri",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "kalite_kontrol",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "sabit_model_degerlendirme",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "yayin_adayi",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "yeni_veri_var_mi",
+      "state": "success",
+      "try_number": 1
+    }
+  ],
+  "method": "dag.test; real supplied satellite candidate; isolated SQLite metadata; no executor/scheduler Docker deployment",
+  "training": false,
+  "publication": false
+}

@@ -1,0 +1,35 @@
+{
+  "scenario": "failure",
+  "state": "failed",
+  "tasks": [
+    {
+      "task_id": "aday_veri",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "kalite_kontrol",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "sabit_model_degerlendirme",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "yayin_adayi",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "yeni_veri_var_mi",
+      "state": "failed",
+      "try_number": 2
+    }
+  ],
+  "airflow": "3.4.0",
+  "test_retry_delay_seconds": 1,
+  "production_publication": false,
+  "training": false
+}

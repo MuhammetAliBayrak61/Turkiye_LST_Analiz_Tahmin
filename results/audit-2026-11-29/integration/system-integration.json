@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "time": "2026-11-29T21:15:31.255213+00:00",
+  "database": "isolated temporary PostgreSQL/PostGIS",
+  "http_contract_checks": 10,
+  "rollback": true,
+  "database_outage_503": true,
+  "reconnect": true,
+  "restart_preserves_rows": true,
+  "coverage_drop_rejected": true,
+  "snapshot_api_forecasts_equal": true,
+  "province_forecasts": 648,
+  "dump_restore_equal": true,
+  "dump_unchanged": true,
+  "rollback_to_previous_release": true,
+  "stale_rollback_rejected": true,
+  "no_active_release_503": true,
+  "publishable_coverage_drop_rejected": true,
+  "browser": true,
+  "release_id": "2026-11-29T17-31-34.923263+00-00-bdc491a4"
+}
