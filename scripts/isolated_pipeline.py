@@ -269,6 +269,7 @@ def _checkpoint_path(work):
 
 def _resolve_baseline(source, work, configured, run_root, *, supplied_candidate=False):
     """Pin one baseline per run and prefer the last verified candidate on new runs."""
+    source, work = Path(source).resolve(), Path(work).resolve()
     root = Path(run_root)
     inputs_file = root / "inputs.json"
     if inputs_file.is_file():
