@@ -3,6 +3,7 @@
 | Kontrol | Sonuç |
 |---|---|
 | Python (`pip-audit -r requirements.txt`) | Bilinen açık yok |
+| Airflow ortamı (`pip-audit`, 24 Aralık, GitHub) | 3.4.0'da bir orta düzey açık bulundu, 3.4.1'e geçince bilinen açık kalmadı |
 | npm (`npm audit`) | 0 açık |
 | NuGet (`dotnet list api package --vulnerable --include-transitive`) | Bilinen açık yok |
 | Sabit parola, anahtar ve özel anahtar örüntüsü | Eşleşme yok |

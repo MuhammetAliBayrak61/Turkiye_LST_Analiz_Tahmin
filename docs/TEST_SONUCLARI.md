@@ -38,11 +38,15 @@ Gerçek MODIS pikselleri, üç tekrarın ortancası, iki Spark iş parçacığı
 | 1.333.181 | 1,42 | 3,16 |
 | 2.666.362 | 2,92 | 4,70 |
 
+## GitHub Actions (24 Aralık 2026)
+
+[Son çalışmada](https://github.com/MuhammetAliBayrak61/Turkiye_LST_Analiz_Tahmin/actions/runs/51649999191) beş iş de geçti: Python (Linux ve Windows), API ve arayüz, Docker imajları, Airflow. Tarayıcı testlerinde 16 geçti, 1 atlandı. İlk iki çalışma başarısızdı. Bulunan hatalar [düzeltme günlüğünde](DUZELTME_GUNLUGU.md).
+
 ## Çalıştırılamayanlar
 
 | Test | Neden |
 |---|---|
-| GitHub Actions | GitHub'a gönderim yapılmadı |
+| `LST_PLATFORM_STATUS` tarayıcı testi, GitHub üzerinde | Çalışan Airflow istiyor, GitHub'da atlanıyor. Yerelde 23 Aralık'ta geçti |
 | İkinci bilgisayarda kurulum | İkinci bilgisayar yok |
 | Konteyner imajlarının güvenlik taraması | Yapılmadı |
 

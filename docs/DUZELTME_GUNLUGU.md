@@ -1,4 +1,18 @@
-# Düzeltme günlüğü — 23 Aralık 2026
+# Düzeltme günlüğü
+
+## 24 Aralık 2026, GitHub testlerinden sonra
+
+| Dosya | Değişiklik | Neden |
+|---|---|---|
+| `airflow/Dockerfile`, `requirements.txt`, `constraints-tested.txt` | Airflow 3.4.0 yerine 3.4.1 | 3.4.0'da orta düzey güvenlik açığı duyuruldu (CVE-2026-101030) |
+| `web/src/main.tsx` | Yeni sahne tablosu yatay kaydırma alanına alındı | Yazı tipi geniş olan telefonlarda sayfa yana taşıyordu |
+| `scripts/isolated_pipeline.py` | Klasör yolları karşılaştırmadan önce tam yola çevriliyor | Windows'un kısa yollarında (`RUNNER~1`) geçerli aday reddediliyordu |
+| `tests/test_archived_models.py` | Arşivdeki 12 modelin açılmaması şart koşulmuyor. Listede olmayan her model açılmalı, arşiv dosyaları değişmemiş olmalı | Dosyalar temiz Linux ortamında açılıyor. 23 Aralık'taki "açılmıyor" tespiti yalnızca geliştirme bilgisayarı için geçerli |
+| `.github/workflows/test.yml`, `scripts/ci_annotations.py` | Kalan testler GitHub sayfasında gösteriliyor | Hatalar okunabilsin |
+| `.gitattributes` | Satır sonları dönüştürülmüyor | SHA-256 denetimleri bozulmasın |
+| `README.md`, `docs/images` | Yeni proje sayfası | GitHub sunumu |
+
+## 23 Aralık 2026
 
 Uydu verisi, model ağırlıkları ve Atlas HTML dosyaları değişmedi. Uygulama kodunda bir satır değişti. Eğitim, veri indirme ve GitHub'a gönderim yapılmadı. Hiçbir proje dosyası silinmedi. Canlı testler ayrı test veritabanlarında yapıldı, ardından 5281'deki kurulu uygulama bu sürüme geçirildi.
 
@@ -11,7 +25,7 @@ Uydu verisi, model ağırlıkları ve Atlas HTML dosyaları değişmedi. Uygulam
 | `deploy/start-v11-staging.ps1` | Kurulu sistemin parola dosyası yolları JSON çıktısından okunuyor | Windows PowerShell 5.1 komuttaki tırnakları bozduğu için betik, kurulu sistemde ikinci kez açılmıyordu | Kurulu sistemde çalıştı |
 | `api.Tests/ContractTests.cs` | `/api/daily-forecasts` ve kesinti yanıtı için iki test | Uçlar test edilmiyordu | 10/10 geçti |
 | `web/tests/offline-html.spec.ts` | Tahmin ufku bittikten sonra tarihli son hesaplama açılabiliyor | Jüri gösterimi bu ekrana dayanıyor | Geçti |
-| `.github/workflows/test.yml` | pytest, 25 Kasım 2026 yayını ve bu yayının tarayıcı testleri için gereken ayarlar | 6 test atlanıyor, eski yayın yükleniyordu | Adımlar yerelde çalıştırıldı. GitHub üzerinde çalıştırılmadı |
+| `.github/workflows/test.yml` | pytest, 25 Kasım 2026 yayını ve bu yayının tarayıcı testleri için gereken ayarlar | 6 test atlanıyor, eski yayın yükleniyordu | Adımlar yerelde çalıştırıldı. 24 Aralık'ta GitHub üzerinde geçti |
 | `setup.ps1` | `requirements-dev.txt` kuruyor ve pytest çalıştırıyor | Temiz kurulumda test adımı hata veriyordu | Temiz kopyada baştan sona çalıştı |
 | `results/benchmark-2026-12-23` (yeni) | Spark ve Pandas ölçümleri | Ölçüm yinelendi | Sonuçlar eşit |
 | README, `ONCE_BUNU_OKU.txt`, `docs/` raporları, `docs/SUNUM.md` | V11.6 durumuna getirildi | Eski ve çelişkili bilgiler vardı | Sayılar dosyalardan yeniden hesaplandı |

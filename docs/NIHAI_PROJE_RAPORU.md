@@ -23,7 +23,7 @@
 | 2 | Ne kısmen tamamlanmıştı? | DOĞRULANDI | Günlük tahmin (testi yoktu), CI, kurulum betiği, belgeler |
 | 3 | Ne hiç yapılmamıştı? | DOĞRULANDI | 81 ilde 300 m harita, Terra yerine başka uyduya geçiş, internete yayın, ikinci bilgisayarda kurulum |
 | 4 | Hangi hatalar bulundu? | DOĞRULANDI | Eski raporlar, 6 testi atlayan ve eski yayını yükleyen CI, bozuk `setup.ps1` test adımı, 12 açılmayan model dosyası, veritabanı kesintisinde 503 yerine boş 500 yanıtı, kurulu sistemde açılmayan `deploy/start-v11-staging.ps1` |
-| 5 | Hangileri giderildi? | DÜZELTİLDİ VE TEST EDİLDİ | Eski modeller dışında hepsi. Onlar onarılmadı, arşiv diye işaretlendi. CI, GitHub üzerinde çalıştırılmadı |
+| 5 | Hangileri giderildi? | DÜZELTİLDİ VE TEST EDİLDİ | Eski modeller dışında hepsi. Onlar onarılmadı, arşiv diye işaretlendi. CI, 24 Aralık'ta GitHub üzerinde geçti |
 | 6 | Hangi dosyalar değişti? | DOĞRULANDI | [Düzeltme günlüğü](DUZELTME_GUNLUGU.md). Uygulama kodunda yalnızca `api/Program.cs` içinde bir satır değişti. Veri ve modeller aynı |
 | 7 | Yeni özellik eklendi mi? | DOĞRULANDI | Hayır. Test ve belge eklendi |
 | 8 | Hangi testler çalıştı? | DOĞRULANDI | Python, .NET, tarayıcı, derleme, lint, bağımlılık taraması, canlı API, PostGIS, Airflow, yayın geri alma, veritabanı kesintisi, Spark. [Test sonuçları](TEST_SONUCLARI.md) |
@@ -52,7 +52,6 @@
 | P1 | Kış yanlılığını eğitim ve doğrulama verisiyle araştırmak. Yeniden eğitim için ayrıca karar gerekir |
 | P1 | Terra yerine Aqua veya VIIRS'e geçiş için karşılaştırmalı kalibrasyon |
 | P2 | İkinci bir bilgisayarda kurulum |
-| P2 | GitHub Actions'ı depoda çalıştırmak |
 | P2 | [Güvenlik raporundaki](GUVENLIK_DENETIMI.md) hesap ayrımı ve imaj taraması |
 | P2 | Kökteki `compose.yaml` 2025'te biten eski yayını yüklüyor. Güncel yayın için `deploy/start-v11-staging.ps1` kullanılmalı |
 | P3 | İstanbul 2023 sahnesinin ham hücre dosyasını bulmak |
