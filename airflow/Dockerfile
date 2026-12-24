@@ -1,5 +1,5 @@
 FROM node:22-bookworm-slim AS node
-FROM apache/airflow:3.4.0-python3.12
+FROM apache/airflow:3.4.1-python3.12
 COPY --chown=airflow:root airflow/requirements.txt /tmp/airflow-requirements.txt
 COPY --chown=airflow:root airflow/constraints-tested.txt /tmp/airflow-constraints.txt
 RUN pip install --no-cache-dir -r /tmp/airflow-requirements.txt -c /tmp/airflow-constraints.txt

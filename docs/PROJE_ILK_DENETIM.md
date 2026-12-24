@@ -7,7 +7,7 @@
 | MODIS il verisi (`results/v10/province-source.csv`) | TAMAMLANDI VE DOĞRULANDI | 31.026 satır, 81 il, 30.423 geçerli LST, tekrarlı il-dönem yok |
 | Zamansal modeller (`models/province-*`) | TAMAMLANDI VE DOĞRULANDI | Üç başlangıç tarihinde kayıtlı tahminler yeniden üretildi, en büyük fark 0,000005 °C |
 | Mekânsal A/B/C/D (`results/spatial-experiments/gee49-abcd-20261205-v1`) | TAMAMLANDI VE DOĞRULANDI | 49 sahne, 9.690 ortak satır. Yeni model dosyaları açılıyor |
-| Eski XGBoost anlık görüntüleri | HATALI | 12 `.joblib` dosyası açılmıyor |
+| Eski XGBoost anlık görüntüleri | HATALI | 12 `.joblib` dosyası bu Windows bilgisayarında açılmıyor (24 Aralık: Linux'ta açılıyor) |
 | Günlük tahmin (`scripts/daily_inference.py`) | TAMAMLANDI ANCAK TEST EKSİK | Kalıcı test yoktu. 27 Aralık 2026'dan sonra yeni değer üretmiyor |
 | ASP.NET Core API (`api/Program.cs`) | HATALI | 8 sözleşme testi geçti, günlük tahmin ucunun testi yoktu. Canlı denemede veritabanı durunca 503 yerine boş 500 döndü |
 | React arayüzü (`web/src`) | TAMAMLANDI VE DOĞRULANDI | Derleme ve çevrimdışı Atlas testi geçti |

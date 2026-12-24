@@ -1,6 +1,6 @@
 {
   "status": "ARŞİV",
-  "reason": "XGBoost bellek görüntüsü güncel ortamda açılmıyor. Dosyalar korunur, çıkarımda kullanılmaz.",
+  "reason": "XGBoost bellek görüntüsü projenin geliştirildiği Windows bilgisayarında açılmıyor, temiz Linux ortamında açılıyor. Neden kesinleşmedi. Dosyalar korunur, çıkarımda kullanılmaz.",
   "checked_on": "2026-12-23",
   "xgboost": "3.4.1",
   "replacement": [

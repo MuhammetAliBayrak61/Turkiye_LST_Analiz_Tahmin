@@ -38,7 +38,7 @@ def main():
     else:assert str(run.state)=='failed' and states['yeni_veri_var_mi']=='failed' and not any(s=='success' for s in states.values())
     if a.out.exists():raise FileExistsError('Keep previous evidence; choose a new report')
     a.out.parent.mkdir(parents=True,exist_ok=True)
-    a.out.write_text(json.dumps(dict(scenario=a.scenario,state=str(run.state),tasks=tasks,airflow='3.4.0',
+    a.out.write_text(json.dumps(dict(scenario=a.scenario,state=str(run.state),tasks=tasks,airflow='3.4.1',
         test_retry_delay_seconds=1 if a.scenario=='failure' else 60,production_publication=False,training=False),indent=2))
 
 if __name__=='__main__':main()

@@ -117,7 +117,7 @@ Dört grup aynı hücrelerde karşılaştırıldı. Kaynak `results/spatial-expe
 
 ## Model dosyaları
 
-Taranan `.joblib` dosyalarının 159'u ve 42 XGBoost JSON modeli açıldı. 12 eski XGBoost dosyası açılmıyor ve [arşiv listesinde](ARSIV_XGBOOST_MODELLERI.json) duruyor. Yukarıdaki mekânsal sonuçlar bu dosyalara dayanmıyor.
+Taranan `.joblib` dosyalarının 159'u ve 42 XGBoost JSON modeli açıldı. 12 eski XGBoost dosyası bu Windows bilgisayarında açılmıyor, temiz Linux ortamında açılıyor (24 Aralık). Nedeni kesinleşmedi. Dosyalar [arşiv listesinde](ARSIV_XGBOOST_MODELLERI.json) duruyor. Yukarıdaki mekânsal sonuçlar bu dosyalara dayanmıyor.
 
 ---
 
