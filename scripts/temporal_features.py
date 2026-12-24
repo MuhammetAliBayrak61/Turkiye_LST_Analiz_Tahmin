@@ -21,11 +21,13 @@ def cached(url,path):
                 if attempt==2: raise
                 time.sleep(3**attempt)
     return json.loads(path.read_text(encoding="utf8"))
-def get_opt(job):
+def get_opt(job, *, through_doy=None):
     city,y,d=job
     lat,lon=POINTS[city]
-    q=dict(latitude=lat,longitude=lon,startDate=f"A{y}{d:03}",endDate=f"A{y}{min(d+72,361):03}",kmAboveBelow=0,kmLeftRight=0)
-    obj=cached("https://modis.ornl.gov/rst/api/v1/MOD09A1/subset?"+urllib.parse.urlencode(q),Path("cache/opt")/(f"{city}-{lat}-{lon}" if city=="İstanbul" else city)/f"{y}-{d}.json")
+    end=min(d+72,361,through_doy or 361)
+    q=dict(latitude=lat,longitude=lon,startDate=f"A{y}{d:03}",endDate=f"A{y}{end:03}",kmAboveBelow=0,kmLeftRight=0)
+    name=f"{y}-{d}-{end}.json" if through_doy else f"{y}-{d}.json"
+    obj=cached("https://modis.ornl.gov/rst/api/v1/MOD09A1/subset?"+urllib.parse.urlencode(q),Path("cache/opt")/(f"{city}-{lat}-{lon}" if city=="İstanbul" else city)/name)
     by={}
     for rec in obj["subset"]:
         by.setdefault(rec["calendar_date"],{})[rec["band"]]=rec["data"][0]
@@ -39,16 +41,22 @@ def get_opt(job):
             return (a-b)/(a+b) if good and min(a,b)>=0 and max(a,b)<=16000 and a+b else np.nan
         rows.append(dict(date=date,city=city,ndvi=ratio(nir,red),ndbi=ratio(swir,nir)))
     return rows
-def get_weather(job):
+def get_weather(job, *, through=None):
     city,y=job
     lat,lon=POINTS[city]
-    q=dict(latitude=lat,longitude=lon,start_date=f"{y}-01-01",end_date=f"{y}-12-31",models="era5_land",
+    q=dict(latitude=lat,longitude=lon,start_date=f"{y}-01-01",end_date=through or f"{y}-12-31",models="era5_land",
            hourly="temperature_2m,dew_point_2m",timezone="GMT")
-    obj=cached("https://archive-api.open-meteo.com/v1/archive?"+urllib.parse.urlencode(q),Path("cache/weather")/city/f"{y}.json")
+    obj=cached("https://archive-api.open-meteo.com/v1/archive?"+urllib.parse.urlencode(q),Path("cache/weather")/city/(f"{through}.json" if through else f"{y}.json"))
     hourly=pd.DataFrame(obj["hourly"]).rename(columns={"temperature_2m":"air","dew_point_2m":"dew"})
     doy=pd.to_datetime(hourly.time).dt.dayofyear
     hourly["date"]=(pd.Timestamp(y,1,1)+pd.to_timedelta(((doy-1)//8)*8,unit="D")).dt.strftime("%Y-%m-%d")
-    return hourly.groupby("date")[["air","dew"]].mean().reset_index().assign(city=city)
+    grouped=hourly.groupby("date")[["air","dew"]]
+    means=grouped.mean()
+    if through:
+        day=pd.to_datetime(means.index)
+        expected=pd.Series([min(8,(pd.Timestamp(y+1,1,1)-t).days)*24 for t in day],index=means.index)
+        means=means.where(grouped.count().eq(expected,axis=0))
+    return means.reset_index().assign(city=city)
 def main():
     import argparse
     p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);args=p.parse_args()

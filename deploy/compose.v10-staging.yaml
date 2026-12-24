@@ -1,0 +1,18 @@
+services:
+  seed:
+    environment:
+      LST_BOOTSTRAP_SNAPSHOT: /project/results/v10/snapshot.json
+  airflow:
+    environment:
+      LST_BASELINE: results/v10/province-source.csv
+  staging-publisher:
+    extends:
+      file: compose.v7-staging.yaml
+      service: staging-acceptance
+    profiles: [v10]
+    entrypoint: [/opt/research/bin/python, /project/scripts/v10_staging_release.py, --watch]
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]

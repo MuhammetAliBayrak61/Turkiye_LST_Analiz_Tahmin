@@ -1,0 +1,182 @@
+{
+  "created_utc": "2026-12-05",
+  "source": "work/training-2026-12-05-final-scope",
+  "output_files_verified": 88,
+  "output_bytes_verified": 37026302,
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "xgboost": "3.4.1",
+    "python": "3.12.7 (Anaconda, AMD64)",
+    "keras": "3.15.1",
+    "jax_cpu": "0.12.0.1",
+    "joblib": "1.5.3",
+    "rasterio": "1.5.2",
+    "earthengine_api": "1.7.52"
+  },
+  "experiments": {
+    "uni": {
+      "mode": "uni",
+      "data": "data/modis.csv",
+      "data_sha256": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf",
+      "features": [
+        "lst"
+      ],
+      "start_year": 2003,
+      "train_end": 2021,
+      "validation_end": 2023,
+      "test_end": 2025,
+      "candidate_windows": [
+        8,
+        16,
+        24
+      ],
+      "epochs": 15,
+      "seed": 42,
+      "model_selection": "validation_only",
+      "target_populations": {
+        "common_three": 2418,
+        "paired_models": 1798,
+        "without_naive": 186
+      },
+      "model_versions": {
+        "LSTM": {
+          "version": "beb953a4568f6a8e23b5ecb035fc195011274c2e9c21aae1e5ecabc6d64762e0",
+          "window": 24,
+          "training_data_sha256": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf",
+          "weights_sha256": "bcf0187a14d293bbb991af43f019cd042f876ef331ca37d0ca97ec5849644e2f"
+        },
+        "XGBoost": {
+          "version": "5966432b0e057ec8d9d7a6d5830afbe487e3b687879abd230fadf7d6731c7498",
+          "window": 24,
+          "training_data_sha256": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf",
+          "weights_sha256": "94840d087bbbe22d428ff76bac0fa2db633880e539eb5eabce594989513e0374"
+        }
+      }
+    },
+    "common": {
+      "mode": "common",
+      "data": "data/modis.csv",
+      "data_sha256": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf",
+      "features": [
+        "lst"
+      ],
+      "start_year": 2018,
+      "train_end": 2022,
+      "validation_end": 2023,
+      "test_end": 2025,
+      "candidate_windows": [
+        8,
+        16,
+        24
+      ],
+      "epochs": 15,
+      "seed": 42,
+      "model_selection": "validation_only",
+      "target_populations": {
+        "common_three": 2418,
+        "paired_models": 1798,
+        "without_naive": 186
+      },
+      "model_versions": {
+        "LSTM": {
+          "version": "6b66fca0f232cc644c2cb535b1da241825f2291fd7f76ce40952e37a3fa032ba",
+          "window": 24,
+          "training_data_sha256": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf",
+          "weights_sha256": "beb97bc85ce6b7f02bf0df81e4a8913572360d6228fad3940bdf200953543e14"
+        },
+        "XGBoost": {
+          "version": "1d73a1f5d1aed43cc7c0228bc508bba83fa229684a5316095e950484da3c202b",
+          "window": 24,
+          "training_data_sha256": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf",
+          "weights_sha256": "6beb2fa77c13eccefd8d92f2bf6dee8361f6cb235486368262b639117b8beaf4"
+        }
+      }
+    },
+    "multi": {
+      "mode": "multi",
+      "data": "data/modis-multi.csv",
+      "data_sha256": "75480d435c13a358518183b39fafdf96dfb4080074cd729bbb307e12c2aa595d",
+      "features": [
+        "lst",
+        "ndvi",
+        "ndbi",
+        "height",
+        "slope",
+        "air",
+        "dew"
+      ],
+      "start_year": 2018,
+      "train_end": 2022,
+      "validation_end": 2023,
+      "test_end": 2025,
+      "candidate_windows": [
+        8,
+        16,
+        24
+      ],
+      "epochs": 15,
+      "seed": 42,
+      "model_selection": "validation_only",
+      "target_populations": {
+        "common_three": 2418,
+        "paired_models": 1798,
+        "without_naive": 186
+      },
+      "model_versions": {
+        "LSTM": {
+          "version": "9bb7cb69bcd04b7134331dd7fcfab29b3b39ce65511fd009ee37719d0f2f741f",
+          "window": 16,
+          "training_data_sha256": "75480d435c13a358518183b39fafdf96dfb4080074cd729bbb307e12c2aa595d",
+          "weights_sha256": "8f7631c58f77887e3932c36761fe8a57d303b3a9bf1e6857c72a121ddaae2bab"
+        },
+        "XGBoost": {
+          "version": "d142884b6e13459d380345a660c47abc754bc0b54c821c5a17fcd21d68060588",
+          "window": 16,
+          "training_data_sha256": "75480d435c13a358518183b39fafdf96dfb4080074cd729bbb307e12c2aa595d",
+          "weights_sha256": "b3ebe5931851e69c9c3d8c614f5618e83c5db24b0b7ebae6fef42175ae6bff8d"
+        }
+      }
+    },
+    "province": {
+      "mode": "province",
+      "data": "data/province-modis.csv",
+      "data_sha256": "41543010cb4f8648b23a7bb6431950003c4646f7f9ff643193761c1abe9864b6",
+      "features": [
+        "lst"
+      ],
+      "start_year": 2018,
+      "train_end": 2022,
+      "validation_end": 2023,
+      "test_end": 2025,
+      "candidate_windows": [
+        8,
+        16,
+        24
+      ],
+      "epochs": 15,
+      "seed": 42,
+      "model_selection": "validation_only",
+      "target_populations": {
+        "common_three": 65820,
+        "paired_models": 45838,
+        "without_naive": 1958
+      },
+      "model_versions": {
+        "LSTM": {
+          "version": "3b971275ca1d7ffe9d390190a99a68a79e20f8a399bf7905f194669de7482952",
+          "window": 24,
+          "training_data_sha256": "41543010cb4f8648b23a7bb6431950003c4646f7f9ff643193761c1abe9864b6",
+          "weights_sha256": "9f376ebc5b0dc1792eaaf96e0b45bce169020ee41012820f5958cb2026aef4f9"
+        },
+        "XGBoost": {
+          "version": "3dbea3c085c552255453fd5c689989cb09089c6ca1347648d3baceeac686b4e4",
+          "window": 24,
+          "training_data_sha256": "41543010cb4f8648b23a7bb6431950003c4646f7f9ff643193761c1abe9864b6",
+          "weights_sha256": "692994e9321ca5609dad6746875244d757588b156c6aa952d804bd89a9725b24"
+        }
+      }
+    }
+  }
+}

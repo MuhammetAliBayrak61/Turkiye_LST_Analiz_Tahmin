@@ -1,0 +1,76 @@
+{
+  "rows": 19600,
+  "scenes": 47,
+  "sites": 8,
+  "cities": [
+    {
+      "city": "Antalya",
+      "rows": 6400,
+      "unique_scenes": 16,
+      "unique_sites": 3,
+      "month_counts": "{\"6\": 3200, \"8\": 3200}",
+      "landsat_sentinel_gap_max_days": 1,
+      "lst_valid_n": 4707,
+      "ndvi_ndbi_valid_n": 5590,
+      "dynamic_world_valid_n": 5260,
+      "srtm_valid_n": 6400,
+      "era5_valid_n": 4000,
+      "common_abcd_n": 2491
+    },
+    {
+      "city": "Erzurum",
+      "rows": 6400,
+      "unique_scenes": 16,
+      "unique_sites": 3,
+      "month_counts": "{\"6\": 3200, \"8\": 3200}",
+      "landsat_sentinel_gap_max_days": 1,
+      "lst_valid_n": 5091,
+      "ndvi_ndbi_valid_n": 5799,
+      "dynamic_world_valid_n": 4445,
+      "srtm_valid_n": 6400,
+      "era5_valid_n": 6400,
+      "common_abcd_n": 3595
+    },
+    {
+      "city": "İstanbul",
+      "rows": 6800,
+      "unique_scenes": 17,
+      "unique_sites": 3,
+      "month_counts": "{\"6\": 3200, \"7\": 400, \"8\": 3200}",
+      "landsat_sentinel_gap_max_days": 3,
+      "lst_valid_n": 4846,
+      "ndvi_ndbi_valid_n": 5525,
+      "dynamic_world_valid_n": 4666,
+      "srtm_valid_n": 6800,
+      "era5_valid_n": 6800,
+      "common_abcd_n": 3604
+    }
+  ],
+  "dynamic_world": {
+    "valid_rows": 14371,
+    "missing_rows": 5229,
+    "probability_sum_min": 0.9999506899624999,
+    "probability_sum_median": 0.9999614902291,
+    "probability_sum_max": 0.99996773967,
+    "dominant_probability_class_counts": {
+      "built": 5943,
+      "crops": 2977,
+      "shrub_and_scrub": 1723,
+      "trees": 1341,
+      "bare": 1277,
+      "water": 660,
+      "grass": 450
+    },
+    "interpretation": "Mean Dynamic World class probabilities over the 300 m cell, not hard class labels or surveyed area fractions. Dominant class here is argmax of these mean probabilities."
+  },
+  "landsat_sentinel_gap_max_days": 3,
+  "era5_native_cells": 26,
+  "spatial_sites": 8,
+  "common_cohort_rows": 9690,
+  "common_cohort_city_counts": {
+    "İstanbul": 3604,
+    "Erzurum": 3595,
+    "Antalya": 2491
+  },
+  "season_coverage": "June-August acquisitions only; no spring/autumn/winter spatial scenes in this 49-scene data set."
+}

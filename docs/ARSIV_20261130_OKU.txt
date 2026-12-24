@@ -1,0 +1,11 @@
+30 KASIM 2026 DENETİM ADAYI
+
+1. ZIP'i yeni bir klasöre çıkar.
+2. Atlas_Denetim_2026_11_30.html dosyasını aç.
+3. docs/AUDIT_2026_11_30.md içinde yapılanlar ve yapılamayan 15 işi oku.
+
+Eski veriler, modeller ve eski HTML dosyaları korunmuştur.
+2026 aday verisi 17 Kasım'a kadar; değerlendirme kapsamları ayrı gösterilir.
+GEE C/D veri ve deneyleri erişim bekliyor. Yeni model eğitimi yapılmadı.
+GitHub'a push, üretim yayını ve mevcut DB/volume değişikliği yapılmadı.
+Eski Atlas_2026_Aday.html bu yeni teslimin arayüzü değildir.

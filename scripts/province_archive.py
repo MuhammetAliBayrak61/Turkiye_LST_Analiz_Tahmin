@@ -17,6 +17,7 @@ from rasterio.warp import transform_geom
 from rasterio.crs import CRS
 import hashlib
 import os
+import re
 
 PC="https://planetarycomputer.microsoft.com/api"
 CACHE=Path(os.environ.get('LST_PROVINCE_CACHE', 'cache/province'))
@@ -89,8 +90,22 @@ def zones(crs,affine):
     return rasterize(geoms,out_shape=(1200,1200),transform=Affine(*affine[:6]),dtype="uint8")
 
 def process(item,token):
-    path=CACHE/(item["id"]+".csv")
-    if path.exists():return path
+    scene_id=item["id"]
+    if not re.fullmatch(r"MOD11A2\.A\d{7}\.h\d{2}v\d{2}\.061\.\d+",scene_id):
+        raise ValueError("Invalid MODIS scene id")
+    scene_dir=CACHE/"scenes"/scene_id
+    path=scene_dir/"aggregate.csv"
+    sidecar=scene_dir/"source.json"
+    if scene_dir.exists():
+        if not path.is_file() or not sidecar.is_file():
+            raise RuntimeError("Incomplete atomic scene cache is preserved; choose a new cache namespace")
+        record=json.loads(sidecar.read_text(encoding="utf-8"))
+        from registry import sha256
+        raw=record.get("raw_sha256",{})
+        if record.get("scene_id")!=scene_id or record.get("aggregate_sha256")!=sha256(path) or \
+            not raw or any(not re.fullmatch(r"[a-f0-9]{64}",value) for value in raw.values()):
+            raise RuntimeError("Scene cache checksum failed; cached files are preserved")
+        return path
     p=item["properties"]
     mask=zones(p["proj:wkt2"],tuple(p["proj:transform"]))
     ids,counts=np.unique(mask,return_counts=True)
@@ -103,27 +118,31 @@ def process(item,token):
             if src.shape!=(1200,1200) or src.crs!=CRS.from_wkt(p['proj:wkt2']) or not src.transform.almost_equals(Affine(*p['proj:transform'][:6])):
                 raise ValueError('Raster grid differs from the catalogue grid')
             return src.read(1)
-    raw=raster("LST_Day_1km")
-    qc=raster("QC_Day")
-    good=qc_mask(raw,qc)
-    n=np.bincount(mask[good],minlength=82)
-    total=np.bincount(mask[good],weights=raw[good]*.02-273.15,minlength=82)
-    rows=[(FEATURES[i-1]["properties"]["name"],p["start_datetime"][:10],int(count),int(n[i]),total[i],item["id"].split(".")[2]) for i,count in zip(ids,counts) if i]
-    df=pd.DataFrame(rows,columns=["city","date","pixels","valid_pixels","total_c","tile"])
-    tmp=path.with_suffix("."+uuid4().hex+".tmp");df.to_csv(tmp,index=False);tmp.replace(path)
-    from provenance import atomic_json,now
+    from provenance import atomic_json,now,new_directory
     from registry import sha256
-    atomic_json(str(path)+'.source.json',dict(scene_id=item['id'],downloaded_at=now(),raw_sha256=hashes,
-        aggregate_sha256=sha256(path),assets={k:v['href'].split('?')[0] for k,v in item['assets'].items()},
-        grid_shape=[1200,1200],transform=p['proj:transform'],crs=p['proj:wkt2']))
+    with new_directory(scene_dir) as staging:
+        raw=raster("LST_Day_1km")
+        qc=raster("QC_Day")
+        good=qc_mask(raw,qc)
+        n=np.bincount(mask[good],minlength=82)
+        total=np.bincount(mask[good],weights=raw[good]*.02-273.15,minlength=82)
+        rows=[(FEATURES[i-1]["properties"]["name"],p["start_datetime"][:10],int(count),int(n[i]),total[i],scene_id.split(".")[2]) for i,count in zip(ids,counts) if i]
+        df=pd.DataFrame(rows,columns=["city","date","pixels","valid_pixels","total_c","tile"])
+        staged_csv=staging/"aggregate.csv"
+        df.to_csv(staged_csv,index=False)
+        atomic_json(staging/"source.json",dict(scene_id=scene_id,downloaded_at=now(),raw_sha256=hashes,
+            aggregate_sha256=sha256(staged_csv),assets={k:v["href"].split("?")[0] for k,v in item["assets"].items()},
+            grid_shape=[1200,1200],transform=p["proj:transform"],crs=p["proj:wkt2"]))
     return path
 def qc_mask(raw,qc):
     return (raw>=9158)&(raw<=17907)&((qc&3)<=1)&(((qc>>2)&3)==0)&((qc>>6)<=1)
 def combine(destination,baseline=None,scene_ids=None):
     latest={}
-    for f in sorted(CACHE.glob("MOD11A2*.csv")):
-        if scene_ids is not None and f.stem not in scene_ids:continue
-        latest[tuple(f.name.split(".")[1:3])]=f
+    cached_files=list(CACHE.glob("MOD11A2*.csv"))+list((CACHE/"scenes").glob("*/aggregate.csv"))
+    for f in sorted(cached_files):
+        scene_id=f.parent.name if f.parent.parent.name=="scenes" else f.stem
+        if scene_ids is not None and scene_id not in scene_ids:continue
+        latest[tuple(scene_id.split(".")[1:3])]=f
     paths=list(latest.values())
     if not paths: raise ValueError("İşlenmiş uydu karosu bulunamadı")
     df=pd.concat([pd.read_csv(p) for p in paths],ignore_index=True)
@@ -150,8 +169,9 @@ def combine(destination,baseline=None,scene_ids=None):
     if baseline is not None:
         old=pd.read_csv(baseline)
         new_keys=set(zip(df.city,df.date))
-        keep=[(c,d) not in new_keys for c,d in zip(old.city,old.date)]
-        df=pd.concat([old.loc[keep],df],ignore_index=True).sort_values(["city","date"])
+        if any((c,d) in new_keys for c,d in zip(old.city,old.date)):
+            raise ValueError("Archive overlap would replace existing observations")
+        df=pd.concat([old,df],ignore_index=True).sort_values(["city","date"])
     from data_quality import validate
     validate(df,"province")
     temporary=destination.with_suffix("."+uuid4().hex+".tmp")
@@ -193,7 +213,8 @@ def main():
     combine(a.output,a.baseline,{i['id'] for i in items})
     from data_quality import report
     from registry import sha256
-    records=[CACHE/(i['id']+'.csv.source.json') for i in items]
+    records=[CACHE/"scenes"/i["id"]/"source.json" if (CACHE/"scenes"/i["id"]/"source.json").exists()
+             else CACHE/(i["id"]+".csv.source.json") for i in items]
     atomic_json(str(a.output)+".audit.json",dict(**audit,status="validated_candidate",**report(a.output),
         baseline_sha256=sha256(a.baseline) if a.baseline else None,
         raw_provenance=[json.loads(p.read_text()) for p in records if p.exists()],

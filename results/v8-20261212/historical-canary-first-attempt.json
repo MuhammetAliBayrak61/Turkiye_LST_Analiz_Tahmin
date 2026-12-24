@@ -1,0 +1,5 @@
+{
+  "status": "failed_before_source_query",
+  "reason": "The first bounded canary attempted to set the EE deadline before initializing its API session. The SDK stopped at the local assertion, before the scene metadata/reduction request. The initialization order was corrected; the independently recorded retry completed one reduction.",
+  "date": "2025-07-04"
+}

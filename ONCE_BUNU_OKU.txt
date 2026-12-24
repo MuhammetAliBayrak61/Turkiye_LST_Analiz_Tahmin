@@ -1,11 +1,9 @@
-30 KASIM 2026 DENETİM ADAYI
+﻿Türkiye LST Bitirme Projesi • 21.12.2026 • V11.6
 
-1. ZIP'i yeni bir klasöre çıkar.
-2. Atlas_Denetim_2026_11_30.html dosyasını aç.
-3. docs/AUDIT_2026_11_30.md içinde yapılanlar ve yapılamayan 15 işi oku.
-
-Eski veriler, modeller ve eski HTML dosyaları korunmuştur.
-2026 aday verisi 17 Kasım'a kadar; değerlendirme kapsamları ayrı gösterilir.
-GEE C/D veri ve deneyleri erişim bekliyor. Yeni model eğitimi yapılmadı.
-GitHub'a push, üretim yayını ve mevcut DB/volume değişikliği yapılmadı.
-Eski Atlas_2026_Aday.html bu yeni teslimin arayüzü değildir.
+ZIP dosyasını ayrı bir klasöre çıkarıp Atlas_Guncel_V11.html dosyasını açın. Bu dosya V11.6 sürümüdür. Diğer HTML dosyaları arşivdir.
+Günlük hedef kartları Türkiye saatine göre ilerler. Çevrimdışı dosya yeni uydu verisi indirmez. 21 Aralık deneysel model hesapları sabit tarihlidir. Son MODIS dönemi 25 Kasım 2026'da başlamıştır.
+Otomatik tahmin için V11_6_OTOMATIK_TAHMIN.md dosyasına bakın. Tek sahnelik 2023 hata tablosu ekrandan kaldırıldı. Araştırma verileri korundu.
+Kurulum için KURULUM_VE_CALISTIRMA.md, model bilgisi için MODELLER_VE_EGITIM.md dosyasını okuyun.
+Paket dosyalarının SHA-256 değerleri PAKET_KONTROL.json içindedir. Önceki sürüm raporları kendi tarihlerine aittir.
+Yerel parolalar, OAuth bilgileri, sanal ortamlar ve derleme önbellekleri dahil değildir.
+Belgeler ve testler 23.12.2026 tarihinde güncellendi. Önce README.md, ardından docs/NIHAI_PROJE_RAPORU.md dosyasını okuyun. Atlas, veri ve modeller 21.12.2026 V11.6 ile aynıdır.

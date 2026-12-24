@@ -1,0 +1,40 @@
+{
+  "metadatabase": {
+    "status": "healthy"
+  },
+  "scheduler": {
+    "status": "healthy",
+    "latest_scheduler_heartbeat": "2026-12-17T16:08:42.718094+03:00",
+    "detailed_status": "healthy",
+    "instances": [
+      {
+        "hostname": "9c5e286704c2",
+        "latest_scheduler_heartbeat": "2026-12-17T16:08:42.718094+03:00"
+      }
+    ]
+  },
+  "triggerer": {
+    "status": "healthy",
+    "latest_triggerer_heartbeat": "2026-12-17T16:08:42.572393+03:00",
+    "detailed_status": "healthy",
+    "instances": [
+      {
+        "hostname": "9c5e286704c2",
+        "latest_triggerer_heartbeat": "2026-12-17T16:08:42.572393+03:00",
+        "team_names": []
+      }
+    ]
+  },
+  "dag_processor": {
+    "status": "healthy",
+    "latest_dag_processor_heartbeat": "2026-12-17T16:08:42.393919+03:00",
+    "detailed_status": "healthy",
+    "instances": [
+      {
+        "hostname": "9c5e286704c2",
+        "latest_dag_processor_heartbeat": "2026-12-17T16:08:42.393919+03:00",
+        "bundle_names": null
+      }
+    ]
+  }
+}

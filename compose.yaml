@@ -30,8 +30,7 @@ services:
   web:
     build: .
     environment:
-      ConnectionStrings__Lst: Host=db;Database=lst;Username=lst
-      PGPASSWORD: ${LST_DB_PASSWORD}
+      ConnectionStrings__Lst: "Host=db;Database=lst;Username=lst;Password=${LST_DB_PASSWORD}"
     ports:
       - "127.0.0.1:5274:8080"
     depends_on:

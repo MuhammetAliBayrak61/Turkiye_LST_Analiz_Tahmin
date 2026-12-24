@@ -38,9 +38,24 @@ def main():
                 def score(model):
                     return np.mean([mean_squared_error(y.iloc[b],model.fit(X.iloc[a],y.iloc[a]).predict(X.iloc[b])) for a,b in folds])
                 best=min(options,key=score).fit(X,y)
-                pred=best.predict(test[inputs])
-                joblib.dump(best,args.out/"models"/f"{tag}-{city}-{name}.joblib",compress=3)
-                records.append(dict(city=city,model=name,group=tag,**metrics(test.lst,pred)))
+                base=args.out/"models"/f"{tag}-{city}-{name}"
+                if name=="XGBoost":
+                    artifact=base.with_suffix(".json")
+                    best.save_model(str(artifact))
+                    restored=XGBRegressor();restored.load_model(str(artifact))
+                    artifact_format="xgboost-json"
+                else:
+                    artifact=base.with_suffix(".joblib")
+                    joblib.dump(best,artifact,compress=3)
+                    restored=joblib.load(artifact)
+                    artifact_format="joblib"
+                probe=X.head(min(32,len(X)))
+                np.testing.assert_allclose(best.predict(probe),restored.predict(probe),rtol=1e-6,atol=1e-6,
+                                           err_msg=f"{name} model serialization changed predictions")
+                pred=restored.predict(test[inputs])
+                from registry import sha256
+                records.append(dict(city=city,model=name,group=tag,artifact=artifact.name,format=artifact_format,
+                                    model_version=sha256(artifact),**metrics(test.lst,pred)))
                 part=test[["city","date","lat","lon","lst","block"]].copy()
                 part["pred"]=pred
                 part.to_csv(args.out/"results"/f"points-{tag}-{city}-{name}.csv",index=False)

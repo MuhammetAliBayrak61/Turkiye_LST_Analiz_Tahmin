@@ -1,0 +1,60 @@
+{
+  "status": "ARŞİV",
+  "reason": "XGBoost bellek görüntüsü güncel ortamda açılmıyor. Dosyalar korunur, çıkarımda kullanılmaz.",
+  "checked_on": "2026-12-23",
+  "xgboost": "3.4.1",
+  "replacement": [
+    "results/spatial-ab-final-2026-12-05",
+    "results/spatial-experiments/gee49-abcd-20261205-v1/models"
+  ],
+  "files": {
+    "models/A-Antalya-XGBoost.joblib": {
+      "sha256": "4fd34ce00320b7a54557d4e734813b2e459d6a5e04417a30461430a335659ecb",
+      "error": "input stream corrupted"
+    },
+    "models/A-Erzurum-XGBoost.joblib": {
+      "sha256": "abd52182c7c9ce9e5f090bd833897de252cd1275fa1a064befaf7f36fc7c23ca",
+      "error": "input stream corrupted"
+    },
+    "models/B-Antalya-XGBoost.joblib": {
+      "sha256": "40caf3d96962f56ae6a0170528f708ead161ddab622e41bbcf3959daee1a3213",
+      "error": "input stream corrupted"
+    },
+    "models/B-Erzurum-XGBoost.joblib": {
+      "sha256": "326cc748666dd0fd5395ec94333bdd59abca77c8d2cdc633e5c8b60d4edcb830",
+      "error": "input stream corrupted"
+    },
+    "results/revision/spatial-blocked/Antalya-A-XGBoost.joblib": {
+      "sha256": "549e8a18c710f933a0ecb5c52ff6c6d538c6069b17b2080c8b7e1b2dfb08623e",
+      "error": "input stream corrupted"
+    },
+    "results/revision/spatial-blocked/Antalya-B-XGBoost.joblib": {
+      "sha256": "8860bec81157472fc177a33646d881da799c136db1db4cdbbf8b40780558ab08",
+      "error": "input stream corrupted"
+    },
+    "results/revision/spatial-blocked/Erzurum-A-XGBoost.joblib": {
+      "sha256": "08f281b7366aefba612d8b4f08a7d12785c264d093ee4f906e83e6134b86e01d",
+      "error": "input stream corrupted"
+    },
+    "results/revision/spatial-blocked/Erzurum-B-XGBoost.joblib": {
+      "sha256": "d39fb1d1a070512170af17620e89431359c0c60bf73b0af93e696eacae01df68",
+      "error": "input stream corrupted"
+    },
+    "results/summer-trial/Antalya-A-XGBoost.joblib": {
+      "sha256": "390b7af28af0af30289f016c7f7fe1260ef1e4cd84e81ff9b26efc050041e37f",
+      "error": "input stream corrupted"
+    },
+    "results/summer-trial/Antalya-B-XGBoost.joblib": {
+      "sha256": "8860bec81157472fc177a33646d881da799c136db1db4cdbbf8b40780558ab08",
+      "error": "input stream corrupted"
+    },
+    "results/summer-trial/Erzurum-A-XGBoost.joblib": {
+      "sha256": "08f281b7366aefba612d8b4f08a7d12785c264d093ee4f906e83e6134b86e01d",
+      "error": "input stream corrupted"
+    },
+    "results/summer-trial/Erzurum-B-XGBoost.joblib": {
+      "sha256": "d39fb1d1a070512170af17620e89431359c0c60bf73b0af93e696eacae01df68",
+      "error": "input stream corrupted"
+    }
+  }
+}

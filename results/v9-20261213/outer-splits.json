@@ -1,0 +1,78 @@
+[
+  {
+    "heldout_city": "Antalya",
+    "train_n": 4842,
+    "test_n": 491,
+    "train_years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "test_scene_dates": [
+      "2024-06-19",
+      "2025-08-18"
+    ],
+    "train_blocks": 5,
+    "test_sites": 2,
+    "train_lst_mean_c": 38.58549125572404,
+    "train_lst_sd_c": 5.859306030384821,
+    "test_lst_mean_c": 47.515714396432585,
+    "test_lst_sd_c": 4.317412018020765,
+    "target_test_is_blind": false
+  },
+  {
+    "heldout_city": "Erzurum",
+    "train_n": 4191,
+    "test_n": 944,
+    "train_years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "test_scene_dates": [
+      "2024-06-02",
+      "2024-08-29",
+      "2025-06-22",
+      "2025-08-24"
+    ],
+    "train_blocks": 5,
+    "test_sites": 3,
+    "train_lst_mean_c": 40.90628838958993,
+    "train_lst_sd_c": 5.946295673188734,
+    "test_lst_mean_c": 37.13417829146737,
+    "test_lst_sd_c": 3.9379980961918855,
+    "target_test_is_blind": false
+  },
+  {
+    "heldout_city": "İstanbul",
+    "train_n": 4651,
+    "test_n": 1413,
+    "train_years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "test_scene_dates": [
+      "2024-06-10",
+      "2024-08-29",
+      "2025-06-05",
+      "2025-08-24"
+    ],
+    "train_blocks": 4,
+    "test_sites": 3,
+    "train_lst_mean_c": 39.39660284767293,
+    "train_lst_sd_c": 5.509324894759692,
+    "test_lst_mean_c": 40.044871534529726,
+    "test_lst_sd_c": 4.8802309945164914,
+    "target_test_is_blind": false
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "schema": "turkiye-lst-spatial-feature-importance/v1",
+  "experiment_id": "gee49-abcd-20261205-v1",
+  "experiment_package_manifest_sha256": "20f3902359b6654c2a5c1cd616055e8f0de3f6e8a8de3f35c983f2c34b70b98c",
+  "cohort_sha256": "4a2ca97afd0a4e0b966de0590959f05558f10935b1e962c64d203a41982e2a22",
+  "model_count": 48,
+  "contribution_rows": 408,
+  "independent_test_rows_read": false,
+  "model_selection_performed": false,
+  "interpretation": "Descriptive model-native parameters only. Impurity/gain and coefficient scales differ across estimators; contributions are not causal effects.",
+  "feature_importance_sha256": "da938f10871ec77fcb186de0d5a45cfc81e0722105f46074544d3d914fc7af04"
+}

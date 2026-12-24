@@ -1,0 +1,20 @@
+{
+  "version": "3dbea3c085c552255453fd5c689989cb09089c6ca1347648d3baceeac686b4e4",
+  "trained_at": "2026-12-05T11:32:35.488472+00:00",
+  "training_end_year": 2022,
+  "archive_end": "2025-12-27",
+  "model": "XGBoost",
+  "mode": "province",
+  "scope": "province",
+  "features": [
+    "lst"
+  ],
+  "schema_version": 2,
+  "files": {
+    "province-XGBoost.json": "692994e9321ca5609dad6746875244d757588b156c6aa952d804bd89a9725b24",
+    "province-XGBoost-preprocess.joblib": "8967077a575a3b2e0c0b6275f19052dfe53b1307a82d530264ea2d2ccee0e203"
+  },
+  "window": 24,
+  "input_width": 3,
+  "training_data_sha256": "41543010cb4f8648b23a7bb6431950003c4646f7f9ff643193761c1abe9864b6"
+}

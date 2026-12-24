@@ -1,0 +1,20 @@
+{
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "time": "2026-12-06T11:07:48.131216+00:00",
+  "status": "passed",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "rasterio": "1.5.2",
+    "keras": "3.15.1",
+    "jax[cpu]": "0.12.0.1",
+    "earthengine-api": "1.7.52",
+    "psycopg[binary]": "3.3.8",
+    "pyshp": "3.1.8",
+    "shapely": "2.2.0",
+    "xgboost": "3.4.1"
+  }
+}

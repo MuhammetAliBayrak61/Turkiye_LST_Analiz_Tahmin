@@ -1,0 +1,28 @@
+{
+  "mode": "uni",
+  "data": "data/modis.csv",
+  "data_sha256": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf",
+  "features": [
+    "lst"
+  ],
+  "start_year": 2003,
+  "train_end": 2021,
+  "validation_end": 2023,
+  "test_end": 2025,
+  "windows": [
+    8,
+    16,
+    24
+  ],
+  "epochs": 15,
+  "seed": 42,
+  "created_at": "2026-12-05T11:31:27.477545+00:00",
+  "model_selection": "validation_only",
+  "test_rule": "LSTM/XGBoost use every observed independent target; Seasonal Naive is scored only when its 46-period target exists",
+  "target_populations": {
+    "common_three": 2418,
+    "paired_models": 1798,
+    "without_naive": 186
+  },
+  "holdout_cities": []
+}

@@ -1,0 +1,942 @@
+{
+  "schema": "turkiye-lst-gee49-spatial-dataset/v1",
+  "created_at": "2026-12-05T19:36:03.519502+00:00",
+  "approval_scope": "49 previously approved scenes, 400 cells per scene; no additional GEE processing",
+  "source_table": "data/summer.csv",
+  "source_table_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911",
+  "scene_count": 49,
+  "cell_rows": 19600,
+  "expected_rows": 19600,
+  "scene_inventory": [
+    {
+      "scene": 1,
+      "city": "Antalya",
+      "site": "elmali",
+      "date": "2018-06-28",
+      "path": "scene-01-antalya-elmali-2018-06-28.csv",
+      "rows": 400
+    },
+    {
+      "scene": 2,
+      "city": "Antalya",
+      "site": "elmali",
+      "date": "2020-08-27",
+      "path": "scene-02-antalya-elmali-2020-08-27.csv",
+      "rows": 400
+    },
+    {
+      "scene": 3,
+      "city": "Antalya",
+      "site": "elmali",
+      "date": "2021-06-20",
+      "path": "scene-03-antalya-elmali-2021-06-20.csv",
+      "rows": 400
+    },
+    {
+      "scene": 4,
+      "city": "Antalya",
+      "site": "elmali",
+      "date": "2023-08-04",
+      "path": "scene-04-antalya-elmali-2023-08-04.csv",
+      "rows": 400
+    },
+    {
+      "scene": 5,
+      "city": "Antalya",
+      "site": "elmali",
+      "date": "2024-06-19",
+      "path": "scene-05-antalya-elmali-2024-06-19.csv",
+      "rows": 400
+    },
+    {
+      "scene": 6,
+      "city": "Antalya",
+      "site": "merkez",
+      "date": "2018-08-15",
+      "path": "scene-06-antalya-merkez-2018-08-15.csv",
+      "rows": 400
+    },
+    {
+      "scene": 7,
+      "city": "Antalya",
+      "site": "merkez",
+      "date": "2019-06-15",
+      "path": "scene-07-antalya-merkez-2019-06-15.csv",
+      "rows": 400
+    },
+    {
+      "scene": 8,
+      "city": "Antalya",
+      "site": "merkez",
+      "date": "2021-08-23",
+      "path": "scene-08-antalya-merkez-2021-08-23.csv",
+      "rows": 400
+    },
+    {
+      "scene": 9,
+      "city": "Antalya",
+      "site": "merkez",
+      "date": "2022-06-15",
+      "path": "scene-09-antalya-merkez-2022-06-15.csv",
+      "rows": 400
+    },
+    {
+      "scene": 10,
+      "city": "Antalya",
+      "site": "merkez",
+      "date": "2024-08-23",
+      "path": "scene-10-antalya-merkez-2024-08-23.csv",
+      "rows": 400
+    },
+    {
+      "scene": 11,
+      "city": "Antalya",
+      "site": "merkez",
+      "date": "2025-06-23",
+      "path": "scene-11-antalya-merkez-2025-06-23.csv",
+      "rows": 400
+    },
+    {
+      "scene": 12,
+      "city": "Antalya",
+      "site": "saklikent",
+      "date": "2019-08-18",
+      "path": "scene-12-antalya-saklikent-2019-08-18.csv",
+      "rows": 400
+    },
+    {
+      "scene": 13,
+      "city": "Antalya",
+      "site": "saklikent",
+      "date": "2020-06-17",
+      "path": "scene-13-antalya-saklikent-2020-06-17.csv",
+      "rows": 400
+    },
+    {
+      "scene": 14,
+      "city": "Antalya",
+      "site": "saklikent",
+      "date": "2022-08-18",
+      "path": "scene-14-antalya-saklikent-2022-08-18.csv",
+      "rows": 400
+    },
+    {
+      "scene": 15,
+      "city": "Antalya",
+      "site": "saklikent",
+      "date": "2023-06-10",
+      "path": "scene-15-antalya-saklikent-2023-06-10.csv",
+      "rows": 400
+    },
+    {
+      "scene": 16,
+      "city": "Antalya",
+      "site": "saklikent",
+      "date": "2025-08-18",
+      "path": "scene-16-antalya-saklikent-2025-08-18.csv",
+      "rows": 400
+    },
+    {
+      "scene": 17,
+      "city": "Erzurum",
+      "site": "merkez",
+      "date": "2018-08-21",
+      "path": "gee-pilot-erzurum-20261205b.csv",
+      "rows": 400
+    },
+    {
+      "scene": 18,
+      "city": "Erzurum",
+      "site": "merkez",
+      "date": "2019-06-05",
+      "path": "scene-18-erzurum-merkez-2019-06-05.csv",
+      "rows": 400
+    },
+    {
+      "scene": 19,
+      "city": "Erzurum",
+      "site": "merkez",
+      "date": "2021-08-29",
+      "path": "scene-19-erzurum-merkez-2021-08-29.csv",
+      "rows": 400
+    },
+    {
+      "scene": 20,
+      "city": "Erzurum",
+      "site": "merkez",
+      "date": "2022-06-06",
+      "path": "scene-20-erzurum-merkez-2022-06-06.csv",
+      "rows": 400
+    },
+    {
+      "scene": 21,
+      "city": "Erzurum",
+      "site": "merkez",
+      "date": "2024-08-29",
+      "path": "scene-21-erzurum-merkez-2024-08-29.csv",
+      "rows": 400
+    },
+    {
+      "scene": 22,
+      "city": "Erzurum",
+      "site": "merkez",
+      "date": "2025-06-22",
+      "path": "scene-22-erzurum-merkez-2025-06-22.csv",
+      "rows": 400
+    },
+    {
+      "scene": 23,
+      "city": "Erzurum",
+      "site": "palandoken",
+      "date": "2018-06-27",
+      "path": "scene-23-erzurum-palandoken-2018-06-27.csv",
+      "rows": 400
+    },
+    {
+      "scene": 24,
+      "city": "Erzurum",
+      "site": "palandoken",
+      "date": "2020-08-10",
+      "path": "scene-24-erzurum-palandoken-2020-08-10.csv",
+      "rows": 400
+    },
+    {
+      "scene": 25,
+      "city": "Erzurum",
+      "site": "palandoken",
+      "date": "2021-06-03",
+      "path": "scene-25-erzurum-palandoken-2021-06-03.csv",
+      "rows": 400
+    },
+    {
+      "scene": 26,
+      "city": "Erzurum",
+      "site": "palandoken",
+      "date": "2023-08-20",
+      "path": "scene-26-erzurum-palandoken-2023-08-20.csv",
+      "rows": 400
+    },
+    {
+      "scene": 27,
+      "city": "Erzurum",
+      "site": "palandoken",
+      "date": "2024-06-02",
+      "path": "scene-27-erzurum-palandoken-2024-06-02.csv",
+      "rows": 400
+    },
+    {
+      "scene": 28,
+      "city": "Erzurum",
+      "site": "pasinler",
+      "date": "2019-08-01",
+      "path": "scene-28-erzurum-pasinler-2019-08-01.csv",
+      "rows": 400
+    },
+    {
+      "scene": 29,
+      "city": "Erzurum",
+      "site": "pasinler",
+      "date": "2020-06-16",
+      "path": "scene-29-erzurum-pasinler-2020-06-16.csv",
+      "rows": 400
+    },
+    {
+      "scene": 30,
+      "city": "Erzurum",
+      "site": "pasinler",
+      "date": "2022-08-01",
+      "path": "scene-30-erzurum-pasinler-2022-08-01.csv",
+      "rows": 400
+    },
+    {
+      "scene": 31,
+      "city": "Erzurum",
+      "site": "pasinler",
+      "date": "2023-06-08",
+      "path": "scene-31-erzurum-pasinler-2023-06-08.csv",
+      "rows": 400
+    },
+    {
+      "scene": 32,
+      "city": "Erzurum",
+      "site": "pasinler",
+      "date": "2025-08-24",
+      "path": "scene-32-erzurum-pasinler-2025-08-24.csv",
+      "rows": 400
+    },
+    {
+      "scene": 33,
+      "city": "İstanbul",
+      "site": "beykoz",
+      "date": "2018-06-10",
+      "path": "gee-pilot-istanbul-20261205b.csv",
+      "rows": 400
+    },
+    {
+      "scene": 34,
+      "city": "İstanbul",
+      "site": "beykoz",
+      "date": "2020-08-02",
+      "path": "scene-34-istanbul-beykoz-2020-08-02.csv",
+      "rows": 400
+    },
+    {
+      "scene": 35,
+      "city": "İstanbul",
+      "site": "beykoz",
+      "date": "2021-06-18",
+      "path": "scene-35-istanbul-beykoz-2021-06-18.csv",
+      "rows": 400
+    },
+    {
+      "scene": 36,
+      "city": "İstanbul",
+      "site": "beykoz",
+      "date": "2023-08-03",
+      "path": "scene-36-istanbul-beykoz-2023-08-03.csv",
+      "rows": 400
+    },
+    {
+      "scene": 37,
+      "city": "İstanbul",
+      "site": "beykoz",
+      "date": "2024-06-10",
+      "path": "scene-37-istanbul-beykoz-2024-06-10.csv",
+      "rows": 400
+    },
+    {
+      "scene": 38,
+      "city": "İstanbul",
+      "site": "esenler",
+      "date": "2018-08-13",
+      "path": "scene-38-istanbul-esenler-2018-08-13.csv",
+      "rows": 400
+    },
+    {
+      "scene": 39,
+      "city": "İstanbul",
+      "site": "esenler",
+      "date": "2019-06-13",
+      "path": "scene-39-istanbul-esenler-2019-06-13.csv",
+      "rows": 400
+    },
+    {
+      "scene": 40,
+      "city": "İstanbul",
+      "site": "esenler",
+      "date": "2021-07-20",
+      "path": "scene-40-istanbul-esenler-2021-07-20.csv",
+      "rows": 400
+    },
+    {
+      "scene": 41,
+      "city": "İstanbul",
+      "site": "esenler",
+      "date": "2021-08-05",
+      "path": "scene-41-istanbul-esenler-2021-08-05.csv",
+      "rows": 400
+    },
+    {
+      "scene": 42,
+      "city": "İstanbul",
+      "site": "esenler",
+      "date": "2022-06-21",
+      "path": "scene-42-istanbul-esenler-2022-06-21.csv",
+      "rows": 400
+    },
+    {
+      "scene": 43,
+      "city": "İstanbul",
+      "site": "esenler",
+      "date": "2024-08-29",
+      "path": "scene-43-istanbul-esenler-2024-08-29.csv",
+      "rows": 400
+    },
+    {
+      "scene": 44,
+      "city": "İstanbul",
+      "site": "esenler",
+      "date": "2025-06-05",
+      "path": "scene-44-istanbul-esenler-2025-06-05.csv",
+      "rows": 400
+    },
+    {
+      "scene": 45,
+      "city": "İstanbul",
+      "site": "silivri",
+      "date": "2019-08-07",
+      "path": "scene-45-istanbul-silivri-2019-08-07.csv",
+      "rows": 400
+    },
+    {
+      "scene": 46,
+      "city": "İstanbul",
+      "site": "silivri",
+      "date": "2020-06-22",
+      "path": "scene-46-istanbul-silivri-2020-06-22.csv",
+      "rows": 400
+    },
+    {
+      "scene": 47,
+      "city": "İstanbul",
+      "site": "silivri",
+      "date": "2022-08-08",
+      "path": "scene-47-istanbul-silivri-2022-08-08.csv",
+      "rows": 400
+    },
+    {
+      "scene": 48,
+      "city": "İstanbul",
+      "site": "silivri",
+      "date": "2023-06-07",
+      "path": "scene-48-istanbul-silivri-2023-06-07.csv",
+      "rows": 400
+    },
+    {
+      "scene": 49,
+      "city": "İstanbul",
+      "site": "silivri",
+      "date": "2025-08-24",
+      "path": "scene-49-istanbul-silivri-2025-08-24.csv",
+      "rows": 400
+    }
+  ],
+  "source_files": [
+    {
+      "scene": 1,
+      "path": "scene-01-antalya-elmali-2018-06-28.csv",
+      "sha256": "806298adf868d4aab78c1c4b91bf4b6e8f022a726b296157f18f62388d058068",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-49batches-20261205b\\batch-01\\scene-01-antalya-elmali-2018-06-28.csv.audit.json",
+      "audit_sha256": "3c481dd125f72fe64cf0ffe4340f88c4a63e33f61fe1124815101fe14daa6d20",
+      "script_sha256": "058e042f3a57a0f9903656c039ca7bed9d27fe9ff5013b6113e69e1c9cbce62f",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 2,
+      "path": "scene-02-antalya-elmali-2020-08-27.csv",
+      "sha256": "d094c25c38717a0a9fb09d79f1fbe2dac5e3f2249baaf26a844efef713d07814",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-49batches-20261205b\\batch-01\\scene-02-antalya-elmali-2020-08-27.csv.audit.json",
+      "audit_sha256": "c9b213c552d1119a7c47cba7e9e726a22c9203c8bd0ac7c7cd0f05b298691ebe",
+      "script_sha256": "058e042f3a57a0f9903656c039ca7bed9d27fe9ff5013b6113e69e1c9cbce62f",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 3,
+      "path": "scene-03-antalya-elmali-2021-06-20.csv",
+      "sha256": "387325d41c0b87f01de007b52020439e5346252b3b38fab047b248b4404b81d2",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-49batches-20261205b\\batch-01\\scene-03-antalya-elmali-2021-06-20.csv.audit.json",
+      "audit_sha256": "40cb58ca1ba073a1cd699525829684248343a7726593bc7bbbb6f78a12fff6b8",
+      "script_sha256": "058e042f3a57a0f9903656c039ca7bed9d27fe9ff5013b6113e69e1c9cbce62f",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 4,
+      "path": "scene-04-antalya-elmali-2023-08-04.csv",
+      "sha256": "322d68d5ac44f8ca670f50a821fdcac9238eec44db9ca8052c49fb18c616bdea",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-49batches-20261205b\\batch-01\\scene-04-antalya-elmali-2023-08-04.csv.audit.json",
+      "audit_sha256": "d0a71c7ef7d508fffbabae680c4f7603097661eb1c4512fef6977219cd9e541a",
+      "script_sha256": "058e042f3a57a0f9903656c039ca7bed9d27fe9ff5013b6113e69e1c9cbce62f",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 5,
+      "path": "scene-05-antalya-elmali-2024-06-19.csv",
+      "sha256": "532adcc9e69a69a0d232cf37a004d1c0b820c2d166d8cfe619aeacf57d62abfe",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-49batches-20261205b\\batch-01\\scene-05-antalya-elmali-2024-06-19.csv.audit.json",
+      "audit_sha256": "e3a7a74deebca3a891cfab71ef07d5a435f0f03641d51e8e69f711556e3cd484",
+      "script_sha256": "058e042f3a57a0f9903656c039ca7bed9d27fe9ff5013b6113e69e1c9cbce62f",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 6,
+      "path": "scene-06-antalya-merkez-2018-08-15.csv",
+      "sha256": "aeafa034dcc6536cb9a9e7f7b5f8c1ba80c3f5ff349f6a51a5466169027cff1d",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-49batches-20261205c\\batch-02\\scene-06-antalya-merkez-2018-08-15.csv.audit.json",
+      "audit_sha256": "22cb9d64cbc8143c247fbc309e713517c667da058d8422ab5633193ea719d04c",
+      "script_sha256": "b4175eb8e0b1f373b8614496a52b54e7c85e2f8a87013f1780bf848660a528c5",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 7,
+      "path": "scene-07-antalya-merkez-2019-06-15.csv",
+      "sha256": "5add48dd1ff56196d2c64e59b408f127a51272f966642b1be4e34267348a5901",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-49batches-20261205c\\batch-02\\scene-07-antalya-merkez-2019-06-15.csv.audit.json",
+      "audit_sha256": "0cbb12b88ca667336df2f2ec11aeb7e5cbc0be0edb9093eeaec8d1c2a9ea1bc9",
+      "script_sha256": "b4175eb8e0b1f373b8614496a52b54e7c85e2f8a87013f1780bf848660a528c5",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 8,
+      "path": "scene-08-antalya-merkez-2021-08-23.csv",
+      "sha256": "e6e4e3e12196925ddcaee41ce6464d94c69cad6fe9e45c7f68b40cd59d0ee910",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-49batches-20261205c\\batch-02\\scene-08-antalya-merkez-2021-08-23.csv.audit.json",
+      "audit_sha256": "1323333feb0c4b84037dbff4132bb7fc89962cfeef3d686da59286bb42d0a6d6",
+      "script_sha256": "b4175eb8e0b1f373b8614496a52b54e7c85e2f8a87013f1780bf848660a528c5",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 9,
+      "path": "scene-09-antalya-merkez-2022-06-15.csv",
+      "sha256": "91d5f93e2ae6579d5b85b9a8c4957555833bdb68a4304680764ce549fbf4a647",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-49batches-20261205c\\batch-02\\scene-09-antalya-merkez-2022-06-15.csv.audit.json",
+      "audit_sha256": "06dbb540f60387248951d3c678f0392951d7319383aea2856d5ff8cd8627b461",
+      "script_sha256": "b4175eb8e0b1f373b8614496a52b54e7c85e2f8a87013f1780bf848660a528c5",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 10,
+      "path": "scene-10-antalya-merkez-2024-08-23.csv",
+      "sha256": "981d55f67ba8e9e4262fe120e2a35a48d6d5b446e0c01da80f1d2dbe04959562",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-49batches-20261205c\\batch-02\\scene-10-antalya-merkez-2024-08-23.csv.audit.json",
+      "audit_sha256": "0d60ac2ecaf37c595b1a3ecd14cf93f3b2a63e14a5333e4c97519ad01d864539",
+      "script_sha256": "b4175eb8e0b1f373b8614496a52b54e7c85e2f8a87013f1780bf848660a528c5",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 11,
+      "path": "scene-11-antalya-merkez-2025-06-23.csv",
+      "sha256": "754f8b795e6b64add1db9cce1995a684af21a8babbd8a125cd4aedc49cd66647",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-49batches-20261205c\\batch-03\\scene-11-antalya-merkez-2025-06-23.csv.audit.json",
+      "audit_sha256": "9bcd8ac8b010b923f4476d365bafefe583aa39a88366d3bd682f7a7608ca29af",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 12,
+      "path": "scene-12-antalya-saklikent-2019-08-18.csv",
+      "sha256": "b31af8108d94ae1346b2dfb549a4a9e3a58bb3968759c38297ef11e743a8ec82",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-scene12-canary-20261205\\scene-12-antalya-saklikent-2019-08-18.csv.audit.json",
+      "audit_sha256": "4773f05d1e76c4bb7879361b6ca3436e0cec9f8aff11c5cdc4609dfeb75c615a",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 13,
+      "path": "scene-13-antalya-saklikent-2020-06-17.csv",
+      "sha256": "e4aef49654e8ecf3b96c05207a1126048e373500e33c089ea3af1b7c345835da",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-01\\scene-13-antalya-saklikent-2020-06-17.csv.audit.json",
+      "audit_sha256": "79c76ef2ca452e5a7a7ac9bf9d04cf4bccf3c163f184ba64b0d1be14777a20bb",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 14,
+      "path": "scene-14-antalya-saklikent-2022-08-18.csv",
+      "sha256": "c8cb877991e5a7740c868a2b46c63d857dbd3e58205964c4a1c197d3e051a25b",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-01\\scene-14-antalya-saklikent-2022-08-18.csv.audit.json",
+      "audit_sha256": "45b1890e183bf48e5573da508277f2a13b9cdbd690a075983465b843ceace176",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 15,
+      "path": "scene-15-antalya-saklikent-2023-06-10.csv",
+      "sha256": "a8bfe24582289d138e1574aec46870ec5626116ff39b7e73c0481562b8f3e727",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-01\\scene-15-antalya-saklikent-2023-06-10.csv.audit.json",
+      "audit_sha256": "2661e91d806682a6e4f04448d16db217fa4687fd40dc3a6af95e12260c17be10",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 16,
+      "path": "scene-16-antalya-saklikent-2025-08-18.csv",
+      "sha256": "5c0e36571a6d763141a678d5c989aee185f5fbe4fc9f1bffc04bab6d1f195bc6",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-01\\scene-16-antalya-saklikent-2025-08-18.csv.audit.json",
+      "audit_sha256": "d177e5138bbcd68bfb2277781171a4bab3e89748d03dd03c3828c1cf31ed0295",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 17,
+      "path": "gee-pilot-erzurum-20261205b.csv",
+      "sha256": "63f85d0d939287c0abc0021155dde67fd53f30af51e168cb4fd2eef05be8186f",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-pilot-erzurum-20261205b.csv.audit.json",
+      "audit_sha256": "fab4c4ddb820f5bf7e3799ca3326bba15308195333064c6e9561bc868d7808f9",
+      "script_sha256": "012f154c34529917d9ae43dce34e88770e08c03576bc25ee32652f95f7a0f09e",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 18,
+      "path": "scene-18-erzurum-merkez-2019-06-05.csv",
+      "sha256": "cee54a8f086d3016cf7ab1ecadcda7433d756d51c0b3d69eeb76988bfe46b7f3",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-01\\scene-18-erzurum-merkez-2019-06-05.csv.audit.json",
+      "audit_sha256": "23100327ee9c0c3e26ff19282c0e0ac826769fc01098f806b47707db4fb36fb4",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 19,
+      "path": "scene-19-erzurum-merkez-2021-08-29.csv",
+      "sha256": "708b46b09de87423d34148854d5f58d9c46def29ea79339df6ef329ff02e8497",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-02\\scene-19-erzurum-merkez-2021-08-29.csv.audit.json",
+      "audit_sha256": "d8adbdf345026c4ecc88052229074ad93fda8807017391581cd79b3408e2c537",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 20,
+      "path": "scene-20-erzurum-merkez-2022-06-06.csv",
+      "sha256": "0127c4b04c9eaae1e1121e08c2763b18652defa79a4ac4092744194d465c5d90",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-02\\scene-20-erzurum-merkez-2022-06-06.csv.audit.json",
+      "audit_sha256": "3c076f1ee9708cf1aa669888322ecc6b4fccd4d80ada611fad404b89c712273e",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 21,
+      "path": "scene-21-erzurum-merkez-2024-08-29.csv",
+      "sha256": "924455363b89074e0913f70dd114ae1db4cb403c342d7a9ad9bd1845e7c21b67",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-02\\scene-21-erzurum-merkez-2024-08-29.csv.audit.json",
+      "audit_sha256": "961356d63053a0c9f1aa7bd66a1ba9ce4189af683cbf38256aba3257d39033c4",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 22,
+      "path": "scene-22-erzurum-merkez-2025-06-22.csv",
+      "sha256": "53fe772110c1bc83ae1eb31605508cb05890571f90ca393a858e21fcafbc2454",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-02\\scene-22-erzurum-merkez-2025-06-22.csv.audit.json",
+      "audit_sha256": "f54f679ddeb97c3174c6af3d2ecfec7601f0e6073e934650453c80be60f85843",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 23,
+      "path": "scene-23-erzurum-palandoken-2018-06-27.csv",
+      "sha256": "0cc47a1cc6bf8631d23cb9e71fb4246c15578866cda5f74e6b5cf9efb3cb6f69",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-02\\scene-23-erzurum-palandoken-2018-06-27.csv.audit.json",
+      "audit_sha256": "4d273d8cdb1310f48103721662434a572b850610024c084ac9afd6dfff8d6586",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 24,
+      "path": "scene-24-erzurum-palandoken-2020-08-10.csv",
+      "sha256": "8222d7f4592d383bec3493d93a664512cda3a12bd2a4589a1498f87f5be164e1",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-03\\scene-24-erzurum-palandoken-2020-08-10.csv.audit.json",
+      "audit_sha256": "502f60d38b8d26f151b3a715fa7aacbb058951f55c5087a03d1ca29641e970fc",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 25,
+      "path": "scene-25-erzurum-palandoken-2021-06-03.csv",
+      "sha256": "afdd059e0f7e36d8c75ce6b3b172c732a5d90c41b6020aa2e1e3cd892fd5a59b",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-03\\scene-25-erzurum-palandoken-2021-06-03.csv.audit.json",
+      "audit_sha256": "21d847bc6c3061b2cb725ce7897db62d3dbba748d7a057fa43bf1f255a4bfa70",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 26,
+      "path": "scene-26-erzurum-palandoken-2023-08-20.csv",
+      "sha256": "15335bf6a3333d0c311bdfed6018e2770b438de48c417231c855c2b6d271a212",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-03\\scene-26-erzurum-palandoken-2023-08-20.csv.audit.json",
+      "audit_sha256": "3674ae3fd9626b244cd4ac8adb81d433a2c2b8e73378ade8245a85c8c7bac98b",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 27,
+      "path": "scene-27-erzurum-palandoken-2024-06-02.csv",
+      "sha256": "9fd732cb41a764b77d1ee884012c29ae795f6544fe196cb4d25feb1d4e863607",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-03\\scene-27-erzurum-palandoken-2024-06-02.csv.audit.json",
+      "audit_sha256": "b93eb1ec2169feccbcbfe5d85e5e69fdbb36de8064fcecead2400b6f16719990",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 28,
+      "path": "scene-28-erzurum-pasinler-2019-08-01.csv",
+      "sha256": "0adf2666ca21e814b161e1c518191fe94c4c5b715d19dcc995a7782bcee20367",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-03\\scene-28-erzurum-pasinler-2019-08-01.csv.audit.json",
+      "audit_sha256": "a2bc36c373a84b1292e1f2dd17e8b24541317a5e6ac10a66ee759a36918fd086",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 29,
+      "path": "scene-29-erzurum-pasinler-2020-06-16.csv",
+      "sha256": "28f05db492258fdfdfa59ea7114d3cd7a50271e9b9c4d5553bb8a6021005470e",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-04\\scene-29-erzurum-pasinler-2020-06-16.csv.audit.json",
+      "audit_sha256": "d08a8eafd7037d40610ede0d135335436cc61e2e3f27d388f1b720db44aa6c7d",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 30,
+      "path": "scene-30-erzurum-pasinler-2022-08-01.csv",
+      "sha256": "4653627b6af049ef0a1110886d6919a1bd8e701afc800864b9637020b7f06cb7",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-04\\scene-30-erzurum-pasinler-2022-08-01.csv.audit.json",
+      "audit_sha256": "e78ccbcf6a24643118e570be73ed8a0834da20d3d4cbf6956400260c593c2919",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 31,
+      "path": "scene-31-erzurum-pasinler-2023-06-08.csv",
+      "sha256": "bff9a1876e2eff9b5c80513302c45b58c39de237b72f7372f85a3211c824c83e",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-04\\scene-31-erzurum-pasinler-2023-06-08.csv.audit.json",
+      "audit_sha256": "bcc3a42f7448dcb1a8301892f251cdcc9731964814fa23732acb29eb6a4346fd",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 32,
+      "path": "scene-32-erzurum-pasinler-2025-08-24.csv",
+      "sha256": "d85fa11467553e35e91718000734970fb9b6458f9eeb23c752d629847164ed4e",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\outputs\\gee-cd-approved-city-canary-evidence-20261205\\scene-32-erzurum-pasinler-2025-08-24.csv.audit.json",
+      "audit_sha256": "4862b0d1319fb62b9e4bf51427e3b8dbca3a5783d9be671bc1131673900171ed",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 33,
+      "path": "gee-pilot-istanbul-20261205b.csv",
+      "sha256": "ac6dc99f66237471c9ff53de8570f21bb8034e1b619ff16ff600ef2c8f71c54a",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-pilot-istanbul-20261205b.csv.audit.json",
+      "audit_sha256": "5eefb036d7ada79453a47510cd97e0cbd8f6faf82c206f2e9b992f37b1116e7a",
+      "script_sha256": "012f154c34529917d9ae43dce34e88770e08c03576bc25ee32652f95f7a0f09e",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 34,
+      "path": "scene-34-istanbul-beykoz-2020-08-02.csv",
+      "sha256": "f6f886bf9ef8474ac3124ac04d594b768433d01e22ead32632d2a416b04cfe13",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-04\\scene-34-istanbul-beykoz-2020-08-02.csv.audit.json",
+      "audit_sha256": "2868f90f94e2297816a2cf6c00b06678885a899d572c178d3e71a8990e9cbd31",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 35,
+      "path": "scene-35-istanbul-beykoz-2021-06-18.csv",
+      "sha256": "fddcdebbf69a15bd4e3bc5ea6a46d9d76c1f0116cf958a31c231d6b18026a4f5",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-04\\scene-35-istanbul-beykoz-2021-06-18.csv.audit.json",
+      "audit_sha256": "e11de9db258514c9f4244c3f9f8f06b0c83f5e9632f2f44fdfb8529e1e392a6d",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 36,
+      "path": "scene-36-istanbul-beykoz-2023-08-03.csv",
+      "sha256": "28b7b377f57d3085cefce09285fbf528cf2a371353e3b6edbd10cde77cbab5cf",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-05\\scene-36-istanbul-beykoz-2023-08-03.csv.audit.json",
+      "audit_sha256": "403847a3701425fea7c692e45c75d6c9a3a924f71b5e020b54a69d6900ce7455",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 37,
+      "path": "scene-37-istanbul-beykoz-2024-06-10.csv",
+      "sha256": "564e50b005113c32d69f7ee12c04637605dab18c31999b07c4aab0ce0c1e2fad",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-05\\scene-37-istanbul-beykoz-2024-06-10.csv.audit.json",
+      "audit_sha256": "db56f5d1dc2b040912c2fc89fe7fe4d2ac658f6265798d8f7808b41e159113d9",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 38,
+      "path": "scene-38-istanbul-esenler-2018-08-13.csv",
+      "sha256": "f16877c814467a39978533225b776f23498b165c630335941ce13674e001452c",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-05\\scene-38-istanbul-esenler-2018-08-13.csv.audit.json",
+      "audit_sha256": "bf6889cddbd74f03a56ec078bc25a7528c8cef98a77dd8ed2ebf48705eeb807a",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 39,
+      "path": "scene-39-istanbul-esenler-2019-06-13.csv",
+      "sha256": "ee2d326c2ddb4f56ef4d94eb9cc82966992bb9fe117b87fd7303cfd1dc5e2be2",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-05\\scene-39-istanbul-esenler-2019-06-13.csv.audit.json",
+      "audit_sha256": "a2c346f951fd775c96cabbd2d715e5e7783045cc8ad3a13c15bef9800c3d4442",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 40,
+      "path": "scene-40-istanbul-esenler-2021-07-20.csv",
+      "sha256": "2360b6b65b84aeebc9051ef2a683ec7b3555f8fece61074108a4dec783cdae08",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-05\\scene-40-istanbul-esenler-2021-07-20.csv.audit.json",
+      "audit_sha256": "fe249ef63d002ae2157971daa59c15fea36d0c71339ef7937480b0924b8b4357",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 41,
+      "path": "scene-41-istanbul-esenler-2021-08-05.csv",
+      "sha256": "64e1c7407ade38bb27c8c6d73c1bdae8256374cf9581582aa2ebc0da13c137b5",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-06\\scene-41-istanbul-esenler-2021-08-05.csv.audit.json",
+      "audit_sha256": "8693fd81b75f8f841e9d88ac7fc6de7791c104ef3dbf33d812112cdea13858cf",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 42,
+      "path": "scene-42-istanbul-esenler-2022-06-21.csv",
+      "sha256": "03f19de3a808ad25691d6d1ad4076725d2f1f96426c3e3cf0ba87b10a0547111",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-06\\scene-42-istanbul-esenler-2022-06-21.csv.audit.json",
+      "audit_sha256": "b9a69dcd374d91095da964deca6d700ed07b61977e8c508c30438d60b5d26ee0",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 43,
+      "path": "scene-43-istanbul-esenler-2024-08-29.csv",
+      "sha256": "98a98bda8f0d88391981434698d7bb1952867359d8443eed90146ac0b558bb70",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-06\\scene-43-istanbul-esenler-2024-08-29.csv.audit.json",
+      "audit_sha256": "e161508b3875808e72a6e24e8f5da2a82650ab7ef15f81d7587f43d0ed04589e",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 44,
+      "path": "scene-44-istanbul-esenler-2025-06-05.csv",
+      "sha256": "2fb59284c2f53da00545ea86487974a71865b71af9e459116c00f1e18e7e4aa2",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-06\\scene-44-istanbul-esenler-2025-06-05.csv.audit.json",
+      "audit_sha256": "d47b1c7c056a7f2559c58db72d714cec2a3db6165a5ffe8738287ffec377eb35",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 45,
+      "path": "scene-45-istanbul-silivri-2019-08-07.csv",
+      "sha256": "e07e401d8adfddf5a05e3adeca064ca781daf4cb65ef66cec3c2305ea364e1a1",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-06\\scene-45-istanbul-silivri-2019-08-07.csv.audit.json",
+      "audit_sha256": "3f63f384aff3bc3a2659c8101642d7bf35f225677cb0880daa7f0f8e26f5ad21",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 46,
+      "path": "scene-46-istanbul-silivri-2020-06-22.csv",
+      "sha256": "9d18d39f9cb9bfde00a6c6ab874f945b17231ccbf0d4d0e8c6c1b63677d5c835",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-07\\scene-46-istanbul-silivri-2020-06-22.csv.audit.json",
+      "audit_sha256": "4c1f10d0616405613c32b777221aafe095c8e2691bad394e247c1c32ee576c6a",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 47,
+      "path": "scene-47-istanbul-silivri-2022-08-08.csv",
+      "sha256": "a4b6b971f63580c1db3a5453955849a88c229615aacf4680149a557b1e05013d",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-07\\scene-47-istanbul-silivri-2022-08-08.csv.audit.json",
+      "audit_sha256": "9e0e69a59cbf7cadb2e3d01a78f4d97a98a56645942769306228536711b343c4",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 48,
+      "path": "scene-48-istanbul-silivri-2023-06-07.csv",
+      "sha256": "58365bcb9a4c2812ffb7e16f23cfe6a9b61c0b74525a99df0ce51f19c86b582a",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\gee-cd-remaining-33-20261205d\\batch-07\\scene-48-istanbul-silivri-2023-06-07.csv.audit.json",
+      "audit_sha256": "89f9a923b683f77e526b5e597f9007b979cd22f8ba9b153bf04a84821125daf0",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    },
+    {
+      "scene": 49,
+      "path": "scene-49-istanbul-silivri-2025-08-24.csv",
+      "sha256": "e0c150c5515b7d4cf8906553aa4921fd04c487f30cc1c6a88ddedac2a5b0ac75",
+      "audit_path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\outputs\\gee-cd-approved-city-canary-evidence-20261205\\scene-49-istanbul-silivri-2025-08-24.csv.audit.json",
+      "audit_sha256": "bb9c524b34072b14cdb6b72c5a44e8a653dde2003a664ff2a0cbb8d14a0d37e3",
+      "script_sha256": "201a457e36261b51bacf99f9e827fe18606b8efe592fd5d47fbf396034dfacaf",
+      "source_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911"
+    }
+  ],
+  "source_collections": {
+    "lst": "LANDSAT/LC08/C02/T1_L2; LANDSAT/LC09/C02/T1_L2",
+    "ndvi_ndbi": "COPERNICUS/S2_SR_HARMONIZED",
+    "srtm": "USGS/SRTMGL1_003",
+    "dynamic_world": "GOOGLE/DYNAMICWORLD/V1",
+    "era5_land": "ECMWF/ERA5_LAND/DAILY_AGGR"
+  },
+  "era5_native_grid": {
+    "crs": "EPSG:4326",
+    "transform": [
+      0.1,
+      0,
+      -180.05,
+      0,
+      -0.1,
+      90.05
+    ]
+  },
+  "era5_cell_id": "coordinate-derived from verified native affine grid; identification metadata only; no neighbor substitution or imputation",
+  "missing_data_policy": "source mask remains NaN; no temporal/spatial imputation; A/B/C cohorts retain all rows meeting their own required fields",
+  "city_normalization": "raw_city is retained; source U+FFFDstanbul label normalized to İstanbul using approved site and coordinates",
+  "validation_block_policy": "connected components over city/site and ERA5 native pixel ID; repeated site dates and every shared source pixel stay together",
+  "group_sample_definitions": {
+    "A": "finite Landsat LST + NDVI/NDBI",
+    "AB": "A + SRTM height/slope",
+    "ABC": "AB + all nine Dynamic World probabilities",
+    "ABCD": "ABC + ERA5 air/dew point; common direct comparison cohort"
+  },
+  "samples": {
+    "A": {
+      "file": "cohort-A.csv",
+      "rows": 13370,
+      "sha256": "96c3a013a09c9269da91e949ec29893a732a23672ce4a6ea2d3af5a506b96b28",
+      "audit_sha256": "eea3ffbec78ec2c4bd1b39791960897369c776dc9dbe0da5aa219831667fcd39",
+      "cities": {
+        "Antalya": 4456,
+        "Erzurum": 4623,
+        "İstanbul": 4291
+      },
+      "independent_validation_blocks": 8
+    },
+    "AB": {
+      "file": "cohort-AB.csv",
+      "rows": 13370,
+      "sha256": "39499d6350eb8c913fc38814780ff4e1db8c2498826f29583bacc8da6cccbe84",
+      "audit_sha256": "abe0ca8f2bc601273f717a48740ebf1db5ee4f636819abed78eb58b55087856e",
+      "cities": {
+        "Antalya": 4456,
+        "Erzurum": 4623,
+        "İstanbul": 4291
+      },
+      "independent_validation_blocks": 8
+    },
+    "ABC": {
+      "file": "cohort-ABC.csv",
+      "rows": 11437,
+      "sha256": "d0d4e08d0e25375890f50f220155ea2e221d4c50ad29a60e2170a6928ca5694b",
+      "audit_sha256": "601a14e8c8c996465f1a166243e09f08a2c6fe1d863d2176842c5283bf6f77c0",
+      "cities": {
+        "Antalya": 4238,
+        "Erzurum": 3595,
+        "İstanbul": 3604
+      },
+      "independent_validation_blocks": 8
+    },
+    "ABCD": {
+      "file": "cohort-ABCD.csv",
+      "rows": 9690,
+      "sha256": "4a2ca97afd0a4e0b966de0590959f05558f10935b1e962c64d203a41982e2a22",
+      "audit_sha256": "5e780088325d59fd185eb3c9f2154ca90b9d472a76e9721ee48387b573e19a83",
+      "cities": {
+        "Antalya": 2491,
+        "Erzurum": 3595,
+        "İstanbul": 3604
+      },
+      "independent_validation_blocks": 7
+    }
+  },
+  "metrics": {
+    "Landsat_target_valid": 14644,
+    "A": 13370,
+    "AB": 13370,
+    "ABC": 11437,
+    "ABCD_common": 9690,
+    "Dynamic_World_complete": 14371,
+    "SRTM_complete": 19600,
+    "ERA5_complete": 17200
+  },
+  "selection_bias_file": "selection-bias-by-city.csv",
+  "selection_bias_limit": "complete-case differences describe who remains; spatial clustering prevents treating cells as independent and does not establish causal bias",
+  "dataset_sha256": "cb74775bb394821ba94ee83a4b90dbdd1c662c3acffdf423010c14d121080b5d",
+  "scene_coverage_sha256": "cba8f457d9756325b92ca9e22e205c62d35f35afddafefb60416df36398131ce",
+  "city_site_year_coverage_sha256": "80cd4164aca04f2c9edc5027c63a8b9f1bc56c680bd8c204b3b94bf76b2f9539",
+  "selection_bias_sha256": "34a0470b06704fb9532aa35212e2e0e83ace1753486a674e9a47408d9b3edbb9",
+  "assembler_code_sha256": "62eb7481eb221cc4ffb842964ba1c52f61ebdb6394c3ff34b4a1eaaf72b81817"
+}

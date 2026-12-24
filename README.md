@@ -1,22 +1,37 @@
-# Türkiye Yüzey Sıcaklığı Atlası
+# Türkiye Yüzey Sıcaklığı Atlası — V11.6
 
-MODIS il ortalamalarıyla 81 ilde zamansal tahmin; Antalya, Erzurum ve İstanbul'da Landsat/Sentinel tabanlı 300 m mekânsal karşılaştırma. **LST yüzey sıcaklığıdır; hava sıcaklığı değildir.**
+81 ilde MODIS il ortalamalarıyla dönem tahmini. Antalya, Erzurum ve İstanbul'da Landsat ile 300 m mekânsal model karşılaştırması. **Gösterilen değer yüzey sıcaklığıdır (LST), hava sıcaklığı değildir.**
 
-30 Kasım 2026 inceleme adayı. ZIP'i yeni bir klasöre çıkar, **`Atlas_Denetim_2026_11_30.html`** dosyasını aç. Mevcut veri, model ve arşivler korunmuştur. Yeni 2026 gözlemleri 17 Kasım'a kadar ayrı aday dosyadadır. Git push, eğitim ve üretim yayını yapılmadı.
+## Hızlı başlangıç
+
+- **Kurulumsuz:** [`Atlas_Guncel_V11.html`](Atlas_Guncel_V11.html) dosyasını tarayıcıda aç. Diğer Atlas dosyaları arşivdir.
+- **Canlı uygulama:** Docker Desktop açıkken PowerShell'de `./deploy/start-v11-staging.ps1` çalıştır. Atlas `http://127.0.0.1:5281/`, Airflow `http://127.0.0.1:8089/` adresinde açılır. Ayrıntı: [kurulum](KURULUM_VE_CALISTIRMA.md).
+- **Python ortamı ve testler:** Python 3.12 ile `./setup.ps1`.
+
+## Durum (23 Aralık 2026)
+
+| Konu | Durum |
+|---|---|
+| Veri | 31.026 il-dönem, son MODIS dönemi 25 Kasım 2026. Terra yeni veri toplamıyor |
+| Dönem tahmini | LSTM, XGBoost ve Seasonal Naive, 8–32 gün |
+| Mekânsal deney | A/B/C/D grupları 49 gerçek sahneyle tamamlandı |
+| Günlük tahmin | 27 Aralık 2026'dan itibaren yeni değer üretmez. 21 Aralık hesabı çevrimdışı Atlas'ta "Son hesaplamayı aç" düğmesinde |
+| Yayın | Yalnızca yerel. İnternete açılmadı |
+
+Başlıca sınırlar: kışın 5–7 °C fazla tahmin, bazı illerde negatif mekânsal R², gerçekleşmiş ölçümle doğrulanmış ileri tahminin olmaması.
+
+## Belgeler
 
 | Belge | İçerik |
 |---|---|
-| [Denetim ve açık işler](docs/AUDIT_2026_11_30.md) | On aşama, kanıt, sınırlılık ve yapılamayan 15 iş |
-| [Dosya bazlı değişiklikler](docs/DEGISIKLIK_2026_11_30.md) | Hangi dosya neden değişti ve nasıl test edildi |
-| [Kurulum, tekrar ve demo](docs/TEKRAR_2026_11_30.md) | Windows/Linux, eğitim yapmadan değerlendirme, Airflow/API testleri |
-| [Veri sözlüğü](docs/VERI_SOZLUGU.md) | Kaynak, sürüm, lisans, tarih, kalite ve çözünürlük |
-| [Mimari ve kaynaklar](docs/MIMARI_VE_KAYNAKLAR.md) | Eğitim/test ayrımları, model yapısı ve gerçek kaynakça |
-| [GEE kurulumu](docs/GEE_KURULUM.md) | Giriş kullanıcı tarafından yapılır; gizli bilgi paylaşılmaz |
+| [Nihai rapor](docs/NIHAI_PROJE_RAPORU.md) | 25 sorunun yanıtı ve kalan işler |
+| [Sunum metni](docs/SUNUM.md) | 10 slayt ve konuşmacı notları |
+| [Model doğrulama](docs/MODEL_DOGRULAMA.md) | Bütün model sonuçları |
+| [Veri kalitesi](docs/VERI_KALITESI.md) | MODIS, Landsat ve çevresel veriler |
+| [Test sonuçları](docs/TEST_SONUCLARI.md) | Komutlar ve sonuçlar |
+| [Güvenlik](docs/GUVENLIK_DENETIMI.md) | Taramalar ve kalan riskler |
+| [İlk denetim](docs/PROJE_ILK_DENETIM.md), [düzeltme günlüğü](docs/DUZELTME_GUNLUGU.md) | Başlangıç durumu ve değişiklikler |
+| [V11 bilimsel sonuçları](V11_BILIMSEL_SONUCLAR.md), [günlük tahmin](V11_6_OTOMATIK_TAHMIN.md) | Sürüm ayrıntıları |
+| [Veri sözlüğü](docs/VERI_SOZLUGU.md), [mimari](docs/MIMARI_VE_KAYNAKLAR.md) | Alanlar, lisanslar ve kaynakça |
 
-Eski ortak 2026 örneklemi **1 Ocak–26 Haziran** dönemidir: XGBoost ortalama RMSE 5,08 °C, LSTM 5,97 °C. Kesilme, 2025'teki eksik Seasonal Naive referanslarından kaynaklanıyordu. Yeni rapor bu karşılaştırmayı korur; gerçek hedefi bulunan iki model için 17 Kasım'a kadar ayrıca test verir. Farklı örneklemler model iyileşmesi gibi sunulmaz. Soğuk illerde kış hataları ve Antalya'nın negatif R²'si açıkça gösterilir.
-
-26 Kasım'daki mevcut main GitHub Actions çalışması Windows/Linux, API, tarayıcı ve Docker build adımlarında başarılıydı. Bu değişiklikler için 34 ilgili Python testi, 6 .NET testi, 7 tarayıcı testi ve izole DB kontrolleri çalıştırıldı. Ayrıntılar `results/audit-2026-11-29/` altında. Yeni dalın uzak CI ve yeni Docker Compose çalışması henüz yok. Airflow 3.4.0 görev zinciri izole `dag.test` ile doğrulandı; bu çalışan Compose zamanlayıcısının kanıtı değildir.
-
-**Bekleyenler:** GEE C/D gerçek verisi ve deneyleri; ayrı onaylı yeniden eğitim ve iyileşme; 81 ilde 300 m mekânsal genelleme; yeni Windows/CI/Docker dağıtım doğrulaması; kullanıcının gerçek DB yedeğiyle restore. Tam liste denetim raporundadır. TÜBİTAK için otomatik başvuru metni hazırlanmadı.
-
-Python **3.12** ve `requirements.txt` sürümlerini kullan. `setup.ps1` mevcut kurulumu kontrol eder. Eğitim/yayın komutlarını izinsiz çalıştırma. Eski raporlar `docs/archive/` altında; `Atlas.html` ve `Atlas_2026_Aday.html` eski teslimlerdir.
+Önceki raporlar kendi tarihlerine aittir. Eski README `docs/archive/README_2026-12-13.md` dosyasında.

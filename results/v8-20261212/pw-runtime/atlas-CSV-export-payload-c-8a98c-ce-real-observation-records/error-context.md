@@ -1,0 +1,386 @@
+# Page snapshot
+
+```yaml
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - text: UYDU GÖZLEMLERİ
+    - heading "Yüzey Sıcaklığı Atlası" [level=1] [ref=e5]
+    - paragraph [ref=e6]: Türkiye’de arazi yüzey sıcaklığının mekânsal dağılımı ve sekiz günlük dönem tahminleri. LST, meteorolojik hava sıcaklığından farklıdır.
+    - generic [ref=e7]: API üzerinden güncel yayın · Yayın v7-staging-c0fbe4c62024443183219d592709d4b5
+  - region "Uydu veri güncelleme durumu" [ref=e8]:
+    - generic [ref=e9]:
+      - heading "Veri ve güncelleme durumu" [level=2] [ref=e10]
+      - strong [ref=e11]: Aday hazır · etkinleştirilmedi
+    - generic [ref=e12]:
+      - article [ref=e13]:
+        - generic [ref=e14]: Son başarılı aday hazırlığı
+        - strong [ref=e15]: 2026-12-12 13:51:01
+        - generic [ref=e16]: 2026-12-12T13-50-24.596355+00-00-7bbd2d0b · aday, etkin yayına alınmadı · gözlem 2026-11-25
+      - article [ref=e17]:
+        - generic [ref=e18]: Son uydu gözlem dönemi
+        - strong [ref=e19]: 2026-11-25
+        - generic [ref=e20]: Etkin veri sürümündeki gözlem
+      - article [ref=e21]:
+        - generic [ref=e22]: Son dönem veri kalitesi
+        - strong [ref=e23]: 80/81 il geçerli
+        - generic [ref=e24]: 1 il QA nedeniyle maskeli · ort. geçerli piksel oranı 91,72%
+      - article [ref=e25]:
+        - generic [ref=e26]: Etkin model sürümleri
+        - strong [ref=e27]: LSTM a2b118b700d6 · XGBoost 3dbea3c085c5
+        - generic [ref=e28]: "Hazırlanan aday: LSTM a2b118b700d6 · XGBoost 3dbea3c085c5"
+      - article [ref=e29]:
+        - generic [ref=e30]: Güncelleme aşaması
+        - strong [ref=e31]: prepare
+        - generic [ref=e32]: Son durum 2026-12-12 13:51:06
+      - article [ref=e33]:
+        - generic [ref=e34]: Gerçek gözlemle doğrulanan tahmin
+        - strong [ref=e35]: "0"
+        - generic [ref=e36]: 1296 sürümlü tahmin kaydı · yeni gözlem eşleşince hata günlüğüne eklenir
+      - article [ref=e37]:
+        - generic [ref=e38]: Etkin veritabanı yayını
+        - strong [ref=e39]: v7-staging-c0fbe4c62024443183219d592709d4b5
+        - generic [ref=e40]: 2026-12-12 16:38:02
+  - generic [ref=e41]:
+    - generic [ref=e42]:
+      - heading "81 il · MODIS il ortalaması" [level=2] [ref=e43]
+      - combobox "İl seçimi" [ref=e44] [cursor=pointer]:
+        - option "Adana" [selected]
+        - option "Adıyaman"
+        - option "Afyonkarahisar"
+        - option "Ağrı"
+        - option "Aksaray"
+        - option "Amasya"
+        - option "Ankara"
+        - option "Antalya"
+        - option "Ardahan"
+        - option "Artvin"
+        - option "Aydın"
+        - option "Balıkesir"
+        - option "Bartın"
+        - option "Batman"
+        - option "Bayburt"
+        - option "Bilecik"
+        - option "Bingöl"
+        - option "Bitlis"
+        - option "Bolu"
+        - option "Burdur"
+        - option "Bursa"
+        - option "Çanakkale"
+        - option "Çankırı"
+        - option "Çorum"
+        - option "Denizli"
+        - option "Diyarbakır"
+        - option "Düzce"
+        - option "Edirne"
+        - option "Elâzığ"
+        - option "Erzincan"
+        - option "Erzurum"
+        - option "Eskişehir"
+        - option "Gaziantep"
+        - option "Giresun"
+        - option "Gümüşhane"
+        - option "Hakkâri"
+        - option "Hatay"
+        - option "Iğdır"
+        - option "Isparta"
+        - option "İstanbul"
+        - option "İzmir"
+        - option "Kahramanmaraş"
+        - option "Karabük"
+        - option "Karaman"
+        - option "Kars"
+        - option "Kastamonu"
+        - option "Kayseri"
+        - option "Kırıkkale"
+        - option "Kırklareli"
+        - option "Kırşehir"
+        - option "Kilis"
+        - option "Kocaeli"
+        - option "Konya"
+        - option "Kütahya"
+        - option "Malatya"
+        - option "Manisa"
+        - option "Mardin"
+        - option "Mersin"
+        - option "Muğla"
+        - option "Muş"
+        - option "Nevşehir"
+        - option "Niğde"
+        - option "Ordu"
+        - option "Osmaniye"
+        - option "Rize"
+        - option "Sakarya"
+        - option "Samsun"
+        - option "Siirt"
+        - option "Sinop"
+        - option "Sivas"
+        - option "Şanlıurfa"
+        - option "Şırnak"
+        - option "Tekirdağ"
+        - option "Tokat"
+        - option "Trabzon"
+        - option "Tunceli"
+        - option "Uşak"
+        - option "Van"
+        - option "Yalova"
+        - option "Yozgat"
+        - option "Zonguldak"
+    - group "İl ortalaması tahmin katmanı" [ref=e45]:
+      - button "Adana Veri yok" [ref=e46] [cursor=pointer]
+      - button "Adıyaman Veri yok" [ref=e47] [cursor=pointer]
+      - button "Afyonkarahisar Veri yok" [ref=e48] [cursor=pointer]
+      - button "Ağrı Veri yok" [ref=e49] [cursor=pointer]
+      - button "Aksaray Veri yok" [ref=e50] [cursor=pointer]
+      - button "Amasya Veri yok" [ref=e51] [cursor=pointer]
+      - button "Ankara Veri yok" [ref=e52] [cursor=pointer]
+      - button "Antalya Veri yok" [ref=e53] [cursor=pointer]
+      - button "Ardahan Veri yok" [ref=e54] [cursor=pointer]
+      - button "Artvin Veri yok" [ref=e55] [cursor=pointer]
+      - button "Aydın Veri yok" [ref=e56] [cursor=pointer]
+      - button "Balıkesir Veri yok" [ref=e57] [cursor=pointer]
+      - button "Bartın Veri yok" [ref=e58] [cursor=pointer]
+      - button "Batman Veri yok" [ref=e59] [cursor=pointer]
+      - button "Bayburt Veri yok" [ref=e60] [cursor=pointer]
+      - button "Bilecik Veri yok" [ref=e61] [cursor=pointer]
+      - button "Bingöl Veri yok" [ref=e62] [cursor=pointer]
+      - button "Bitlis Veri yok" [ref=e63] [cursor=pointer]
+      - button "Bolu Veri yok" [ref=e64] [cursor=pointer]
+      - button "Burdur Veri yok" [ref=e65] [cursor=pointer]
+      - button "Bursa Veri yok" [ref=e66] [cursor=pointer]
+      - button "Çanakkale Veri yok" [ref=e67] [cursor=pointer]
+      - button "Çankırı Veri yok" [ref=e68] [cursor=pointer]
+      - button "Çorum Veri yok" [ref=e69] [cursor=pointer]
+      - button "Denizli Veri yok" [ref=e70] [cursor=pointer]
+      - button "Diyarbakır Veri yok" [ref=e71] [cursor=pointer]
+      - button "Düzce Veri yok" [ref=e72] [cursor=pointer]
+      - button "Edirne Veri yok" [ref=e73] [cursor=pointer]
+      - button "Elâzığ Veri yok" [ref=e74] [cursor=pointer]
+      - button "Erzincan Veri yok" [ref=e75] [cursor=pointer]
+      - button "Erzurum Veri yok" [ref=e76] [cursor=pointer]
+      - button "Eskişehir Veri yok" [ref=e77] [cursor=pointer]
+      - button "Gaziantep Veri yok" [ref=e78] [cursor=pointer]
+      - button "Giresun Veri yok" [ref=e79] [cursor=pointer]
+      - button "Gümüşhane Veri yok" [ref=e80] [cursor=pointer]
+      - button "Hakkâri Veri yok" [ref=e81] [cursor=pointer]
+      - button "Hatay Veri yok" [ref=e82] [cursor=pointer]
+      - button "Iğdır Veri yok" [ref=e83] [cursor=pointer]
+      - button "Isparta Veri yok" [ref=e84] [cursor=pointer]
+      - button "İstanbul Veri yok" [ref=e85] [cursor=pointer]
+      - button "İzmir Veri yok" [ref=e86] [cursor=pointer]
+      - button "Kahramanmaraş Veri yok" [ref=e87] [cursor=pointer]
+      - button "Karabük Veri yok" [ref=e88] [cursor=pointer]
+      - button "Karaman Veri yok" [ref=e89] [cursor=pointer]
+      - button "Kars Veri yok" [ref=e90] [cursor=pointer]
+      - button "Kastamonu Veri yok" [ref=e91] [cursor=pointer]
+      - button "Kayseri Veri yok" [ref=e92] [cursor=pointer]
+      - button "Kilis Veri yok" [ref=e93] [cursor=pointer]
+      - button "Kırıkkale Veri yok" [ref=e94] [cursor=pointer]
+      - button "Kırklareli Veri yok" [ref=e95] [cursor=pointer]
+      - button "Kırşehir Veri yok" [ref=e96] [cursor=pointer]
+      - button "Kocaeli Veri yok" [ref=e97] [cursor=pointer]
+      - button "Konya Veri yok" [ref=e98] [cursor=pointer]
+      - button "Kütahya Veri yok" [ref=e99] [cursor=pointer]
+      - button "Malatya Veri yok" [ref=e100] [cursor=pointer]
+      - button "Manisa Veri yok" [ref=e101] [cursor=pointer]
+      - button "Mardin Veri yok" [ref=e102] [cursor=pointer]
+      - button "Mersin Veri yok" [ref=e103] [cursor=pointer]
+      - button "Muğla Veri yok" [ref=e104] [cursor=pointer]
+      - button "Muş Veri yok" [ref=e105] [cursor=pointer]
+      - button "Nevşehir Veri yok" [ref=e106] [cursor=pointer]
+      - button "Niğde Veri yok" [ref=e107] [cursor=pointer]
+      - button "Ordu Veri yok" [ref=e108] [cursor=pointer]
+      - button "Osmaniye Veri yok" [ref=e109] [cursor=pointer]
+      - button "Rize Veri yok" [ref=e110] [cursor=pointer]
+      - button "Sakarya Veri yok" [ref=e111] [cursor=pointer]
+      - button "Samsun Veri yok" [ref=e112] [cursor=pointer]
+      - button "Şanlıurfa Veri yok" [ref=e113] [cursor=pointer]
+      - button "Siirt Veri yok" [ref=e114] [cursor=pointer]
+      - button "Sinop Veri yok" [ref=e115] [cursor=pointer]
+      - button "Sivas Veri yok" [ref=e116] [cursor=pointer]
+      - button "Şırnak Veri yok" [ref=e117] [cursor=pointer]
+      - button "Tekirdağ Veri yok" [ref=e118] [cursor=pointer]
+      - button "Tokat Veri yok" [ref=e119] [cursor=pointer]
+      - button "Trabzon Veri yok" [ref=e120] [cursor=pointer]
+      - button "Tunceli Veri yok" [ref=e121] [cursor=pointer]
+      - button "Uşak Veri yok" [ref=e122] [cursor=pointer]
+      - button "Van Veri yok" [ref=e123] [cursor=pointer]
+      - button "Yalova Veri yok" [ref=e124] [cursor=pointer]
+      - button "Yozgat Veri yok" [ref=e125] [cursor=pointer]
+      - button "Zonguldak Veri yok" [ref=e126] [cursor=pointer]
+    - generic "Sıcaklık renk ölçeği" [ref=e127]:
+      - generic [ref=e128]: LST °C
+      - generic [ref=e129]: <0 °C
+      - generic [ref=e131]: 0–<20 °C
+      - generic [ref=e133]: 20–<40 °C
+      - generic [ref=e135]: 40–<60 °C
+      - generic [ref=e137]: ≥60 °C
+      - generic [ref=e139]: Veri yok
+    - generic [ref=e141]:
+      - combobox "Harita modeli" [ref=e142] [cursor=pointer]:
+        - option "LSTM" [selected]
+        - option "XGBoost"
+      - combobox "Harita ufku" [ref=e143] [cursor=pointer]:
+        - option "Hedef tarihinde tüm ufuklar"
+        - option "8 gün"
+        - option "16 gün" [selected]
+        - option "24 gün"
+        - option "32 gün"
+      - combobox "Harita hedef dönemi" [ref=e144] [cursor=pointer]
+    - generic [ref=e145]: "0 ilde kalite eşiğini geçen aday tahmin · Gri alanlarda yayımlanmış değer yok. Bu katmandaki tüm değerler model tahminidir; henüz hedef dönem MODIS gözlemiyle doğrulanmış sayılmaz. Gözlemler ayrı geçmiş serisinde gösterilir. Model: LSTM · Hedef: — · En düşük — °C, en yüksek — °C"
+  - generic [ref=e146]:
+    - generic [ref=e147]:
+      - heading "İl verisini dışa aktar" [level=2] [ref=e148]
+      - text: Gözlemler, arşiv ve güncel tahminler, model metrikleri ve varsa mekânsal hücreler.
+    - button "CSV indir" [active] [ref=e149] [cursor=pointer]
+  - heading "Adana" [level=2] [ref=e150]
+  - generic [ref=e151]:
+    - generic [ref=e152]:
+      - heading "Adana · İl ortalaması" [level=2] [ref=e153]
+      - combobox "İl serisi yılı" [ref=e154] [cursor=pointer]:
+        - option "2026" [selected]
+        - option "2025"
+        - option "2024"
+        - option "2023"
+        - option "2022"
+        - option "2021"
+        - option "2020"
+        - option "2019"
+        - option "2018"
+    - paragraph [ref=e155]: MODIS Terra · İl sınırı içindeki geçerli gündüz pikselleri. 2026 için 42 kayıt, 41 geçerli ölçüm var. Tam yıl 46 MODIS dönemidir; henüz gelmemiş dönemler eksik gözlem sayılmaz.
+    - group [ref=e156]:
+      - generic "Dönem ölçümleri ve piksel kapsamı" [ref=e157] [cursor=pointer]
+    - paragraph [ref=e158]: Bu değerler gündüz yüzey sıcaklığıdır. Kalite eşiğini geçen bir tahmin, düşük model hatası garantisi vermez.
+    - heading "İl ortalaması tahmini" [level=3] [ref=e159]
+    - generic [ref=e160]:
+      - combobox "İl tahmin modeli" [ref=e161] [cursor=pointer]:
+        - option "LSTM" [selected]
+        - option "XGBoost"
+      - combobox "İl tahmin ufku" [ref=e162] [cursor=pointer]:
+        - option "8 gün"
+        - option "16 gün" [selected]
+        - option "24 gün"
+        - option "32 gün"
+    - generic [ref=e163]:
+      - table [ref=e164]:
+        - rowgroup [ref=e165]:
+          - row "Model n MAE °C RMSE °C R² Yanlılık °C" [ref=e166]:
+            - cell "Model" [ref=e167]
+            - cell "n" [ref=e168]
+            - cell "MAE °C" [ref=e169]
+            - cell "RMSE °C" [ref=e170]
+            - cell "R²" [ref=e171]
+            - cell "Yanlılık °C" [ref=e172]
+        - rowgroup [ref=e173]:
+          - row "LSTM 70 2,71 3,51 0,88 -0,14" [ref=e174]:
+            - cell "LSTM" [ref=e175]
+            - cell "70" [ref=e176]
+            - cell "2,71" [ref=e177]
+            - cell "3,51" [ref=e178]
+            - cell "0,88" [ref=e179]
+            - cell "-0,14" [ref=e180]
+          - row "SeasonalNaive 70 3,07 3,8 0,86 0,64" [ref=e181]:
+            - cell "SeasonalNaive" [ref=e182]
+            - cell "70" [ref=e183]
+            - cell "3,07" [ref=e184]
+            - cell "3,8" [ref=e185]
+            - cell "0,86" [ref=e186]
+            - cell "0,64" [ref=e187]
+          - row "XGBoost 70 2,8 3,55 0,88 -0,12" [ref=e188]:
+            - cell "XGBoost" [ref=e189]
+            - cell "70" [ref=e190]
+            - cell "2,8" [ref=e191]
+            - cell "3,55" [ref=e192]
+            - cell "0,88" [ref=e193]
+            - cell "-0,12" [ref=e194]
+      - text: 2024–2025 bağımsız zaman testi; yalnızca bu il ve seçilen ufuk. Yanlılık = tahmin − gözlem.
+    - region "Güncel bağımsız değerlendirme" [ref=e195]:
+      - heading "2026 · Açıkça ayrılmış test örneklemleri" [level=3] [ref=e196]
+      - paragraph [ref=e197]: "Son gözlem: 2026-11-25. Aşağıdaki bitiş tarihleri gerçekten değerlendirilen hedeflerdir."
+      - table [ref=e199]:
+        - rowgroup [ref=e200]:
+          - row "Örneklem Model n RMSE °C MAE °C R² Yanlılık °C Son hedef" [ref=e201]:
+            - cell "Örneklem" [ref=e202]
+            - cell "Model" [ref=e203]
+            - cell "n" [ref=e204]
+            - cell "RMSE °C" [ref=e205]
+            - cell "MAE °C" [ref=e206]
+            - cell "R²" [ref=e207]
+            - cell "Yanlılık °C" [ref=e208]
+            - cell "Son hedef" [ref=e209]
+        - rowgroup [ref=e210]:
+          - row "Üç model ortak LSTM 24 4,88 3,99 0,68 3,48 2026-11-25" [ref=e211]:
+            - cell "Üç model ortak" [ref=e212]
+            - cell "LSTM" [ref=e213]
+            - cell "24" [ref=e214]
+            - cell "4,88" [ref=e215]
+            - cell "3,99" [ref=e216]
+            - cell "0,68" [ref=e217]
+            - cell "3,48" [ref=e218]
+            - cell "2026-11-25" [ref=e219]
+          - row "Üç model ortak SeasonalNaive 24 5,67 5,11 0,57 4,28 2026-11-25" [ref=e220]:
+            - cell "Üç model ortak" [ref=e221]
+            - cell "SeasonalNaive" [ref=e222]
+            - cell "24" [ref=e223]
+            - cell "5,67" [ref=e224]
+            - cell "5,11" [ref=e225]
+            - cell "0,57" [ref=e226]
+            - cell "4,28" [ref=e227]
+            - cell "2026-11-25" [ref=e228]
+          - row "Üç model ortak XGBoost 24 3,71 2,89 0,81 2,19 2026-11-25" [ref=e229]:
+            - cell "Üç model ortak" [ref=e230]
+            - cell "XGBoost" [ref=e231]
+            - cell "24" [ref=e232]
+            - cell "3,71" [ref=e233]
+            - cell "2,89" [ref=e234]
+            - cell "0,81" [ref=e235]
+            - cell "2,19" [ref=e236]
+            - cell "2026-11-25" [ref=e237]
+          - row "LSTM/XGBoost ortak LSTM 41 4,02 3,1 0,81 2,55 2026-11-25" [ref=e238]:
+            - cell "LSTM/XGBoost ortak" [ref=e239]
+            - cell "LSTM" [ref=e240]
+            - cell "41" [ref=e241]
+            - cell "4,02" [ref=e242]
+            - cell "3,1" [ref=e243]
+            - cell "0,81" [ref=e244]
+            - cell "2,55" [ref=e245]
+            - cell "2026-11-25" [ref=e246]
+          - row "LSTM/XGBoost ortak XGBoost 41 3,38 2,66 0,87 2,02 2026-11-25" [ref=e247]:
+            - cell "LSTM/XGBoost ortak" [ref=e248]
+            - cell "XGBoost" [ref=e249]
+            - cell "41" [ref=e250]
+            - cell "3,38" [ref=e251]
+            - cell "2,66" [ref=e252]
+            - cell "0,87" [ref=e253]
+            - cell "2,02" [ref=e254]
+            - cell "2026-11-25" [ref=e255]
+          - row "Naive referansı yok LSTM 17 2,33 1,85 0,89 1,24 2026-11-09" [ref=e256]:
+            - cell "Naive referansı yok" [ref=e257]
+            - cell "LSTM" [ref=e258]
+            - cell "17" [ref=e259]
+            - cell "2,33" [ref=e260]
+            - cell "1,85" [ref=e261]
+            - cell "0,89" [ref=e262]
+            - cell "1,24" [ref=e263]
+            - cell "2026-11-09" [ref=e264]
+          - row "Naive referansı yok XGBoost 17 2,85 2,32 0,83 1,78 2026-11-09" [ref=e265]:
+            - cell "Naive referansı yok" [ref=e266]
+            - cell "XGBoost" [ref=e267]
+            - cell "17" [ref=e268]
+            - cell "2,85" [ref=e269]
+            - cell "2,32" [ref=e270]
+            - cell "0,83" [ref=e271]
+            - cell "1,78" [ref=e272]
+            - cell "2026-11-09" [ref=e273]
+      - text: Yanlılık = tahmin − gözlem. Pozitif değer fazla sıcak tahmindir. Farklı örneklemlerin RMSE değerleri doğrudan model iyileşmesi değildir.
+      - generic [ref=e274]:
+        - text: Mevsim
+        - combobox "Mevsim" [ref=e275] [cursor=pointer]:
+          - option "Kış" [selected]
+          - option "İlkbahar"
+          - option "Yaz"
+          - option "Sonbahar"
+      - note [ref=e276]: "LSTM · Kış: RMSE 6,97 °C, yanlılık 6,29 °C, 8 hedef. Bu hata tek bir tahminin güven aralığı değildir."
+    - paragraph [ref=e277]: Bu model ve ufuk için kalite eşiğini geçen tahmin yok. Eksik veri veya geçersiz sonuç olabilir.
+  - generic [ref=e278]: Bu il için tek piksel pilot deneyi bulunmuyor.
+  - generic [ref=e279]: "MODIS il ortalaması: yaklaşık 1 km kaynak pikselleri. Çok değişkenli seri indisleri MOD09A1 kaynaklıdır. Yıl sınırındaki kompozitler 8 günden kısa olabilir. · Landsat Collection 2 · Sentinel-2 L2A · MODIS Terra · Natural Earth"
+```

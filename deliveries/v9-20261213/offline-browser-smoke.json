@@ -1,0 +1,28 @@
+{
+  "test": "local file open in headless Chrome",
+  "result": "passed",
+  "checked_at": "2026-12-13",
+  "browser": "Google Chrome 158.0.8127.108",
+  "html": "Atlas_Guncel.html",
+  "html_sha256": "68A67639098031ECE5CB0D89349D5EDB58F13F38CBD6E91AB84A46BC80AC1E32",
+  "origin": "file://",
+  "browser_network": "background networking disabled; DNS names mapped to NOTFOUND",
+  "external_script_or_stylesheet_present": false,
+  "docker_or_backend_used": false,
+  "checks": {
+    "react_hydrated": true,
+    "version_label": true,
+    "candidate_modis_date": true,
+    "candidate_quality_80_of_81": true,
+    "province_map_81_paths": true,
+    "abcd_spatial_results": true,
+    "v9_research_panel": true,
+    "single_pixel_history": true,
+    "forecasts": true,
+    "forecast_horizon_32_days": true,
+    "season_selector_four_seasons": true,
+    "seasonal_analysis": true,
+    "temporal_model_comparison": true,
+    "csv_export": true
+  }
+}

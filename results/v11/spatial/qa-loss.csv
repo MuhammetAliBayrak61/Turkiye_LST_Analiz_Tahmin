@@ -1,0 +1,7 @@
+city,sample,n,thermal_failed,optical_failed,joint_failed
+Antalya,selected,16,3,0,3
+Antalya,full_grid,400,63,0,63
+Erzurum,selected,16,0,0,0
+Erzurum,full_grid,400,8,0,8
+İstanbul,selected,16,1,0,1
+İstanbul,full_grid,400,40,0,40

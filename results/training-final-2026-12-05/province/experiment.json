@@ -1,0 +1,28 @@
+{
+  "mode": "province",
+  "data": "data/province-modis.csv",
+  "data_sha256": "41543010cb4f8648b23a7bb6431950003c4646f7f9ff643193761c1abe9864b6",
+  "features": [
+    "lst"
+  ],
+  "start_year": 2018,
+  "train_end": 2022,
+  "validation_end": 2023,
+  "test_end": 2025,
+  "windows": [
+    8,
+    16,
+    24
+  ],
+  "epochs": 15,
+  "seed": 42,
+  "created_at": "2026-12-05T11:33:04.147830+00:00",
+  "model_selection": "validation_only",
+  "test_rule": "LSTM/XGBoost use every observed independent target; Seasonal Naive is scored only when its 46-period target exists",
+  "target_populations": {
+    "common_three": 65820,
+    "paired_models": 45838,
+    "without_naive": 1958
+  },
+  "holdout_cities": []
+}

@@ -1,40 +1,41 @@
-# Earth Engine — kullanıcı tarafından yapılacak kurulum
+> **Tarihsel belge.** Güncel durum için [nihai rapora](NIHAI_PROJE_RAPORU.md) bakın (23 Aralık 2026). C/D deneyleri tamamlandı.
 
-Durum: **Erişim bekleniyor.** Bu teslimde Google hesabı/projesi, API anahtarı, hizmet hesabı veya gizli kimlik bilgisi oluşturulmadı; Dynamic World/ERA5 çıktısı üretilmiş gibi gösterilmedi.
+# Earth Engine kurulumu ve güncel erişim durumu
 
-1. Kendi Google hesabınla [resmi erişim sayfasını](https://developers.google.com/earth-engine/guides/access) aç. Buradaki kayıt bağlantısından mevcut Cloud projen için kayıt yap veya kendi projenı oluştur. Kurumsal hesapta proje oluşturma yetkisini yöneticin vermelidir.
-2. Bitirme araştırman için uygun ticari olmayan kullanım kaydını gerçek bilgilerle tamamla; ekranda istenen doğrulamaları kendin yap.
-3. Cloud Console'da doğru projeyi seç, **Earth Engine API** etkin mi kontrol et. Hesabının projeye erişim yetkisi olmalı.
-4. Console'daki **Project ID** değerini kopyala. Proje adı ve sayısal proje numarası farklı alanlardır. Bu belgede gerçek veya uydurulmuş bir Project ID yoktur.
-5. Python ortamı kurulduktan sonra kendi bilgisayarında çalıştır:
+**Güncelleme tarihi:** 5 Aralık 2026  
+**Proje ID:** turkiye-lst-bitirme  
+**Kayıt:** Kullanıcı, Community Tier / noncommercial kaydını tamamladığını bildirdi.  
+**Doğrulama:** Yerel Google OAuth callback ve Earth Engine API/koleksiyon erişim sonucu henüz alınmadı.
 
-```powershell
-.\.venv\Scripts\python -c "import ee; ee.Authenticate()"
-```
+## Bu oturumdaki giriş
 
-6. Tarayıcıda hesabını seçip yetki ver. Kimlik bilgileri kendi bilgisayarında kalsın; token/anahtar/parola dosyalarını sohbete veya GitHub'a gönderme.
-7. PowerShell'de `$GEE_PROJECT` değişkenine Console'dan aldığın gerçek kimliği kendin atadıktan sonra doğrula:
+Google hesabıyla tarayıcıdan giriş ve Earth Engine kapsam onayı bekleniyor. Ekrandaki Google girişini kullanıcı tamamlamalıdır. Parola, tek kullanımlık kod, OAuth tokenı veya API anahtarı sohbet mesajına yazılmamalıdır. Çalışan doğrulama yardımcısı yalnızca Earth Engine scope ister ve geçici credentials dosyasını proje dışındaki çalışma klasörüne yönlendirir.
 
-```powershell
-.\.venv\Scripts\python -c "import ee,sys; ee.Initialize(project=sys.argv[1]); print(ee.Number(1).getInfo())" $GEE_PROJECT
-```
+Giriş dönüşü alındığında şu düşük maliyetli kontroller yapılır:
 
-Beklenen çıktı `1`. Erişim başarısızsa sonraki aktarıma geçme.
+1. Earth Engine turkiye-lst-bitirme projesiyle başlatılır.
+2. Basit ee.Number(1).getInfo() isteği denenir.
+3. Landsat 8/9, Sentinel-2 Harmonized, MODIS 061, SRTM, Dynamic World ve ERA5-Land koleksiyonlarının erişimi ve bant adları kontrol edilir.
 
-8. Önce yalnızca **bir Antalya sahnesini** yeni bir dosyaya aktar:
+Bu kontroller geçmeden gerçek veri aktarımı veya C/D metriği üretimi yapılmaz.
 
-```powershell
-.\.venv\Scripts\python scripts/enrich_summer.py --project $GEE_PROJECT --city Antalya --limit-scenes 1 --output candidates/gee-smoke.csv
-```
+## İlk veri smoke çalışması
 
-9. CSV yanında üretilen `.audit.json` dosyasında tam kayıt sayısını ve eksik oranlarını incele. Dokuz Dynamic World olasılığı 0–1 aralığında olmalı ve tam kayıtta toplamları yaklaşık 1 olmalı. ERA5 hava/çiy noktası Kelvin'den Celsius'a çevrilir. ERA5 doğal ölçeği yaklaşık 11 km'dir; 300 m hücrede bağımsız meteoroloji ölçümü değildir.
-10. Küçük aktarımı doğruladıktan sonra bütün veri aktarımı yapılabilir. Aşağıdaki ikinci komut model eğitir; **ayrı açık eğitim onayı verilmeden çalıştırma**. A/B/C/D karşılaştırması yalnızca gerçek aktarım tamamlandıktan sonra yapılabilir:
+Koleksiyon erişimi doğrulanırsa tek Antalya sahnesi ve yaklaşık 400 hücreyle sınırlı smoke çalışması yapılır. Önbellek ve çıktı proje kaynak CSV’si dışında tutulur:
 
-```powershell
-.\.venv\Scripts\python scripts/enrich_summer.py --project $GEE_PROJECT --output candidates/summer-gee.csv
-.\.venv\Scripts\python scripts/spatial_research.py --data candidates/summer-gee.csv --out results/gee-comparison-01 --require-all
-```
+    python scripts/enrich_summer.py --project turkiye-lst-bitirme --city Antalya --limit-scenes 1 --cache-dir C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\gee-cache --output C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\gee-smoke.csv
 
-Karşılaştırma dört grubun **aynı tam gözlemlerinde**, aynı dış il/yıl ayrımı ve yalnızca eğitim içi bloklarla yapılır. Yetersiz veya boş gerçek veri varsa deney durur; eksikler uydurma veriyle doldurulmaz.
+Üretilirse .audit.json ile satır kapsamı, eksik alanlar ve kaynak/çıktı hash’leri gözden geçirilir. Dynamic World dokuz sınıf olasılığı [0,1] aralığında ve tam satırda yaklaşık 1 toplamlı olmalıdır. ERA5-Land meteoroloji 300 m hücreye eşlense de doğal yaklaşık 11 km gridinden geldiği için 300 m bağımsız ölçüm değildir. Kaynak data/summer.csv korunur.
 
-Resmi kaynaklar: [kimlik doğrulama](https://developers.google.com/earth-engine/guides/auth), [Dynamic World](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1), [ERA5-Land](https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_DAILY_AGGR). Kontrol tarihi: 23 Kasım 2026.
+## Büyük C/D çalışması
+
+Tam iş 49 sahne grubu ve yaklaşık 19.600 aday hücreyi kapsayabilir. Önce smoke sonuçlarından sorgu sayısı, çıktı hacmi ve kota/işlem yükü tahmin edilir. Bu büyük dış servis işi kullanıcı onayı alınmadan başlatılmaz.
+
+Onaydan sonra gerçek SRTM rakım/eğimi, dokuz Dynamic World olasılığını ve ERA5-Land air/dew değişkenlerini içeren sürümlü veri hazırlanır. A/B de aynı SRTM zenginleştirilmiş ortak satırlarda yeniden hesaplanır. A/B/C/D grupları aynı eksiksiz gözlemler, aynı dış şehir/yıl ayırımı ve yalnızca eğitim içi doğrulama ile karşılaştırılır. Boş ölçüm uydurulmaz veya imputasyonla bilimsel gözlem gibi gösterilmez.
+
+## Kaynaklar
+
+- [Earth Engine erişimi ve proje kaydı](https://developers.google.com/earth-engine/guides/access)
+- [Earth Engine kimlik doğrulama](https://developers.google.com/earth-engine/guides/auth)
+- [Dynamic World](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1)
+- [ERA5-Land](https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_DAILY_AGGR)

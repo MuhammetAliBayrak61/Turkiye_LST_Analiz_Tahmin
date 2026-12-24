@@ -1,0 +1,38 @@
+{
+  "version": "V11.1",
+  "registered_at_utc": "2026-12-17 06:31:37 UTC",
+  "spatial": {
+    "year": 2026,
+    "sites": [
+      [
+        "Antalya",
+        36.73,
+        29.92,
+        6
+      ],
+      [
+        "Erzurum",
+        39.9,
+        41.27,
+        7
+      ],
+      [
+        "İstanbul",
+        41.05,
+        28.98,
+        5
+      ]
+    ],
+    "indices": [
+      2,
+      7,
+      12,
+      17
+    ],
+    "rule": "One paired acquisition per city using archived spatial_data.extract rules. No replacement on cloud failure. Same complete cells for all four groups and all frozen models. Metrics require observations; R2 undefined when constant."
+  },
+  "sensor": "Fixed pilot points for same-date Terra and Aqua QA mandatory good and LST error <=1 K; four nominal periods 2025-01-01/04-07/07-04/10-08, no pooling across sites or deployment.",
+  "temporal": "Two fixed LSTM sizes 12,24 and XGB depths 2,4. Train targets <=2021, select lowest 2022 validation RMSE with origins after training. No 2026 selection. Frozen uncertainty uses archived independent calibration if available; n>=20 per city/model/h, separate 2026 retrospective evaluation; no calibration on test.",
+  "live": "No autonomous training; no active model replacement. Only strict prospective forecasts generated before target composite starts; absent target left pending.",
+  "acceptance": "81 provinces, identical release/hash; fault preserves pointer; no duplicates; uncertainty with calibration size and measured coverage. Staging only."
+}

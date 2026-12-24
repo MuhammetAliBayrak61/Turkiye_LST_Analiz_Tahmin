@@ -1,84 +1,88 @@
 # Sunum metni ve konuşmacı notları
 
-Bu dosya 10 slaytın içerik metnidir. Düzenlenebilir PowerPoint dosyası değildir. Sayısal kaynaklar `DENEY_RAPORU.md` ve `results/revision/` altındadır.
+10 slaytın metnidir, PowerPoint dosyası değildir. Durum: V11.6, 23 Aralık 2026. Sayıların kaynağı [model doğrulama](MODEL_DOGRULAMA.md) ve [veri kalitesi](VERI_KALITESI.md) raporlarıdır.
 
 ## Slayt 1 · Türkiye Yüzey Sıcaklığı Atlası
 
-- 81 ilde MODIS il ortalaması ve üç pilot ilde mekânsal makine öğrenmesi
-- 24 Kasım 2026 inceleme sürümü
+- 81 ilde sekiz günlük dönem tahmini
+- Üç pilot ilde 300 m mekânsal model karşılaştırması
+- MODIS, Landsat, Sentinel-2, SRTM, Dynamic World, ERA5-Land
 
-Konuşmacı notu: LST ve hava sıcaklığı ayrımını ilk slaytta açıkla.
+Konuşmacı notu: Yüzey sıcaklığı hava sıcaklığı değildir. Bunu ilk cümlede söyle.
 
-## Slayt 2 · Veri kapsamı
+## Slayt 2 · Veri
 
-- Korunmuş arşiv: 27.624 il-dönem
-- 2026 aday veri: 3.240 yeni kayıt, 3.167 geçerli gözlem
-- Son kompozit başlangıcı: 9 Kasım 2026
+- 31.026 il-dönem, 30.423 geçerli ölçüm, 2018–25 Kasım 2026
+- 2025'te 46 dönemin 18'i arşivde yok
+- Landsat: 49 yaz sahnesi, 19.600 hücre
 
-Konuşmacı notu: 2026 dosyası mevcut veri tabanına uygulanmadı. Geometriler sadeleştirilmiş Natural Earth sınırları.
+Konuşmacı notu: Eksik ölçümler doldurulmadı. NASA'ya göre Terra 1 Aralık 2026'da veri toplamayı bıraktı, bu yüzden yeni dönem beklemiyoruz.
 
-## Slayt 3 · Model ve veri bütünlüğü
+## Slayt 3 · Yöntem
 
-- Ağırlık ve ön işleme dosyaları birlikte doğrulanır
-- Eksik model kimliği ve yanlış özellik sırası yüklemeyi durdurur
-- 32 Python testi eski modellerin tekrar üretilebilirliğini de kapsar
+- Zamansal: LSTM, XGBoost, karşılaştırma için Seasonal Naive
+- Eğitim 2018–2022, test 2024–2026
+- Mekânsal: test ili ve test yılları eğitimde yok
 
-Konuşmacı notu: Hash kontrolünün güvenilmeyen pickle dosyasını güvenli yapmadığını belirt.
+Konuşmacı notu: Model seçimi doğrulama verisiyle yapıldı, test sonucuna göre seçilmedi.
 
-## Slayt 4 · Mekânsal değerlendirme
+## Slayt 4 · Dönem tahmini sonuçları
 
-- Dışarıda tutulan il ve 2024–2025 yılı bağımsız testtir
-- Aynı sahanın bütün tarihleri aynı iç doğrulama bloğunda kalır
-- A/B gerçek sonuçları var. C/D Earth Engine erişimi bekliyor
+| RMSE (°C) | LSTM | XGBoost | Seasonal Naive |
+|---|---:|---:|---:|
+| 2024–25 (n=21.940) | 4,23 | 4,63 | 4,85 |
+| 2026 (n=7.476) | 6,17 | 5,34 | 6,22 |
 
-Konuşmacı notu: Test iline bakarak hiperparametre seçilmedi. Test dönemi daha önce incelendiği için yeni analiz keşifseldir.
+Konuşmacı notu: 2024–25'te LSTM, 2026'da XGBoost daha iyi. Tek bir "en iyi model" yok. 2026 sonuçları geriye dönük testtir.
 
-## Slayt 5 · Antalya’da hata yönü değişiyor
+## Slayt 5 · Kış hatası
 
-- 45°C ve üzeri gözlemler: ortalama −5,49°C hata
-- Daha serin gözlemler: +5,81°C hata
-- B/XGBoost RMSE yaklaşık 8,04°C. İyileşme kanıtlanmadı
+- 2026 kışında ortalama fazla tahmin: LSTM 6,9 °C, XGBoost 5,4 °C
+- Kış R²: LSTM −0,40, XGBoost −0,27
+- Yaz RMSE yaklaşık 3 °C
 
-Konuşmacı notu: Görsel: results/revision/figures/antalya-bias.png
+Konuşmacı notu: Bu zayıflığı jüri sormadan söyle. Nedeni henüz kanıtlanmadı.
 
-## Slayt 6 · Yeni 2026 verisiyle zamansal test
+## Slayt 6 · Mekânsal deney (XGBoost, R²)
 
-- Dondurulmuş LSTM, XGBoost ve Seasonal Naive
-- Aynı hedeflerde 7.156 test kaydı / model
-- İl ve ufuk ortalama RMSE: LSTM 5,965; XGBoost 5,081; Naive 5,999°C
+| İl | A | B | C | D |
+|---|---:|---:|---:|---:|
+| Antalya | −1,33 | −0,86 | −0,55 | −0,28 |
+| Erzurum | −0,88 | −0,26 | −0,07 | 0,02 |
+| İstanbul | 0,67 | −0,90 | 0,25 | 0,36 |
 
-Konuşmacı notu: Bu değerler havuzlanmış RMSE değildir. Görsel: results/revision/figures/temporal-horizons.png
+Konuşmacı notu: A bitki ve yapılaşma indisleri, B rakım ve eğim, C arazi örtüsü, D meteoroloji ekler. Antalya ve Erzurum'da değişken ekledikçe sonuç iyileşti, İstanbul'da en iyi sonuç A'da kaldı.
 
-## Slayt 7 · Belirsizlik ve bölgesel genelleme
+## Slayt 7 · R² neden negatif?
 
-- 32/96/192 günlük bloklarla fark güven aralıkları
-- 81 il için kapsama oranı ve hata tabloları
-- Dış Köppen–Geiger verisine göre yedi iklim grubunda karşılaştırma
-- Üç pilot il eğitim ve doğrulamadan çıkarılarak ayrıca sınandı
+- Negatif R²: test ortalamasını sabit tahmin etmek modelden iyi
+- İstanbul'da ortanca rakım 95 m, eğitim illerinde 1.669 m
+- Rakım eklenince İstanbul'da fazla tahmin 4,1 °C'ye çıktı (önceki A/B deneyi, n=1.430)
 
-Konuşmacı notu: Köppen–Geiger haritası ile kendi termal kümelerimizi ayır. İklim grubu test özeti, bir iklim zonunun tamamen eğitim dışında bırakılması değildir. Çoklu karşılaştırma düzeltmesi yok.
+Konuşmacı notu: En olası açıklama, rakım ilişkisinin başka ile taşınmaması. "Kanıtladık" deme.
 
-## Slayt 8 · Gerçek piksel ölçeğinde Spark
+## Slayt 8 · Yazılım
 
-- 2.666.362 benzersiz gerçek MODIS pikseli
-- Tam hacimde sıcak tekrar medyanı: Pandas yaklaşık 0,88sn, Spark 1,48sn
-- Spark başlangıcı ayrıca yaklaşık 4,2sn
+- ASP.NET Core API, React arayüzü, PostGIS, Airflow, Docker
+- 109 Python, 10 .NET ve 17 tarayıcı testi, hepsi geçti
+- Spark ve Pandas aynı sonucu verdi. 2.666.362 pikselde Pandas 2,9 sn, Spark 4,7 sn
 
-Konuşmacı notu: Görsel: results/revision/figures/benchmark-real-pixels.png. Sonucu yalnızca bu makine ve iş yükü için yorumla.
+Konuşmacı notu: Bu makinede Pandas daha hızlı. Spark'ın birden çok makinedeki avantajı ölçülmedi. Canlı servisler 23 Aralık'ta test edildi.
 
-## Slayt 9 · Uygulama doğrulaması
+## Slayt 9 · Canlı gösterim
 
-- 6 .NET ve 5 tarayıcı testi
-- 10 API sözleşme kontrolü, geçici DB’de rollback ve kesinti testi
-- API ilk JS paketi yaklaşık 202KB. İl ayrıntısı seçilince yüklenir
+1. `Atlas_Guncel_V11.html` dosyasını aç
+2. İl seç, MODIS geçmişini ve harita katmanını göster
+3. "Son hesaplamayı aç" düğmesine bas ve 21 Aralık hesabını göster
+4. İstanbul'da A/B/C/D tablosunu göster
 
-Konuşmacı notu: Gösterim için Atlas_2026_Aday.html aç. Bu dosya bir aday inceleme raporudur, otomatik yayın yapmaz.
+Konuşmacı notu: "Bu, 21 Aralık'ta yapılan son hesaplamadır" de. 27 Aralık'tan sonra canlı uygulama yeni tahmin üretmez ve bu düğmeyi göstermeyebilir, bu yüzden çevrimdışı dosyayı kullan.
 
-## Slayt 10 · Kalan doğrulamalar
+## Slayt 10 · Sınırlar ve sonraki adım
 
-- Earth Engine erişimiyle C/D gerçek deneyleri
-- Windows kurulumu ve Docker/Airflow uçtan uca dağıtımı
-- Antalya’da yeni bağımsız doğrulamayla hata azalmasının gösterilmesi
-- Etkin veri, DB ve GitHub değişiklikleri için kullanıcı onayı
+- Gerçekleşmiş ölçümle doğrulanmış ileri tahmin yok
+- 300 m sonuçlar yalnızca üç pilot ildeki seçilmiş alanlar için
+- Terra'nın yerine Aqua veya VIIRS için ayrı kalibrasyon gerekiyor
+- İkinci bir bilgisayarda kurulum denenmedi
 
 Konuşmacı notu: Tamamlanmayan adımları tamamlanmış gibi sunma.

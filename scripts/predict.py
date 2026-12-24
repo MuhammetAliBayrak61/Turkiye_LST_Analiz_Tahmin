@@ -13,7 +13,7 @@ from forecast import calendar
 from registry import verify, validate_preprocess
 from data_quality import validate
 
-def forecast(path,mode,models_dir="models",*,latest_valid=False):
+def forecast(path,mode,models_dir="models",*,latest_valid=False, research_origin=None):
     from pathlib import Path
     frame=validate(pd.read_csv(path),mode)
     output=[]
@@ -38,6 +38,10 @@ def forecast(path,mode,models_dir="models",*,latest_valid=False):
             valid=group.loc[group.lst.notna(),"date"]
             if valid.empty: continue
             last=valid.max() if latest_valid else group.date.max()
+            if research_origin is not None:
+                last=pd.Timestamp(research_origin)
+                if latest_valid or last < group.date.max():
+                    raise ValueError("Research origin must follow the supplied observations")
             dates=calendar(last.year)
             index=dates.get_loc(last)
             features=meta["features"]

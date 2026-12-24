@@ -1,0 +1,53 @@
+[
+  {
+    "city": "Antalya",
+    "month": 6,
+    "lat": 36.73,
+    "lon": 29.92,
+    "year": 2026,
+    "scene": "LC08_L2SP_179035_20260609_02_T1",
+    "date": "2026-06-09",
+    "sha256": "4f4b8f34f08808b5ff5c5996e0aad9b1c58bf03c3ec3aef047735a194de1b9db",
+    "group_counts": {
+      "A": 13,
+      "B": 13,
+      "C": 13,
+      "D": 13
+    },
+    "common": 13
+  },
+  {
+    "city": "Erzurum",
+    "month": 7,
+    "lat": 39.9,
+    "lon": 41.27,
+    "year": 2026,
+    "scene": "LC09_L2SP_172032_20260702_02_T1",
+    "date": "2026-07-02",
+    "sha256": "0740e5df872ef7b4f1d8fd0c56fbb6a4ed9fce20e57d1ebc8cf4681e9d0e9815",
+    "group_counts": {
+      "A": 16,
+      "B": 16,
+      "C": 16,
+      "D": 16
+    },
+    "common": 16
+  },
+  {
+    "city": "İstanbul",
+    "month": 5,
+    "lat": 41.05,
+    "lon": 28.98,
+    "year": 2026,
+    "scene": "LC08_L2SP_180031_20260515_02_T1",
+    "date": "2026-05-15",
+    "sha256": "7bebb405f69a8de4cd7f743b769317fc3e8942082d19010333eaaf6e00c4be08",
+    "group_counts": {
+      "A": 15,
+      "B": 15,
+      "C": 15,
+      "D": 15
+    },
+    "common": 15
+  }
+]

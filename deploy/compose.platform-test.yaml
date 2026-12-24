@@ -1,0 +1,70 @@
+name: turkiye-lst-platform-v6-test
+
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    environment:
+      POSTGRES_DB: lst
+      POSTGRES_USER: lst
+      POSTGRES_PASSWORD_FILE: /run/secrets/test_db_password
+    secrets: [test_db_password]
+    volumes:
+      - platformv6testdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lst -d lst"]
+      interval: 4s
+      timeout: 4s
+      retries: 25
+    networks: [platformtest]
+
+  seed:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.seed
+    environment:
+      LST_DB_HOST: db
+      LST_DB_NAME: lst
+      LST_DB_USER: lst
+      LST_DB_PASSWORD_FILE: /run/secrets/test_db_password
+      LST_PROJECT_ROOT: /project
+      LST_BOOTSTRAP_SNAPSHOT: /project/release/snapshot.json
+    secrets: [test_db_password]
+    volumes:
+      - ..:/project:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [platformtest]
+    restart: "no"
+
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    environment:
+      LST_DB_HOST: db
+      LST_DB_NAME: lst
+      LST_DB_USER: lst
+      LST_DB_PASSWORD_FILE: /run/secrets/test_db_password
+      LST_UPDATE_STATUS_PATH: /run/lst-status/status.json
+    secrets: [test_db_password]
+    volumes:
+      - ../../platform-update-v6/status:/run/lst-status:ro
+    ports:
+      - "127.0.0.1:5275:8080"
+    depends_on:
+      seed:
+        condition: service_completed_successfully
+    networks: [platformtest, apphost]
+
+secrets:
+  test_db_password:
+    file: ${LST_TEST_DB_PASSWORD_FILE:?Set a test-only password file outside the source tree}
+
+networks:
+  platformtest:
+    internal: true
+  apphost: {}
+
+volumes:
+  platformv6testdata:

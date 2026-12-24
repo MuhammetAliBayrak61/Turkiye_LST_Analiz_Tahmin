@@ -1,0 +1,20 @@
+{
+  "version": "6b66fca0f232cc644c2cb535b1da241825f2291fd7f76ce40952e37a3fa032ba",
+  "trained_at": "2026-12-05T11:31:38.757230+00:00",
+  "training_end_year": 2022,
+  "archive_end": "2025-12-27",
+  "model": "LSTM",
+  "mode": "common",
+  "scope": "point",
+  "features": [
+    "lst"
+  ],
+  "schema_version": 2,
+  "files": {
+    "common-LSTM.keras": "beb97bc85ce6b7f02bf0df81e4a8913572360d6228fad3940bdf200953543e14",
+    "common-LSTM-preprocess.joblib": "23c32f9eca52fb3fc972d42ce336f4c084614c6b847758f8df0d236fb0864bf9"
+  },
+  "window": 24,
+  "input_width": 3,
+  "training_data_sha256": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf"
+}

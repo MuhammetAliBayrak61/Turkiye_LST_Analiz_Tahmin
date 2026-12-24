@@ -12,4 +12,5 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0
 WORKDIR /app
 COPY --from=backend /out .
 COPY --from=frontend /web/dist ./wwwroot
+USER 10001
 ENTRYPOINT ["dotnet","Lst.Api.dll"]

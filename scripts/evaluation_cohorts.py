@@ -7,6 +7,10 @@ from spatial_train import metrics
 
 KEYS = ['city', 'origin', 'date', 'h']
 
+def metrics_with_bias(frame):
+    return {**metrics(frame.actual,frame.prediction),
+            'bias':float((frame.prediction-frame.actual).mean())}
+
 
 def cohorts(predictions):
     data = predictions.copy()
@@ -48,8 +52,7 @@ def summaries(frame, cohort):
         for key, g in frame.groupby(dimensions):
             key = key if isinstance(key, tuple) else (key,)
             rows.append(dict(cohort=cohort, dimension='|'.join(dimensions),
-                             **dict(zip(dimensions, key)), **metrics(g.actual, g.prediction),
-                             bias=float((g.prediction - g.actual).mean()),
+                             **dict(zip(dimensions, key)), **metrics_with_bias(g),
                              first_target=str(pd.to_datetime(g.date).min().date()),
                              last_target=str(pd.to_datetime(g.date).max().date()),
                              review_outside_range=int((~g.prediction.between(-50, 85)).sum())))
@@ -70,8 +73,9 @@ def write_reports(predictions, out):
         all_scores.append(scores)
         cells = scores[scores.dimension == 'city|h|model']
         for model, g in frame.groupby('model'):
-            aggregates.append(dict(cohort=name, model=model, **metrics(g.actual, g.prediction),
-                                   pooled_rmse=metrics(g.actual, g.prediction)['rmse'],
+            metric_values=metrics_with_bias(g)
+            aggregates.append(dict(cohort=name, model=model, **metric_values,
+                                   pooled_rmse=metric_values['rmse'],
                                    mean_city_horizon_rmse=float(cells[cells.model == model].rmse.mean()),
                                    city_horizon_cells=int((cells.model == model).sum()),
                                    cities=g.city.nunique(), first_target=str(g.date.min().date()),
@@ -97,9 +101,9 @@ def write_reports(predictions, out):
     # Preserve the legacy three-model contract, explicitly named in experiment.json.
     common = populations['common_three']
     common.to_csv(out / 'backtest.csv', index=False)
-    scores = [dict(city=city, h=int(h), model=model, **metrics(g.actual, g.prediction))
+    scores = [dict(city=city, h=int(h), model=model, **metrics_with_bias(g))
               for (city, h, model), g in common.groupby(['city', 'h', 'model'])]
-    pd.DataFrame(scores,columns=['city','h','model','n','mae','rmse','r2']).to_csv(out / 'scores.csv', index=False)
+    pd.DataFrame(scores,columns=['city','h','model','n','mae','rmse','r2','bias']).to_csv(out / 'scores.csv', index=False)
     coverage = predictions.assign(baseline_available=np.isfinite(predictions.baseline))
     coverage['month'] = pd.to_datetime(coverage.date).dt.strftime('%Y-%m')
     coverage.groupby(['city', 'h', 'model', 'month'], as_index=False).agg(

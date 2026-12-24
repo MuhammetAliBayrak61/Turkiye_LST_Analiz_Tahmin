@@ -1,3 +1,6 @@
+> **23 Aralık 2026:** Aşağıda "erişim bekleniyor" yazan Dynamic World, ERA5-Land ve SRTM verileri 49 sahneli deneyde kullanıldı. Güncel sayılar [veri kalitesi raporunda](VERI_KALITESI.md).
+
+> **Sürüm notu — 5 Aralık 2026:** Mevcut data/summer.csv içindeki legacy height/slope alanları AWS Terrain Tiles / Skadi HGT kaynaklıdır ve SRTM olarak adlandırılamaz. scripts/enrich_summer.py artık yeni, sürümlü zenginleştirmede USGS/SRTMGL1_003 rakım/eğimini, 9 Dynamic World sınıf olasılığını ve ERA5-Land hava/çiğ noktası girdilerini zorunlu doğrular; kaynak CSV’yi değiştirmez, eksikleri imputasyonla doldurmaz ve kaynak/kod/çıktı hash’li audit manifesti üretir. Earth Engine erişimi henüz doğrulanmadığından yeni SRTM/DW/ERA5 verisi veya C/D sonucu üretilmemiştir. Mevcut A/B skorları legacy yükseklik/eğim kaynağı kullanır ve sonraki SRTM C/D kıyası için aynı ortak veride yeniden hesaplanmalıdır.
 # Veri sözlüğü, kaynak ve kalite
 
 İnceleme: 30 Kasım 2026. İşlenmiş dosya SHA-256/tarih/satır bilgileri `results/audit-2026-11-29/datasets/manifest.json`; bütünlük listesi `evidence/protected-baseline.json`; yeni ham bantlar `incoming/*.audit.json` içindedir. Hash içerik kimliğidir, yayıncının kriptografik imzası değildir.

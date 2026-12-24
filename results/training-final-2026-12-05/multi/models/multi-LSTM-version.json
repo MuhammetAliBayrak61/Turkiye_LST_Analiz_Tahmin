@@ -1,0 +1,26 @@
+{
+  "version": "9bb7cb69bcd04b7134331dd7fcfab29b3b39ce65511fd009ee37719d0f2f741f",
+  "trained_at": "2026-12-05T11:31:50.577435+00:00",
+  "training_end_year": 2022,
+  "archive_end": "2025-12-27",
+  "model": "LSTM",
+  "mode": "multi",
+  "scope": "point",
+  "features": [
+    "lst",
+    "ndvi",
+    "ndbi",
+    "height",
+    "slope",
+    "air",
+    "dew"
+  ],
+  "schema_version": 2,
+  "files": {
+    "multi-LSTM.keras": "8f7631c58f77887e3932c36761fe8a57d303b3a9bf1e6857c72a121ddaae2bab",
+    "multi-LSTM-preprocess.joblib": "bfe73d864e3ece99051ac620ffa3f8ec2f7170b0b8f4505c09bedcef7410eb16"
+  },
+  "window": 16,
+  "input_width": 15,
+  "training_data_sha256": "75480d435c13a358518183b39fafdf96dfb4080074cd729bbb307e12c2aa595d"
+}

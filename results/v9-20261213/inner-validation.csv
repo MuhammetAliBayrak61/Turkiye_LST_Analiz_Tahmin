@@ -1,0 +1,694 @@
+city,candidate,model,fold,params,train_n,validation_n,validation_rmse,independent_blocks,validation_unit
+Antalya,C-probability-control,Ridge,0,"{""ridge__alpha"": 1.0}",3247,1595,5.836894993075648,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,Ridge,1,"{""ridge__alpha"": 1.0}",3258,1584,4.63056462187459,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,Ridge,2,"{""ridge__alpha"": 1.0}",3179,1663,5.923365411958461,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,Ridge,0,"{""ridge__alpha"": 10.0}",3247,1595,5.782084722541927,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,Ridge,1,"{""ridge__alpha"": 10.0}",3258,1584,4.60057642837905,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,Ridge,2,"{""ridge__alpha"": 10.0}",3179,1663,5.896700946811614,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,Ridge,0,"{""ridge__alpha"": 100.0}",3247,1595,5.389256606752501,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,Ridge,1,"{""ridge__alpha"": 100.0}",3258,1584,4.416751464373488,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,Ridge,2,"{""ridge__alpha"": 100.0}",3179,1663,5.71353562483492,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.511462621822643,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,5.148942401140768,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,5.17067812775564,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.538251747316357,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,5.124063240160269,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,5.163265194374031,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.5520720975235145,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,5.141733451585523,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,5.174315725561101,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.5702943918710055,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,5.124063240160269,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,5.163265194374031,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.41134328700591,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,4.567293694171553,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,5.2669918882710505,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.361850962035324,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,4.609626783627158,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,5.253665618901233,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.304490695247966,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,4.7077040975892785,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,5.3420610553959,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.457075221120119,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,4.673245579328078,5,connected site/native ERA5 pixel component
+Antalya,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,5.281528537010523,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,Ridge,0,"{""ridge__alpha"": 1.0}",3247,1595,5.5339196364714205,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,Ridge,1,"{""ridge__alpha"": 1.0}",3258,1584,4.630068260465261,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,Ridge,2,"{""ridge__alpha"": 1.0}",3179,1663,5.217277057064454,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,Ridge,0,"{""ridge__alpha"": 10.0}",3247,1595,5.481462760281322,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,Ridge,1,"{""ridge__alpha"": 10.0}",3258,1584,4.598405628285847,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,Ridge,2,"{""ridge__alpha"": 10.0}",3179,1663,5.221361652481628,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,Ridge,0,"{""ridge__alpha"": 100.0}",3247,1595,5.131373086477151,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,Ridge,1,"{""ridge__alpha"": 100.0}",3258,1584,4.328767676688123,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,Ridge,2,"{""ridge__alpha"": 100.0}",3179,1663,5.190807153337203,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.597690491453194,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,4.495916338059702,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,5.019734869205314,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.59014485213064,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,4.510111809140118,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,4.979602193133903,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.594073029448985,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,4.493235208430806,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,5.048388878359777,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.601131324941731,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,4.510016289170266,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,4.985723129913091,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.517789857091639,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,4.088744133399147,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,5.0978316173972145,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.556871671238751,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,4.20201887730316,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,5.12433062197371,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.521712378467629,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,4.126669460559926,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,5.111103988075556,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.51454271917622,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,4.229946639520434,5,connected site/native ERA5 pixel component
+Antalya,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,5.120429033788067,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,Ridge,0,"{""ridge__alpha"": 1.0}",3247,1595,4.718712249728108,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,Ridge,1,"{""ridge__alpha"": 1.0}",3258,1584,4.072088026296971,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,Ridge,2,"{""ridge__alpha"": 1.0}",3179,1663,10.392483515759142,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,Ridge,0,"{""ridge__alpha"": 10.0}",3247,1595,4.748297526041653,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,Ridge,1,"{""ridge__alpha"": 10.0}",3258,1584,4.025013032473474,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,Ridge,2,"{""ridge__alpha"": 10.0}",3179,1663,10.349849979535756,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,Ridge,0,"{""ridge__alpha"": 100.0}",3247,1595,4.748085001877972,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,Ridge,1,"{""ridge__alpha"": 100.0}",3258,1584,3.8021210994279864,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,Ridge,2,"{""ridge__alpha"": 100.0}",3179,1663,10.081334868480933,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.2802515535600305,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,5.353115077292291,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,5.149305387993426,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.029761404905313,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,5.334129791720823,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,5.112076112186964,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.2802515535600305,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,5.353115077292291,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,5.15255149927818,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.062040344855732,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,5.353222067588102,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,5.12162684598801,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,3.7601988402917046,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,4.680390327096335,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,4.829013822232095,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,3.774922453796474,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,4.843598743696596,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,4.970137047962236,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,3.7561258623333322,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,4.60802352812655,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,4.79517650754208,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,3.811964037497198,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,4.676827917415594,5,connected site/native ERA5 pixel component
+Antalya,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,4.955480216086112,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,Ridge,0,"{""ridge__alpha"": 1.0}",3247,1595,3.580580282110414,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,Ridge,1,"{""ridge__alpha"": 1.0}",3258,1584,2.710835962739039,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,Ridge,2,"{""ridge__alpha"": 1.0}",3179,1663,4.37808121122911,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,Ridge,0,"{""ridge__alpha"": 10.0}",3247,1595,3.596435155106703,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,Ridge,1,"{""ridge__alpha"": 10.0}",3258,1584,2.7046636914377804,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,Ridge,2,"{""ridge__alpha"": 10.0}",3179,1663,4.239690235264081,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,Ridge,0,"{""ridge__alpha"": 100.0}",3247,1595,3.653189178279736,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,Ridge,1,"{""ridge__alpha"": 100.0}",3258,1584,2.7159436526835106,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,Ridge,2,"{""ridge__alpha"": 100.0}",3179,1663,3.7716874758924734,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.951251476503251,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,3.535549078126099,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,4.196910562585143,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,5.005568441563673,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,3.618611337576214,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,4.136054672608814,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.964162206217856,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,3.525079470144814,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,4.196910562585143,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.996666447607605,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,3.623301515657135,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,4.136054672608814,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,5.04697588327613,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,4.086158972472122,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,4.554871696332691,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.925713409281995,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,3.9916986503319145,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,4.593291245901831,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.942138132132461,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,4.085952954814797,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,4.618514424448868,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.950483677400246,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,3.801643288180115,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,4.482469161064175,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,Ridge,0,"{""ridge__alpha"": 1.0}",3247,1595,3.810016964644343,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,Ridge,1,"{""ridge__alpha"": 1.0}",3258,1584,2.8140041990581124,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,Ridge,2,"{""ridge__alpha"": 1.0}",3179,1663,4.235875847327162,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,Ridge,0,"{""ridge__alpha"": 10.0}",3247,1595,3.823024786921262,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,Ridge,1,"{""ridge__alpha"": 10.0}",3258,1584,2.824108192002186,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,Ridge,2,"{""ridge__alpha"": 10.0}",3179,1663,4.15085868157565,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,Ridge,0,"{""ridge__alpha"": 100.0}",3247,1595,3.8405927919192373,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,Ridge,1,"{""ridge__alpha"": 100.0}",3258,1584,2.93640892519975,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,Ridge,2,"{""ridge__alpha"": 100.0}",3179,1663,3.846976326011173,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.638687730092259,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,6.082141177244809,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,4.403637921411781,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.5056631227794055,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,5.713084849182984,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,4.519932749351098,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.627303337545201,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,6.020717709552934,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,4.403637921411781,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.630983519966349,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,5.674123302228467,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,4.569115684219687,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.230059120683648,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,5.016543564403236,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,4.034573077574053,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.175635150488585,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,4.832839019373404,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,4.110925100715999,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.192368828717569,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,5.042923347201259,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,4.093248253157504,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.200821214094858,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,4.899579480359548,5,connected site/native ERA5 pixel component
+Antalya,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,4.099588734039866,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,Ridge,0,"{""ridge__alpha"": 1.0}",3247,1595,3.6672257665374364,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,Ridge,1,"{""ridge__alpha"": 1.0}",3258,1584,2.8190697800155746,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,Ridge,2,"{""ridge__alpha"": 1.0}",3179,1663,4.100833492091497,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,Ridge,0,"{""ridge__alpha"": 10.0}",3247,1595,3.701529929579064,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,Ridge,1,"{""ridge__alpha"": 10.0}",3258,1584,2.841388166515123,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,Ridge,2,"{""ridge__alpha"": 10.0}",3179,1663,4.0350175832468835,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,Ridge,0,"{""ridge__alpha"": 100.0}",3247,1595,3.8112639398030064,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,Ridge,1,"{""ridge__alpha"": 100.0}",3258,1584,3.039726678822421,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,Ridge,2,"{""ridge__alpha"": 100.0}",3179,1663,3.8514372690885335,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.432922668485344,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,5.095459356855999,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,4.396517136813981,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.466398241846537,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,5.268595894145353,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,4.363534575422977,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.445135079870076,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,5.133465829822732,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,4.395873052221547,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.465220900337064,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,5.268595894145353,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,4.377883413961867,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.12032724015401,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,4.2435654273762555,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,4.10715647249733,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.066739762251909,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,4.52444302196502,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,4.185263342582955,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.068405164127655,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,4.251588728162325,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,4.121859820703299,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.092207363450222,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,4.460416468985173,5,connected site/native ERA5 pixel component
+Antalya,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,4.123193213344405,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,Ridge,0,"{""ridge__alpha"": 1.0}",3247,1595,3.7204584288222446,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,Ridge,1,"{""ridge__alpha"": 1.0}",3258,1584,3.094577336587191,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,Ridge,2,"{""ridge__alpha"": 1.0}",3179,1663,9.110042536571283,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,Ridge,0,"{""ridge__alpha"": 10.0}",3247,1595,3.617016196248679,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,Ridge,1,"{""ridge__alpha"": 10.0}",3258,1584,3.0727078348330914,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,Ridge,2,"{""ridge__alpha"": 10.0}",3179,1663,8.927206181393933,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,Ridge,0,"{""ridge__alpha"": 100.0}",3247,1595,3.355667202348639,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,Ridge,1,"{""ridge__alpha"": 100.0}",3258,1584,2.9820335106901044,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,Ridge,2,"{""ridge__alpha"": 100.0}",3179,1663,8.273973375088433,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.896142927639163,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,3.4449648811154536,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,4.69634864100036,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.922344106977064,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,3.4701296655697687,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,4.816071773814116,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.848254377729434,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,3.441781929176249,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,4.691076029125464,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.925689237595273,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,3.508296955218751,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,4.8367513773588255,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3247,1595,4.7803321666143495,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3258,1584,4.437231099901629,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3179,1663,4.6604985901116835,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3247,1595,4.790851183923684,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3258,1584,4.717946618138223,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3179,1663,4.675679706872039,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3247,1595,4.7898769720332535,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3258,1584,4.429987709332672,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3179,1663,4.569299878209984,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3247,1595,4.833026810004458,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3258,1584,4.672111595370501,5,connected site/native ERA5 pixel component
+Antalya,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3179,1663,4.692254277178409,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,Ridge,0,"{""ridge__alpha"": 1.0}",2695,1496,5.9072019960273074,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,Ridge,1,"{""ridge__alpha"": 1.0}",3071,1120,4.539356616621715,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,Ridge,2,"{""ridge__alpha"": 1.0}",2616,1575,5.695700754270851,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,Ridge,0,"{""ridge__alpha"": 10.0}",2695,1496,5.8461528171454695,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,Ridge,1,"{""ridge__alpha"": 10.0}",3071,1120,4.532220270944412,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,Ridge,2,"{""ridge__alpha"": 10.0}",2616,1575,5.652485113340094,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,Ridge,0,"{""ridge__alpha"": 100.0}",2695,1496,5.628330621315454,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,Ridge,1,"{""ridge__alpha"": 100.0}",3071,1120,4.480995102628894,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,Ridge,2,"{""ridge__alpha"": 100.0}",2616,1575,5.359982120364491,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,5.016643581589137,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,5.139918321421846,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,5.232153604786497,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,5.119143832022708,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,5.202452366383303,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,5.441621004185679,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,5.019657522790218,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,5.265605981845646,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,5.2240722510016555,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,5.119143832022708,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,5.202523891757587,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,5.447164738993387,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,4.883405344376248,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,5.538510785918641,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,5.188503568792833,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,4.907640281509074,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,5.747962821395467,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,5.379348533724812,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,4.837788078223085,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,5.577795914965173,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,5.245979661445124,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,5.004543332841672,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,5.773860638875406,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,5.408019433418099,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,Ridge,0,"{""ridge__alpha"": 1.0}",2695,1496,5.392234543339313,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,Ridge,1,"{""ridge__alpha"": 1.0}",3071,1120,5.2101717139296735,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,Ridge,2,"{""ridge__alpha"": 1.0}",2616,1575,5.439666124108146,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,Ridge,0,"{""ridge__alpha"": 10.0}",2695,1496,5.358637226701981,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,Ridge,1,"{""ridge__alpha"": 10.0}",3071,1120,5.136445924704224,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,Ridge,2,"{""ridge__alpha"": 10.0}",2616,1575,5.42989767146746,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,Ridge,0,"{""ridge__alpha"": 100.0}",2695,1496,5.237401353719978,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,Ridge,1,"{""ridge__alpha"": 100.0}",3071,1120,4.7529593556829965,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,Ridge,2,"{""ridge__alpha"": 100.0}",2616,1575,5.395497564221115,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,5.078781295828009,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,4.7215129620822855,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,5.053945257435041,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,5.023291847039443,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,4.551606923605991,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,5.276134005207952,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,5.053398969784912,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,4.72337816762118,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,5.0801286775251455,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,5.026277624019838,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,4.551608472286055,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,5.219025909956778,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,5.071307403917215,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,4.740602579100943,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,5.109094167379066,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,5.082106550981171,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,4.730789006834805,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,5.524640166069896,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,5.180309565135116,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,4.77976518622412,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,5.070559855003004,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,5.110688443752291,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,4.664039565803637,5,connected site/native ERA5 pixel component
+Erzurum,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,5.493617255879467,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,Ridge,0,"{""ridge__alpha"": 1.0}",2695,1496,9.536125897578723,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,Ridge,1,"{""ridge__alpha"": 1.0}",3071,1120,3.7351028213343955,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,Ridge,2,"{""ridge__alpha"": 1.0}",2616,1575,5.779808962806909,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,Ridge,0,"{""ridge__alpha"": 10.0}",2695,1496,9.51231466938095,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,Ridge,1,"{""ridge__alpha"": 10.0}",3071,1120,3.7562473735303485,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,Ridge,2,"{""ridge__alpha"": 10.0}",2616,1575,5.74638549525691,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,Ridge,0,"{""ridge__alpha"": 100.0}",2695,1496,9.278311359438119,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,Ridge,1,"{""ridge__alpha"": 100.0}",3071,1120,3.860653870616616,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,Ridge,2,"{""ridge__alpha"": 100.0}",2616,1575,5.496428099057319,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,7.097480738081225,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,4.718311756843626,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,6.671960127872876,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,7.131280068618254,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,4.641004289102229,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,6.73225076813935,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,7.095686700786791,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,4.718311756843626,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,6.709773314049759,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,7.139732206079905,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,4.641004289102229,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,6.714990395319534,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,6.248260278285149,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,4.8365565078480355,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,6.311654961781506,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,6.385900045046331,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,4.956516240702666,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,6.510610058666387,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,6.068485059510283,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,4.897311294105981,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,6.329821193027404,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,6.400438573149116,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,4.941965218197726,5,connected site/native ERA5 pixel component
+Erzurum,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,6.4143551553669065,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,Ridge,0,"{""ridge__alpha"": 1.0}",2695,1496,5.484228214412043,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,Ridge,1,"{""ridge__alpha"": 1.0}",3071,1120,2.9225194327404362,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,Ridge,2,"{""ridge__alpha"": 1.0}",2616,1575,5.13074849425824,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,Ridge,0,"{""ridge__alpha"": 10.0}",2695,1496,5.4027219038803596,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,Ridge,1,"{""ridge__alpha"": 10.0}",3071,1120,2.9447850568474414,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,Ridge,2,"{""ridge__alpha"": 10.0}",2616,1575,5.015743101437576,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,Ridge,0,"{""ridge__alpha"": 100.0}",2695,1496,4.902121514186641,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,Ridge,1,"{""ridge__alpha"": 100.0}",3071,1120,3.0154576590512376,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,Ridge,2,"{""ridge__alpha"": 100.0}",2616,1575,4.505556914567359,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,4.756454821384877,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,3.89979945181896,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,4.9741861015593285,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,4.714875194441383,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,3.796624599754025,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,5.352164568154509,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,4.713447333475519,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,3.9025247847918183,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,4.972423575995871,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,4.71968997379655,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,3.806611662336052,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,5.333203719198853,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,4.452147415571235,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,4.072680151309211,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,4.449201506446945,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,4.253212931586211,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,4.024657877979611,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,4.739093681324414,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,4.281766096333817,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,4.0221058216550105,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,4.492218011348681,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,4.225841809659298,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,4.0359077017655975,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,4.633645233648394,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,Ridge,0,"{""ridge__alpha"": 1.0}",2695,1496,5.553239888687763,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,Ridge,1,"{""ridge__alpha"": 1.0}",3071,1120,2.9746099317490216,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,Ridge,2,"{""ridge__alpha"": 1.0}",2616,1575,5.152087890542696,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,Ridge,0,"{""ridge__alpha"": 10.0}",2695,1496,5.503987864811751,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,Ridge,1,"{""ridge__alpha"": 10.0}",3071,1120,2.9927190961201036,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,Ridge,2,"{""ridge__alpha"": 10.0}",2616,1575,5.039724480658925,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,Ridge,0,"{""ridge__alpha"": 100.0}",2695,1496,5.289591130614139,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,Ridge,1,"{""ridge__alpha"": 100.0}",3071,1120,3.0808776020518205,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,Ridge,2,"{""ridge__alpha"": 100.0}",2616,1575,4.622684071633074,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,5.7605497800619085,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,4.364584459181315,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,4.969579886920184,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,5.620637345591174,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,4.307671679183362,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,5.124906268272788,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,5.73061909467339,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,4.364584459181315,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,4.9968552760594,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,5.620898710680048,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,4.307671679183362,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,5.142800147777725,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,5.4173153700566035,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,4.624084433717562,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,4.957603728474261,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,5.315047906341843,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,4.975170464352676,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,5.109440866363574,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,5.327837942476457,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,4.6792891099879235,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,4.99078564092601,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,5.28754481764802,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,5.115730467959727,5,connected site/native ERA5 pixel component
+Erzurum,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,5.072077619026569,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,Ridge,0,"{""ridge__alpha"": 1.0}",2695,1496,5.4757852733203345,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,Ridge,1,"{""ridge__alpha"": 1.0}",3071,1120,3.0044831299521,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,Ridge,2,"{""ridge__alpha"": 1.0}",2616,1575,5.450946720178074,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,Ridge,0,"{""ridge__alpha"": 10.0}",2695,1496,5.433062944057834,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,Ridge,1,"{""ridge__alpha"": 10.0}",3071,1120,3.0462210289550615,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,Ridge,2,"{""ridge__alpha"": 10.0}",2616,1575,5.317034839481862,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,Ridge,0,"{""ridge__alpha"": 100.0}",2695,1496,5.239242022101782,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,Ridge,1,"{""ridge__alpha"": 100.0}",3071,1120,3.23044966037835,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,Ridge,2,"{""ridge__alpha"": 100.0}",2616,1575,4.833351133956297,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,5.31592229755668,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,5.008894864592892,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,5.774351189678133,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,5.363531879816688,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,4.714935254833385,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,5.954664716991473,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,5.340018000887541,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,5.005895562812381,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,5.775298410933017,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,5.325188757879718,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,4.714940828858058,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,5.963451123611337,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,5.0040499947287,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,5.021523288649803,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,5.290092024623514,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,5.105014868183723,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,5.146197946213821,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,5.430948865885404,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,4.986372306997969,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,4.9892163060644075,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,5.271613993943619,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,5.184652591117631,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,5.11424971669917,5,connected site/native ERA5 pixel component
+Erzurum,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,5.444394914756122,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,Ridge,0,"{""ridge__alpha"": 1.0}",2695,1496,9.415211584808043,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,Ridge,1,"{""ridge__alpha"": 1.0}",3071,1120,3.1560418550740303,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,Ridge,2,"{""ridge__alpha"": 1.0}",2616,1575,4.797326575286066,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,Ridge,0,"{""ridge__alpha"": 10.0}",2695,1496,9.171250906150687,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,Ridge,1,"{""ridge__alpha"": 10.0}",3071,1120,3.124686983130415,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,Ridge,2,"{""ridge__alpha"": 10.0}",2616,1575,4.675048863167482,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,Ridge,0,"{""ridge__alpha"": 100.0}",2695,1496,8.244215567739,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,Ridge,1,"{""ridge__alpha"": 100.0}",3071,1120,3.119509198074312,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,Ridge,2,"{""ridge__alpha"": 100.0}",2616,1575,4.182907283974604,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,5.368814113387529,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,4.021235595950117,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,5.660215891350477,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,5.227100503478457,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,3.8867999642295277,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,5.769165425911977,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,5.3266348785098625,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,3.9914876548236324,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,5.659219451772982,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,5.227100503478457,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,3.8867999642295277,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,5.7893020861412445,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2695,1496,5.5302390772290595,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3071,1120,4.426281654414309,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",2616,1575,5.575095328169038,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2695,1496,5.482855357340085,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3071,1120,4.317934303914494,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",2616,1575,5.704648970434878,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2695,1496,5.538962001813501,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3071,1120,4.506091034324549,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",2616,1575,5.479155655474136,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2695,1496,5.494639054969954,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3071,1120,4.327474349618135,5,connected site/native ERA5 pixel component
+Erzurum,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",2616,1575,5.643110722747304,5,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,Ridge,0,"{""ridge__alpha"": 1.0}",3056,1595,4.5080741142746374,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,Ridge,1,"{""ridge__alpha"": 1.0}",3155,1496,4.577993921367082,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,Ridge,2,"{""ridge__alpha"": 1.0}",3091,1560,6.335135090188738,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,Ridge,0,"{""ridge__alpha"": 10.0}",3056,1595,4.506438072240016,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,Ridge,1,"{""ridge__alpha"": 10.0}",3155,1496,4.568701070162756,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,Ridge,2,"{""ridge__alpha"": 10.0}",3091,1560,6.246874064054711,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,Ridge,0,"{""ridge__alpha"": 100.0}",3056,1595,4.500020700263655,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,Ridge,1,"{""ridge__alpha"": 100.0}",3155,1496,4.534635757371424,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,Ridge,2,"{""ridge__alpha"": 100.0}",3091,1560,5.838693424312854,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,4.683320996294706,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,5.306054992233334,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,5.143714498800887,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,4.662632074053465,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,5.305453185108247,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,5.124860461219619,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,4.672126285429751,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,5.40943822897045,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,5.101533448999436,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,4.658781104160011,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,5.305479689294362,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,5.0921595699711775,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,4.579892607400414,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,4.223770228000933,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,4.968713577233949,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,4.565027637733769,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,4.471934555946887,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,5.008179799047195,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,4.595851849657226,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,4.319179531802528,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,5.006969009973026,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,4.567416608207883,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,4.397616339503403,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,4.928860112758391,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,Ridge,0,"{""ridge__alpha"": 1.0}",3056,1595,4.3466828481340425,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,Ridge,1,"{""ridge__alpha"": 1.0}",3155,1496,4.366778752167594,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,Ridge,2,"{""ridge__alpha"": 1.0}",3091,1560,5.799399834243146,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,Ridge,0,"{""ridge__alpha"": 10.0}",3056,1595,4.344308466798598,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,Ridge,1,"{""ridge__alpha"": 10.0}",3155,1496,4.361699486639259,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,Ridge,2,"{""ridge__alpha"": 10.0}",3091,1560,5.785120651337867,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,Ridge,0,"{""ridge__alpha"": 100.0}",3056,1595,4.327375651249647,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,Ridge,1,"{""ridge__alpha"": 100.0}",3155,1496,4.371702708042509,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,Ridge,2,"{""ridge__alpha"": 100.0}",3091,1560,5.669698212590545,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,5.155224248907545,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,4.6586935737313295,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,6.493681372990781,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,5.160345967627394,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,4.736888794237647,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,6.472714618987852,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,5.137736241226988,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,4.7290796797552375,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,6.493289591089632,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,5.160345967627394,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,4.736888794237647,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,6.472714618987852,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,5.379615374958836,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,4.634618004461112,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,6.50038829561569,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,5.263780859464305,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,4.508004800402039,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,6.413493157650366,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,5.263581536106136,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,4.535156643838386,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,6.515287664561445,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,5.246625886377733,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,4.490482700859333,4,connected site/native ERA5 pixel component
+İstanbul,C-dominant-plus-entropy,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,6.437338107195732,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,Ridge,0,"{""ridge__alpha"": 1.0}",3056,1595,4.095802708270054,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,Ridge,1,"{""ridge__alpha"": 1.0}",3155,1496,4.254217174413214,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,Ridge,2,"{""ridge__alpha"": 1.0}",3091,1560,6.029101813181543,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,Ridge,0,"{""ridge__alpha"": 10.0}",3056,1595,4.100926399069232,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,Ridge,1,"{""ridge__alpha"": 10.0}",3155,1496,4.254448425733484,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,Ridge,2,"{""ridge__alpha"": 10.0}",3091,1560,5.974010111381165,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,Ridge,0,"{""ridge__alpha"": 100.0}",3056,1595,4.170703208994096,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,Ridge,1,"{""ridge__alpha"": 100.0}",3155,1496,4.286461666896989,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,Ridge,2,"{""ridge__alpha"": 100.0}",3091,1560,5.782253861288674,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,4.121508163015415,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,6.57091410977555,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,4.888009624522494,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,4.242182242645114,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,6.40887849842908,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,4.8143545487586,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,4.114678150255062,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,6.568753959137738,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,4.885214615354069,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,4.168472278640632,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,6.373992212054902,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,4.823535539203835,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,4.107661603532833,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,5.989988369542339,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,4.613243798810709,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,4.1648447551354755,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,6.040834396286537,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,4.474915579438507,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,4.113675598598971,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,5.922170837229248,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,4.594855906970553,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,4.176314039657066,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,5.855890297048288,4,connected site/native ERA5 pixel component
+İstanbul,C-probability-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,4.614011779767056,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,Ridge,0,"{""ridge__alpha"": 1.0}",3056,1595,3.998180173377845,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,Ridge,1,"{""ridge__alpha"": 1.0}",3155,1496,3.4486008287928738,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,Ridge,2,"{""ridge__alpha"": 1.0}",3091,1560,7.164213017048645,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,Ridge,0,"{""ridge__alpha"": 10.0}",3056,1595,3.9991597526476514,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,Ridge,1,"{""ridge__alpha"": 10.0}",3155,1496,3.4392711030665555,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,Ridge,2,"{""ridge__alpha"": 10.0}",3091,1560,7.030490651943364,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,Ridge,0,"{""ridge__alpha"": 100.0}",3056,1595,4.010614862126178,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,Ridge,1,"{""ridge__alpha"": 100.0}",3155,1496,3.3829705237989685,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,Ridge,2,"{""ridge__alpha"": 100.0}",3091,1560,6.102420257398667,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,3.79856395585271,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,4.362286752785073,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,4.449207368967841,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,3.7905186085826386,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,4.340509980801446,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,4.316183776808995,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,3.8154268829739797,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,4.428431151334459,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,4.458938274970768,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,3.7849558128983745,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,4.4246617843056555,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,4.316183776808995,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,3.6179291787461194,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,4.638110747855324,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,4.590855785233616,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,3.711396279136815,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,4.400161121857541,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,4.275014685180083,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,3.6248909687933057,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,4.4853948801324455,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,4.673574127454466,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,3.6662261065821413,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,4.43852999183102,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-control,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,4.306564925536189,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,Ridge,0,"{""ridge__alpha"": 1.0}",3056,1595,3.9638493298086166,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,Ridge,1,"{""ridge__alpha"": 1.0}",3155,1496,3.322245640023609,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,Ridge,2,"{""ridge__alpha"": 1.0}",3091,1560,6.470785490632084,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,Ridge,0,"{""ridge__alpha"": 10.0}",3056,1595,3.968308983384875,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,Ridge,1,"{""ridge__alpha"": 10.0}",3155,1496,3.3188606927239674,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,Ridge,2,"{""ridge__alpha"": 10.0}",3091,1560,6.261524376519699,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,Ridge,0,"{""ridge__alpha"": 100.0}",3056,1595,4.006406027556264,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,Ridge,1,"{""ridge__alpha"": 100.0}",3155,1496,3.3277152347513708,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,Ridge,2,"{""ridge__alpha"": 100.0}",3091,1560,5.246077425038245,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,3.711608203085141,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,5.862418106229059,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,4.702464451911201,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,3.7547841595227918,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,5.815002223996169,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,4.703064973333687,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,3.7006853542741287,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,5.8239594628386495,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,4.702443420261769,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,3.7297464324524627,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,5.849542008017791,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,4.711355567390318,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,3.5282308399702327,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,5.679314216046485,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,4.678436070259936,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,3.6036602775715734,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,5.574592835970242,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,4.592641891937061,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,3.5407271853844215,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,5.351012231759913,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,4.646713076566528,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,3.6017972556389513,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,5.437036613684036,4,connected site/native ERA5 pixel component
+İstanbul,D-relative-humidity-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,4.63373867156422,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,Ridge,0,"{""ridge__alpha"": 1.0}",3056,1595,3.915131576729842,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,Ridge,1,"{""ridge__alpha"": 1.0}",3155,1496,3.3085892328009034,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,Ridge,2,"{""ridge__alpha"": 1.0}",3091,1560,5.443383553216461,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,Ridge,0,"{""ridge__alpha"": 10.0}",3056,1595,3.936541691246153,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,Ridge,1,"{""ridge__alpha"": 10.0}",3155,1496,3.325323887099884,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,Ridge,2,"{""ridge__alpha"": 10.0}",3091,1560,5.3137659362637715,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,Ridge,0,"{""ridge__alpha"": 100.0}",3056,1595,4.0503961427609605,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,Ridge,1,"{""ridge__alpha"": 100.0}",3155,1496,3.469095272161726,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,Ridge,2,"{""ridge__alpha"": 100.0}",3091,1560,5.0321800667733285,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,3.6820213464779763,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,5.8025247082067155,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,4.742020970054346,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,3.7192674894940554,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,5.700501567442486,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,4.735678447445913,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,3.679944967570514,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,5.704012194214589,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,4.7408160761436875,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,3.6880335269846154,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,5.683192310365289,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,4.738154768256839,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,3.496406926163444,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,5.648545275106597,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,4.693967718009523,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,3.438051877058523,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,5.630931490770122,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,4.560379987654907,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,3.460218281053365,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,5.677447242110504,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,4.6753647393747215,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,3.3746763281477734,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,5.658470941389789,4,connected site/native ERA5 pixel component
+İstanbul,D-vapour-deficit-encoding,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,4.626526148300427,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,Ridge,0,"{""ridge__alpha"": 1.0}",3056,1595,4.3727861088225275,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,Ridge,1,"{""ridge__alpha"": 1.0}",3155,1496,2.7417571831287972,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,Ridge,2,"{""ridge__alpha"": 1.0}",3091,1560,6.738462934088877,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,Ridge,0,"{""ridge__alpha"": 10.0}",3056,1595,4.361461099335423,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,Ridge,1,"{""ridge__alpha"": 10.0}",3155,1496,2.7373248908067365,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,Ridge,2,"{""ridge__alpha"": 10.0}",3091,1560,6.623032648178403,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,Ridge,0,"{""ridge__alpha"": 100.0}",3056,1595,4.309586186873037,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,Ridge,1,"{""ridge__alpha"": 100.0}",3155,1496,2.7346954996833444,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,Ridge,2,"{""ridge__alpha"": 100.0}",3091,1560,5.8496807724131115,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,3.7884535292321617,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,4.134231879115356,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,4.297455495737704,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,3.728557591754134,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,3.8879860532705206,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,4.185102850469068,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,3.7995038237741636,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,4.035779977904425,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,4.2978461509917185,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,3.728562895282701,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,3.958648648495806,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 2, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,4.185102850469068,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3056,1595,3.760592207063904,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3155,1496,4.25446933447434,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 1.0}",3091,1560,4.807408216166552,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3056,1595,3.6891539828193323,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3155,1496,4.113819050026358,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 1.0, ""reg_lambda"": 10.0}",3091,1560,4.431866565263931,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3056,1595,3.7412162832979017,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3155,1496,4.2578139502844286,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 1.0}",3091,1560,4.600498635773271,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,0,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3056,1595,3.7087546651637764,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,1,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3155,1496,4.046939145397025,4,connected site/native ERA5 pixel component
+İstanbul,D-direct-weather-plus-season,XGBoost,2,"{""max_depth"": 3, ""min_child_weight"": 5.0, ""reg_lambda"": 10.0}",3091,1560,4.420235627456079,4,connected site/native ERA5 pixel component

@@ -1,0 +1,8 @@
+{
+  "dag_id": "turkiye_lst_guncelleme",
+  "is_paused": "False",
+  "scheduling_state": "active",
+  "timetable_summary": "0 6 * * *",
+  "next_dagrun_run_after": "2026-12-13 06:00:00+00:00",
+  "has_import_errors": "False"
+}

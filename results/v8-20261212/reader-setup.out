@@ -1,0 +1,73 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 750B 0.3s done
+#1 DONE 0.3s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 827B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/apache/airflow:3.4.0-python3.12
+#3 DONE 2.2s
+
+#4 [internal] load metadata for docker.io/library/node:22-bookworm-slim
+#4 DONE 2.2s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 311B 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 DONE 0.0s
+
+#7 [node 1/1] FROM docker.io/library/node:22-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070
+#7 resolve docker.io/library/node:22-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070 0.0s done
+#7 DONE 0.0s
+
+#8 [stage-1  1/10] FROM docker.io/apache/airflow:3.4.0-python3.12@sha256:818f94affc5bd7ce0be0cc04f2ace09aa8382e65190a73a08881229ff32700cb
+#8 resolve docker.io/apache/airflow:3.4.0-python3.12@sha256:818f94affc5bd7ce0be0cc04f2ace09aa8382e65190a73a08881229ff32700cb 0.0s done
+#8 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 3.27kB 0.1s done
+#6 DONE 0.1s
+
+#9 [stage-1  3/10] COPY --chown=airflow:root airflow/constraints-tested.txt /tmp/airflow-constraints.txt
+#9 CACHED
+
+#10 [stage-1  4/10] RUN pip install --no-cache-dir -r /tmp/airflow-requirements.txt -c /tmp/airflow-constraints.txt
+#10 CACHED
+
+#11 [stage-1  5/10] COPY --from=node /usr/local/bin/node /usr/local/bin/node
+#11 CACHED
+
+#12 [stage-1  6/10] COPY --from=node /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/npm
+#12 CACHED
+
+#13 [stage-1  8/10] COPY requirements.txt /tmp/lst-requirements.txt
+#13 CACHED
+
+#14 [stage-1  2/10] COPY --chown=airflow:root airflow/requirements.txt /tmp/airflow-requirements.txt
+#14 CACHED
+
+#15 [stage-1  7/10] RUN ln -s /usr/local/lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm && python -m venv /opt/research
+#15 CACHED
+
+#16 [stage-1  9/10] RUN /opt/research/bin/pip install --no-cache-dir -r /tmp/lst-requirements.txt
+#16 CACHED
+
+#17 [stage-1 10/10] RUN install -d -m 0755 -o airflow -g root /run/lst-status
+#17 CACHED
+
+#18 exporting to image
+#18 exporting layers 0.0s done
+#18 exporting manifest sha256:f13c484238467273bb858f44c4c09c8a4cce13de665f9d2b4e966b47e46d1e06 0.0s done
+#18 exporting config sha256:23f6e31388ffd1e97280d1dc0b87d9ed008d0ff9ff8fb45266fe8251d6044b43 0.0s done
+#18 exporting attestation manifest sha256:ef2cc66eb165860bae306c5075ef995bc401f8ee373e6506dbb75c1ce4587665 0.0s done
+#18 exporting manifest list sha256:73028b4e9f33b824bc8caaa94dbc025735685bc5cdc60cf5aa9db878a93e5b05 0.0s done
+#18 naming to docker.io/library/turkiye-lst-v7-staging-api-reader-init:latest done
+#18 unpacking to docker.io/library/turkiye-lst-v7-staging-api-reader-init:latest 0.0s done
+#18 DONE 0.3s
+
+#19 resolving provenance for metadata file
+#19 DONE 0.1s
+{"reader": "lst_api_reader", "database": "lst_v7_staging", "rejected": {"INSERT": "42501", "UPDATE": "42501", "DELETE": "42501", "CREATE": "42501", "CREATE_TEMP": "42501", "DROP": "42501"}, "readable_relations": ["lst_active_release", "lst_release", "lst_release_province"], "role_memberships": 0, "connected_databases": ["lst_v7_staging"], "active_release": "v7-staging-spatial-ui-merge-20261211-01"}

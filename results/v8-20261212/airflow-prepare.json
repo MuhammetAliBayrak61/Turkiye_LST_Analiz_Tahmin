@@ -1,0 +1,30 @@
+{
+  "phase": "prepare",
+  "status": "completed",
+  "completed_at": "2026-12-12T13:50:19.366822+00:00",
+  "run_id": "b4b4818c3b3a53f85bfc7069",
+  "outputs": {
+    "prepared/2026-12-12T13-50-24.596355+00-00-7bbd2d0b/Atlas.html": "7f8b9411b168bb7a1533eb90ff7648852d560c0e6a46acf6a920b04b07fe1385",
+    "prepared/2026-12-12T13-50-24.596355+00-00-7bbd2d0b/latest-common.csv": "928506362fba5c23ddce0ca0d2cb97eb5493cf843df4e025074adab71090cc42",
+    "prepared/2026-12-12T13-50-24.596355+00-00-7bbd2d0b/latest-multi.csv": "1ab4e90282f681e58c8d6351458e53cb1de456a8f6376c4a58fc631a4aa6b33e",
+    "prepared/2026-12-12T13-50-24.596355+00-00-7bbd2d0b/latest-province.csv": "c76cafef779be201f89d565ade12fbaee3c23301621bfa88c4a766b1cced0848",
+    "prepared/2026-12-12T13-50-24.596355+00-00-7bbd2d0b/latest-uni.csv": "bbb3e9ca68590fe9a3ff1254322de4b13a585e3fa745c4e844593ef07e2a7ef7",
+    "prepared/2026-12-12T13-50-24.596355+00-00-7bbd2d0b/manifest.json": "cedce2b0976de53e05e36e4d53b7c40311f38c0285c1958d128cf0c2db994fca",
+    "prepared/2026-12-12T13-50-24.596355+00-00-7bbd2d0b/snapshot.json": "ada632e4f6585a709a890f2759d30d220a7c5bfeb320e6e8d95993c9dbf35584",
+    "prepared/2026-12-12T13-50-24.596355+00-00-7bbd2d0b/web/index.html": "7f8b9411b168bb7a1533eb90ff7648852d560c0e6a46acf6a920b04b07fe1385",
+    "prepared/forecast-ledger-receipt.json": "e8d77a812888451e125c3a8be0ef56b77cea6a8d861db57fba2ec15db0dc4166"
+  },
+  "forecast_ledger": {
+    "status": "recorded",
+    "forecast_file": "/opt/airflow/candidates/b4b4818c3b3a53f85bfc7069/prepared/2026-12-12T13-50-24.596355+00-00-7bbd2d0b/latest-province.csv",
+    "forecast_rows_seen": 648,
+    "forecast_rows_added": 648,
+    "forecast_rows_total": 1296,
+    "forecasts_sha256": "d4fedfb5dd1e2a7f1626b3d1e98c4415485757814f2c68fe100adc8ffc4bd400",
+    "new_observation_rows": 80,
+    "outcomes_added": 0,
+    "outcomes_total": 0,
+    "outcomes_sha256": null,
+    "verification_rule": "outcome appended only when an exact city/target-date observation is newly added"
+  }
+}

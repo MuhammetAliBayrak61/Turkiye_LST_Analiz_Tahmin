@@ -15,7 +15,14 @@ def extract(output,year=2026,dates=3,scene_manifest=None):
     if output.exists():raise FileExistsError(output)
     output.parent.mkdir(parents=True,exist_ok=True)
     token=json.loads(read(PC+'/sas/v1/token/modiseuwest/modis-061-cogs'))['token']
-    items=blob_inventory(year,token)
+    if scene_manifest:
+        from catalogue_period import catalogue
+        pinned=json.loads(Path(scene_manifest).read_text())
+        items=[item for day in pinned["dates"] for item in catalogue(day,day).get(day,{}).values()]
+        # Some STAC items place projection fields on assets or omit them.
+        # Read the actual LST GeoTIFF header in that case.
+    else:
+        items=blob_inventory(year,token)
     days=sorted(set(i['properties']['start_datetime'][:10] for i in items))
     if scene_manifest:
         wanted=json.loads(Path(scene_manifest).read_text())['scene_ids']
@@ -31,10 +38,14 @@ def extract(output,year=2026,dates=3,scene_manifest=None):
     temp=output.with_suffix('.tmp')
     try:
         for item in selected:
-            prop=item['properties'];mask=zones(prop['proj:wkt2'],tuple(prop['proj:transform']))
-            arrays=[]
+            prop=item['properties'];arrays=[];grid=None
             for band in ['LST_Day_1km','QC_Day']:
-                with MemoryFile(read(item['assets'][band]['href']+'?'+token)) as mem,mem.open() as raster:arrays.append(raster.read(1))
+                with MemoryFile(read(item['assets'][band]['href']+'?'+token)) as mem,mem.open() as raster:
+                    current=(raster.crs.to_wkt(),tuple(raster.transform))
+                    if grid is not None and current!=grid:raise ValueError("Thermal and QA grids differ")
+                    grid=current
+                    arrays.append(raster.read(1))
+            mask=zones(*grid)
             raw,qc=arrays
             good=(mask>0)&qc_mask(raw,qc)
             r,c=np.where(good)

@@ -1,0 +1,54 @@
+{
+  "active_release_id": "v7-staging-spatial-ui-merge-20261211-01",
+  "active_release_created_at": "2026-12-10T23:40:11.666327Z",
+  "active_release": {
+    "id": "v7-staging-spatial-ui-merge-20261211-01",
+    "status": "staging-spatial-ui-candidate",
+    "created_at": "2026-12-10T23:39:25.97Z",
+    "staging_only": true,
+    "spatial_cell_map": {
+      "source": "verified-spatial-experiment-dataset.csv",
+      "grid_size": 20,
+      "cell_count": 19600,
+      "scene_count": 49,
+      "experiment_id": "gee49-abcd-20261205-v1",
+      "dataset_sha256": "cb74775bb394821ba94ee83a4b90dbdd1c662c3acffdf423010c14d121080b5d",
+      "city_scene_counts": {
+        "Antalya": 16,
+        "Erzurum": 16,
+        "İstanbul": 17
+      }
+    }
+  },
+  "update_pipeline": {
+    "state": "no_new_data",
+    "phase": "detect",
+    "updated_at": "2026-12-12T19:46:29.441432+03:00",
+    "run_id": "65fbf974b75812b38e0847fa",
+    "last_successful_candidate": {
+      "release_id": "2026-12-12T13-50-24.596355+00-00-7bbd2d0b",
+      "prepared_at": "2026-12-12T16:51:01.231368+03:00",
+      "last_observation_date": "2026-11-25",
+      "source_sha256": "ecc18cbcb1135222cdecee52ac3395c312467d7ab221f365f2edf359444fa5ae",
+      "candidate_only": true,
+      "latest_quality": {
+        "date": "2026-11-25",
+        "total_cities": 81,
+        "valid_cities": 80,
+        "masked_cities": 1,
+        "mean_valid_fraction": 0.917239
+      },
+      "model_versions": {
+        "LSTM": "a2b118b700d65c7355f0ad4b72110412e4fbd35bec1f43199d550416ec56fbc7",
+        "XGBoost": "3dbea3c085c552255453fd5c689989cb09089c6ca1347648d3baceeac686b4e4"
+      },
+      "forecast_ledger": {
+        "forecast_rows_total": 1296,
+        "forecast_rows_added": 648,
+        "outcomes_total": 0,
+        "outcomes_added": 0,
+        "forecasts_sha256": "d4fedfb5dd1e2a7f1626b3d1e98c4415485757814f2c68fe100adc8ffc4bd400"
+      }
+    }
+  }
+}

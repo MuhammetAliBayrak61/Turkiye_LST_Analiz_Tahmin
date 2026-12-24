@@ -1,0 +1,32 @@
+{
+  "rows": 9690,
+  "output_sha256": "4a2ca97afd0a4e0b966de0590959f05558f10935b1e962c64d203a41982e2a22",
+  "source_dataset_sha256": "cb74775bb394821ba94ee83a4b90dbdd1c662c3acffdf423010c14d121080b5d",
+  "source_manifest_scope": "validated 49-scene GEE dataset; no imputation",
+  "features": [
+    "ndvi",
+    "ndbi",
+    "height",
+    "slope",
+    "water",
+    "trees",
+    "grass",
+    "flooded_vegetation",
+    "crops",
+    "shrub_and_scrub",
+    "built",
+    "bare",
+    "snow_and_ice",
+    "air",
+    "dew"
+  ],
+  "complete_case_target": "lst",
+  "sample_key": [
+    "city",
+    "date",
+    "lat",
+    "lon"
+  ],
+  "validation_block": "connected site and ERA5 native pixel component",
+  "assembler_code_sha256": "62eb7481eb221cc4ffb842964ba1c52f61ebdb6394c3ff34b4a1eaaf72b81817"
+}

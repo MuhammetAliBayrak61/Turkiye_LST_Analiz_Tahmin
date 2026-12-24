@@ -1,6 +1,8 @@
 """Append-only releases and a transactional active pointer. No legacy rows deleted."""
 import argparse
+import datetime as dt
 import json
+import math
 import os
 from pathlib import Path
 import psycopg
@@ -9,7 +11,42 @@ from release import validate_snapshot
 def publishable_families(region):
     return {(r['mode'],r['model'],r['h']) for r in region.get('runs',[]) if r.get('publishable')}
 
-def publish_snapshot(snapshot, *, connection=None, initialize=False, seed_only=False, allow_coverage_drop=False):
+def verify_temporal_successor(previous, snapshot, today=None):
+    """Permit expired targets to retire only on a complete, newer observation release."""
+    cutoff=(today or dt.datetime.now(dt.timezone.utc).date()).isoformat()
+    for city,old in previous:
+        new=snapshot["regions"][city]
+        by_date={r["date"]:r for r in new.get("provinceHistory",[])}
+        history=old.get("provinceHistory",[])
+        if not history or not by_date or max(by_date)<=max(r["date"] for r in history):
+            raise ValueError(f"Temporal release must advance real observation history for {city}")
+        for row in history:
+            updated=by_date.get(row["date"])
+            if updated is None or any(not _same_observation(value,updated.get(k)) for k,value in row.items()):
+                raise ValueError(f"Historical province observation changed for {city} {row['date']}")
+        for key in ("experimentCells","cells","spatialExperiments"):
+            if old.get(key) and new.get(key)!=old[key]:
+                raise ValueError(f"Archived spatial data changed for {city}: {key}")
+        family=lambda r:(r["mode"],r["model"],r["h"])
+        new_runs=new.get("runs",[])
+        if not {family(r) for r in old.get("runs",[])} <= {family(r) for r in new_runs}:
+            raise ValueError(f"Forecast families disappeared for {city}")
+        live={family(r) for r in new_runs if r.get("publishable") and r["date"][:10]>=cutoff}
+        required={family(r) for r in old.get("runs",[]) if r.get("publishable") and r["date"][:10]>=cutoff}
+        if not required<=live:
+            raise ValueError(f"Unexpired published forecast family lost for {city}")
+    if not any(r.get("publishable") and r["date"][:10]>=cutoff for region in snapshot["regions"].values()
+               for r in region.get("runs",[]) if r["mode"]=="province"):
+        raise ValueError("Temporal successor has no current publishable province forecasts")
+
+
+def _same_observation(old,new):
+    if isinstance(old,(int,float)) and isinstance(new,(int,float)):
+        return math.isclose(old,new,abs_tol=1e-9,rel_tol=1e-12)
+    return old==new
+
+
+def publish_snapshot(snapshot, *, connection=None, initialize=False, seed_only=False, allow_coverage_drop=False, temporal_successor_of=None):
     validate_snapshot(snapshot)
     release_id=snapshot['release']['id']
     with psycopg.connect(connection if connection is not None else os.environ.get('DATABASE_URL','')) as db:
@@ -20,7 +57,12 @@ def publish_snapshot(snapshot, *, connection=None, initialize=False, seed_only=F
         active=db.execute('SELECT release_id FROM lst_active_release WHERE singleton=true').fetchone()
         if seed_only and active:
             return active[0]
-        if active and not allow_coverage_drop:
+        if temporal_successor_of is not None:
+            if not active or active[0]!=temporal_successor_of or allow_coverage_drop:
+                raise ValueError("Active release changed before temporal successor validation")
+            previous=db.execute("SELECT name,result FROM lst_release_province WHERE release_id=%s",(active[0],)).fetchall()
+            verify_temporal_successor(previous,snapshot)
+        elif active and not allow_coverage_drop:
             previous=db.execute("SELECT name,result FROM lst_release_province WHERE release_id=%s",(active[0],)).fetchall()
             dropped=[city for city,region in previous if not publishable_families(region)<=publishable_families(snapshot['regions'].get(city,{}))
                      or len(snapshot['regions'].get(city,{}).get('runs',[]))<len(region.get('runs',[]))]

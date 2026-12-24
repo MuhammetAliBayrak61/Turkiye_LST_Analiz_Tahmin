@@ -1,0 +1,30 @@
+{
+  "package_sha256": "20f3902359b6654c2a5c1cd616055e8f0de3f6e8a8de3f35c983f2c34b70b98c",
+  "matched_test_keys": 2848,
+  "all_complete": 9690,
+  "metrics": "prediction minus observation; one outer city and later years held out",
+  "moran": "Descriptive within scene rook neighbours; no hypothesis test",
+  "tuning": "Fixed a priori; permutation on first internal validation fold only",
+  "files": {
+    "Antalya-A.joblib": "2efcf4e9fdf2aa7e69740cb8acbb792d739bdbe06c71bf601fb91da4c199ec77",
+    "Antalya-B.joblib": "5810f8e2d0ff139932dd0729bd2d7d4b3648a9eb3f62bafa118a2872921ca466",
+    "Antalya-C.joblib": "bc8ca93b1474e29be8560914a698c2e6f7e93cfca9463cae87861e3b1b5470c2",
+    "Antalya-D.joblib": "c990d1104f9e4715d7526715e97cc7a27b441d618c8d175a234c880404904f16",
+    "Erzurum-A.joblib": "8e7ba0320069871aa99c4ea64c7718b888adbac3d000838520a90f01ed0078db",
+    "Erzurum-B.joblib": "ce5cdde14d20b1d78ec1f5ac4ff30a2f222588ccc1f5afd711059e2c38006c12",
+    "Erzurum-C.joblib": "335350d83407019cba3340eee909b4fa91e8b2733e094a967f33468af4cbcb33",
+    "Erzurum-D.joblib": "8738ea97375f1cd7beaeaed16143a5e2f71557cc41b226d2c292f81d59f5bf30",
+    "extra-trees-predictions.csv.gz": "50ce9e194d303061f05b924c7b403a681b85bf4217e303fc1351313281c09458",
+    "feature-domain-shift.csv": "91515837c862b9240363142ac0d1bfece83390f3a1a3a9316edf96407a075dc5",
+    "residual-autocorrelation.csv": "71b1e2fd9938c5831ab2d369826c1318b337f95208b6a04ddab59f4f451344ba",
+    "scores.csv": "c23bc728f2d4c3bea41c04e6fd1825341dac918e750e5307ab384aeb67fceb28",
+    "train-correlations-Antalya.csv": "0e4e39e1152e4bb4cf96ad724151558f5db631e28e99a4f45cf418ab22bad8d1",
+    "train-correlations-Erzurum.csv": "d3c4e20d4d5c3804e030e07a4558de41b13d990950e0ab75a7d7e6c473b531fb",
+    "train-correlations-İstanbul.csv": "5781cc9ab9d897ddb20f4342431901c582bb35a80c55101f3bc0eaf523a141c0",
+    "validation-permutation.csv": "ae36fd130be8ad091dc07e882923ae1de70ff811682d92437ba6f42594230e15",
+    "İstanbul-A.joblib": "dc6abf7cd674e6ca435e48c67278e0aeb42c6bd20b315aba9ecbec75f5a53ccc",
+    "İstanbul-B.joblib": "2356202bd5368c6ed53e4e67d7c94e3f5a568feab496b9f1e6a0ddcc3586d4e8",
+    "İstanbul-C.joblib": "9cc5374620b811fe15aee5eed68049fdad16402fad66c77ce2be2e335d203fdf",
+    "İstanbul-D.joblib": "b6aabdfdaa5b12c332b1d3997bf22731abada2362a4e76cd65c991aa3c685080"
+  }
+}

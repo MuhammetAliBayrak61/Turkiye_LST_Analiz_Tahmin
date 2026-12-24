@@ -1,0 +1,26 @@
+{
+  "version": "d142884b6e13459d380345a660c47abc754bc0b54c821c5a17fcd21d68060588",
+  "trained_at": "2026-12-05T11:31:49.199847+00:00",
+  "training_end_year": 2022,
+  "archive_end": "2025-12-27",
+  "model": "XGBoost",
+  "mode": "multi",
+  "scope": "point",
+  "features": [
+    "lst",
+    "ndvi",
+    "ndbi",
+    "height",
+    "slope",
+    "air",
+    "dew"
+  ],
+  "schema_version": 2,
+  "files": {
+    "multi-XGBoost.json": "b3ebe5931851e69c9c3d8c614f5618e83c5db24b0b7ebae6fef42175ae6bff8d",
+    "multi-XGBoost-preprocess.joblib": "bfe73d864e3ece99051ac620ffa3f8ec2f7170b0b8f4505c09bedcef7410eb16"
+  },
+  "window": 16,
+  "input_width": 15,
+  "training_data_sha256": "75480d435c13a358518183b39fafdf96dfb4080074cd729bbb307e12c2aa595d"
+}

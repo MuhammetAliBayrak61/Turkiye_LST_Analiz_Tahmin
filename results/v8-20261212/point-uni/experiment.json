@@ -1,0 +1,52 @@
+{
+  "created_at": "2026-12-12T13:48:33.711909+00:00",
+  "data_sha256": "f02112d531319f377e283d4f1598ad1fcf7d632c000078eaac3554248aedd18a",
+  "evaluation_code_sha256": "214000db67e7bb1e14ff10059419c5daa63d2aa79b7ce43768048b36898e193f",
+  "cohort_code_sha256": "c1b62e11ae0d5c332f5d3cc508f1e5326921bb87196477b9db301007ca9d882f",
+  "start": "2026-01-01",
+  "last_observed": "2026-11-25",
+  "description": "Frozen models; targets after training-data cutoff; model creation timestamp is distinct from training-data period; no retraining",
+  "models": [
+    {
+      "model": "LSTM",
+      "rows": 404,
+      "load_seconds": 0.8004348999966169,
+      "cold_prediction_seconds": 0.2604662000085227,
+      "warm_prediction_seconds": 0.003518500001518987,
+      "model_version": "d1f2e6d0618fbbdf27088d82552d9c8902ffec1ff67e7ed5d1d08c5556e156ed",
+      "training_end_year": 2021,
+      "trained_at": "2026-11-11T21:11:03.394969+00:00"
+    },
+    {
+      "model": "XGBoost",
+      "rows": 404,
+      "load_seconds": 0.1174721999996109,
+      "cold_prediction_seconds": 0.0011538999970071018,
+      "warm_prediction_seconds": 0.0007340000011026859,
+      "model_version": "5966432b0e057ec8d9d7a6d5830afbe487e3b687879abd230fadf7d6731c7498",
+      "training_end_year": 2021,
+      "trained_at": "2026-11-11T21:11:00.964418+00:00"
+    }
+  ],
+  "rows": 808,
+  "cohorts": {
+    "common_three": {
+      "rows": 1068,
+      "first_target": "2026-01-01",
+      "last_target": "2026-11-25"
+    },
+    "paired_models": {
+      "rows": 808,
+      "first_target": "2026-01-01",
+      "last_target": "2026-11-25"
+    },
+    "without_naive": {
+      "rows": 96,
+      "first_target": "2026-01-01",
+      "last_target": "2026-10-24"
+    }
+  },
+  "legacy_contract": "backtest.csv and scores.csv contain common_three only",
+  "timing": "dates are MODIS composite starts; h means 1–4 composites, nominal 8–32 days; the last annual interval is shorter; inputs become available only after their composite ends, plus provider latency",
+  "limitation": "Retrospective evaluation, not evidence of a real-time historical deployment. No multiple-comparison correction. Short records give few independent time blocks."
+}

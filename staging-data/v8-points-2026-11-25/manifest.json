@@ -1,0 +1,315 @@
+{
+  "checked": "2026-12-12T13:47:02.944540+00:00",
+  "observed": "2026-11-25",
+  "ornl_through": "2026-11-17",
+  "met_source": "Open-Meteo archive ERA5-Land; UTC 8-day means require all hourly values",
+  "points": {
+    "Antalya": [
+      36.89,
+      30.7
+    ],
+    "Erzurum": [
+      39.9,
+      41.27
+    ],
+    "İstanbul": [
+      41.05,
+      28.86
+    ]
+  },
+  "native_centres": {
+    "MOD11A2": {
+      "Antalya": [
+        2730301.8627165277,
+        4101707.4427165277,
+        926.6254330558338
+      ],
+      "Erzurum": [
+        3520713.282716528,
+        4436219.302716528,
+        926.6254330558338
+      ],
+      "İstanbul": [
+        2419882.3227165276,
+        4564093.612716528,
+        926.6254330558338
+      ]
+    },
+    "MOD09A1": {
+      "Antalya": [
+        2730070.1863582637,
+        4101939.136358264,
+        463.312716528
+      ],
+      "Erzurum": [
+        3520481.7063582637,
+        4436450.876358264,
+        463.312716528
+      ],
+      "İstanbul": [
+        2420113.9763582638,
+        4564325.186358265,
+        463.312716528
+      ]
+    }
+  },
+  "source_files": {
+    "cache\\modis\\Antalya\\2026-1-73.json": "a16684cbed0dbaaff024f0df27a1b3653b4bda4771867f9c3592062ab07f23cf",
+    "cache\\opt\\Antalya\\2026-1-73.json": "9f942706b250e205d7523c77dff9ac47ba534c17f31aecff6d106b68033f1414",
+    "cache\\modis\\Antalya\\2026-81-153.json": "b1934851442dd95c8f1fd421879334211fe58bab6f5992c25fbb1ffd539141fb",
+    "cache\\opt\\Antalya\\2026-81-153.json": "985b1b7d2d5cb0128662221a98e9cf0fb11f372635a8924a053dedc26050e1a5",
+    "cache\\modis\\Antalya\\2026-161-233.json": "6c4ef6c3793d3b6172eb566bcbd7e946a4e95e4bbc7f14353713930808409c0a",
+    "cache\\opt\\Antalya\\2026-161-233.json": "8bad6225b8d3250d558061d181edf47927cdb4136164f31e832111857ed97cf5",
+    "cache\\modis\\Antalya\\2026-241-313.json": "d3037da0cc290f145a60c472973a4a84a9c6cc73a1fa9e4fce3c3c3a6f319704",
+    "cache\\opt\\Antalya\\2026-241-313.json": "4a68a6b00c5ea75e67edd5436a6ba47cb3282032b63c4047f69ddd066e53c489",
+    "cache\\modis\\Antalya\\2026-321-321.json": "c6685f83764e03807ba4d66fd1da92d73fee27db1b4efaf177a924a4eb0fd8e1",
+    "cache\\opt\\Antalya\\2026-321-321.json": "ac32760729e3dee6b2bda6e216ac00b6c750605e72bda5bca9bebc04e560bc9a",
+    "cache\\weather\\Antalya\\2026-12-02.json": "2fd99432d0719a8a0c71efef392a6734ac89b744c14333107f15c0e59ace122f",
+    "cache\\modis\\Erzurum\\2026-1-73.json": "5ff48d5f9c83dc89d5449e0c1d27bb55729dc5da554a4f29fd152336dc56faa5",
+    "cache\\opt\\Erzurum\\2026-1-73.json": "f8928785950615d5c7df2b1cd09360ee653b8b19803cc635280a4468883ed1ba",
+    "cache\\modis\\Erzurum\\2026-81-153.json": "0644349c5f8a9bccc9d0b405225d5e5241b204508c9f2cce344e77c46a86741d",
+    "cache\\opt\\Erzurum\\2026-81-153.json": "4bceecb666e1f15ffbe932f2b99bd9c4ed401c3fc2241489c1b8430fc0a413eb",
+    "cache\\modis\\Erzurum\\2026-161-233.json": "b41359be9234733c073912df9e8861c804cf6fec22f46856c3c7e02375204ee8",
+    "cache\\opt\\Erzurum\\2026-161-233.json": "4aba3ea229d814e7691c94b968f1bb7b7fc0c9d504375390405872d4abdd0c75",
+    "cache\\modis\\Erzurum\\2026-241-313.json": "b93481f4864d547455ae3b306d42b6516b877e45f22ca7b785d919fc5088a0f1",
+    "cache\\opt\\Erzurum\\2026-241-313.json": "b89bd5a8bd1a7e03899561b86bfd53333f686be1995b00a789b0f8b10de0ac90",
+    "cache\\modis\\Erzurum\\2026-321-321.json": "3f27caa3626c68529fdf79e6e610bed05b5a9066906a1c52a19910afd0826e9a",
+    "cache\\opt\\Erzurum\\2026-321-321.json": "2883d71c131a4b1dac69100a164c71e13d3463d5bb37adcc38633520b77f9982",
+    "cache\\weather\\Erzurum\\2026-12-02.json": "79c6f3c5b54e6f6fdfcdceedb749994fa32bf6d71febab272ff680dd0f126720",
+    "cache\\modis\\İstanbul\\2026-1-73.json": "8665e71f631f79cad01b2831131c2a56a74520573a0a46fb608937bd80daa897",
+    "cache\\opt\\İstanbul-41.05-28.86\\2026-1-73.json": "a649d8e220936a991d7ab6da4a915ab42696246f141a4a298b21ec41598ce686",
+    "cache\\modis\\İstanbul\\2026-81-153.json": "9d4493d784a1a172f2324e7bec9c197dfef148a175a74c98681a1e5a5ea9f2ca",
+    "cache\\opt\\İstanbul-41.05-28.86\\2026-81-153.json": "95b102c051ddb0099d0733d686141f22016488410469f8d0b7c7dd41bf634d26",
+    "cache\\modis\\İstanbul\\2026-161-233.json": "194c1a810179d33c2d8d78c1ab65cfbc0f88e80e04c9b75e6ce10dbe9c8e163b",
+    "cache\\opt\\İstanbul-41.05-28.86\\2026-161-233.json": "c547c0a2c81c6f551399d88009623796a74858f87d4893642ee5f6c855bba3a6",
+    "cache\\modis\\İstanbul\\2026-241-313.json": "2f8ad1cb76f4cdc22e2ca50747efe00445591abbb846753e017259f24629db55",
+    "cache\\opt\\İstanbul-41.05-28.86\\2026-241-313.json": "fe69ac1b48a4b01109777a1de2ad1c657db3e489b578709c373bffc609bae8cc",
+    "cache\\modis\\İstanbul\\2026-321-321.json": "e98ddb64825d0287a8f033bbdc952e395868fd1488df4be5a4e41fcf329a99bb",
+    "cache\\opt\\İstanbul-41.05-28.86\\2026-321-321.json": "7ab8c9366053eff26323285d298463ea00dfaecd79aa28bd26a7005bccdbf39f",
+    "cache\\weather\\İstanbul\\2026-12-02.json": "c0f2991016c84807c12074e004783aabe4945f09ce8f2b20393d6922bb0da5e7"
+  },
+  "cog_receipts": [
+    {
+      "scene": "MOD11A2.A2026321.h20v05.061.2026330035652",
+      "asset": "LST_Day_1km",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/05/2026321/MOD11A2.A2026321.h20v05.061.2026330035652_LST_Day_1km.tif",
+      "sha256": "582b96095a74c02402e856dbcd8f663c5245c7a6b3c102c6608474365529b465"
+    },
+    {
+      "scene": "MOD11A2.A2026321.h20v05.061.2026330035652",
+      "asset": "QC_Day",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/05/2026321/MOD11A2.A2026321.h20v05.061.2026330035652_QC_Day.tif",
+      "sha256": "6e6119767434fef2d9423ac1552b80793e406b4a49175b695db48da297b24c29"
+    },
+    {
+      "scene": "MOD11A2.A2026321.h21v05.061.2026330035727",
+      "asset": "LST_Day_1km",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/21/05/2026321/MOD11A2.A2026321.h21v05.061.2026330035727_LST_Day_1km.tif",
+      "sha256": "ab7d4d7a46cedf8e685e5f2fd9299d977b492e286dc6438e8db33db9b0adb590"
+    },
+    {
+      "scene": "MOD11A2.A2026321.h21v05.061.2026330035727",
+      "asset": "QC_Day",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/21/05/2026321/MOD11A2.A2026321.h21v05.061.2026330035727_QC_Day.tif",
+      "sha256": "636aa172cc27b699a1af219be7dfe5e1ab504e1a6408fd3d3845053aa7aa13c2"
+    },
+    {
+      "scene": "MOD11A2.A2026321.h20v04.061.2026330041817",
+      "asset": "LST_Day_1km",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/04/2026321/MOD11A2.A2026321.h20v04.061.2026330041817_LST_Day_1km.tif",
+      "sha256": "1ec4daa692af94c3b267e079f72b4d293d5c08e40e5de4617faf024027e19f4d"
+    },
+    {
+      "scene": "MOD11A2.A2026321.h20v04.061.2026330041817",
+      "asset": "QC_Day",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/04/2026321/MOD11A2.A2026321.h20v04.061.2026330041817_QC_Day.tif",
+      "sha256": "efed13926ee98231b425a1e439eaa315dd9ad7f6c05a88868c0e3c63f0550587"
+    },
+    {
+      "scene": "MOD11A2.A2026329.h20v05.061.2026341150532",
+      "asset": "LST_Day_1km",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/05/2026329/MOD11A2.A2026329.h20v05.061.2026341150532_LST_Day_1km.tif",
+      "sha256": "91b7f1e609ea13543c09087a68066378406fa16eba68eead30a71fd2b8bb509a"
+    },
+    {
+      "scene": "MOD11A2.A2026329.h20v05.061.2026341150532",
+      "asset": "QC_Day",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/05/2026329/MOD11A2.A2026329.h20v05.061.2026341150532_QC_Day.tif",
+      "sha256": "74bab97d3aa6c54b071099bafc578ffa9abc51700c5e55523f8a44acd7c2653d"
+    },
+    {
+      "scene": "MOD11A2.A2026329.h21v05.061.2026341150754",
+      "asset": "LST_Day_1km",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/21/05/2026329/MOD11A2.A2026329.h21v05.061.2026341150754_LST_Day_1km.tif",
+      "sha256": "5e375528cc09e7a2a8a6654db5da66c3b37fdff5c89fb7924e5bea05b19a47e0"
+    },
+    {
+      "scene": "MOD11A2.A2026329.h21v05.061.2026341150754",
+      "asset": "QC_Day",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/21/05/2026329/MOD11A2.A2026329.h21v05.061.2026341150754_QC_Day.tif",
+      "sha256": "e26cf92e5fe60fe3c428cf3efd476247566c9b0f6549122ed7eacfb334165a5d"
+    },
+    {
+      "scene": "MOD11A2.A2026329.h20v04.061.2026341150518",
+      "asset": "LST_Day_1km",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/04/2026329/MOD11A2.A2026329.h20v04.061.2026341150518_LST_Day_1km.tif",
+      "sha256": "9cb8301065c8060ee07d33a021d0a41c95763ef228314bfeb2447f58fb6da232"
+    },
+    {
+      "scene": "MOD11A2.A2026329.h20v04.061.2026341150518",
+      "asset": "QC_Day",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD11A2/20/04/2026329/MOD11A2.A2026329.h20v04.061.2026341150518_QC_Day.tif",
+      "sha256": "c2bdd63b8e27ad01ef52f7783b6aad4cbb945f4f23b0d69756959fb008979305"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h20v05.061.2026341150126",
+      "asset": "sur_refl_b01",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/20/05/2026329/MOD09A1.A2026329.h20v05.061.2026341150126_sur_refl_b01.tif",
+      "sha256": "772e58bc0cb7b40f9f1aab434dec0709be40cc45ebfa9d58709cea6838bb2a76"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h20v05.061.2026341150126",
+      "asset": "sur_refl_b02",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/20/05/2026329/MOD09A1.A2026329.h20v05.061.2026341150126_sur_refl_b02.tif",
+      "sha256": "d278e5b127e8d6089876e626ec541f8a4000c3ac5eb2cdf67c286ef161f52575"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h20v05.061.2026341150126",
+      "asset": "sur_refl_b06",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/20/05/2026329/MOD09A1.A2026329.h20v05.061.2026341150126_sur_refl_b06.tif",
+      "sha256": "203df16969db6cb424378150c6aa2c48dc8ed667743d365baf97a7c65eaa2f9b"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h20v05.061.2026341150126",
+      "asset": "sur_refl_qc_500m",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/20/05/2026329/MOD09A1.A2026329.h20v05.061.2026341150126_sur_refl_qc_500m.tif",
+      "sha256": "472bf95e3ab0ecda540d01ba3790c8a878ec047c55b19423b1b7337d4fbfb4f7"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h20v05.061.2026341150126",
+      "asset": "sur_refl_state_500m",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/20/05/2026329/MOD09A1.A2026329.h20v05.061.2026341150126_sur_refl_state_500m.tif",
+      "sha256": "58f28c28553e1fd92a3445e6fb686f17525d29715701478f7f3433fc600c191c"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h21v05.061.2026341150437",
+      "asset": "sur_refl_b01",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/21/05/2026329/MOD09A1.A2026329.h21v05.061.2026341150437_sur_refl_b01.tif",
+      "sha256": "abc17d541b89915c203001975a713c677554b17f27ad8d04538cd589fb95d223"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h21v05.061.2026341150437",
+      "asset": "sur_refl_b02",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/21/05/2026329/MOD09A1.A2026329.h21v05.061.2026341150437_sur_refl_b02.tif",
+      "sha256": "f4924295b8d39619e98a11d9dc9b52024cfcf99988e4798c7616b1b48be73b0e"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h21v05.061.2026341150437",
+      "asset": "sur_refl_b06",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/21/05/2026329/MOD09A1.A2026329.h21v05.061.2026341150437_sur_refl_b06.tif",
+      "sha256": "f80725ecb0b19b3080308e0bc8d867db721166314b02b9af76a2898988f8bfdb"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h21v05.061.2026341150437",
+      "asset": "sur_refl_qc_500m",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/21/05/2026329/MOD09A1.A2026329.h21v05.061.2026341150437_sur_refl_qc_500m.tif",
+      "sha256": "38742d91845ab24449f1a187239cc2e6cbcc67e542a6ef019fb547c9b5a78da4"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h21v05.061.2026341150437",
+      "asset": "sur_refl_state_500m",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/21/05/2026329/MOD09A1.A2026329.h21v05.061.2026341150437_sur_refl_state_500m.tif",
+      "sha256": "89da48bddfc40058472de771bd7b5b7cca92568bb79dd4df690e9470b6aa7306"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h20v04.061.2026341150241",
+      "asset": "sur_refl_b01",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/20/04/2026329/MOD09A1.A2026329.h20v04.061.2026341150241_sur_refl_b01.tif",
+      "sha256": "083c2d987d8361fd0cd602735691be71baa838774af3611b8bd609545f4f4bdd"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h20v04.061.2026341150241",
+      "asset": "sur_refl_b02",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/20/04/2026329/MOD09A1.A2026329.h20v04.061.2026341150241_sur_refl_b02.tif",
+      "sha256": "6825e69b120377dbd70be33678fc4ffdd095e79510cb6ff69d9806219d5e0079"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h20v04.061.2026341150241",
+      "asset": "sur_refl_b06",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/20/04/2026329/MOD09A1.A2026329.h20v04.061.2026341150241_sur_refl_b06.tif",
+      "sha256": "cb8df96b35d5d5fd1494e44919dae6c42c339e77ad50c649e77e8bc7b608a8ff"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h20v04.061.2026341150241",
+      "asset": "sur_refl_qc_500m",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/20/04/2026329/MOD09A1.A2026329.h20v04.061.2026341150241_sur_refl_qc_500m.tif",
+      "sha256": "d05ac25c193d6e310308c10ea56d4f03a39b1f7b279b80f72166ec6c11a78f9d"
+    },
+    {
+      "scene": "MOD09A1.A2026329.h20v04.061.2026341150241",
+      "asset": "sur_refl_state_500m",
+      "url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/20/04/2026329/MOD09A1.A2026329.h20v04.061.2026341150241_sur_refl_state_500m.tif",
+      "sha256": "e93239c79a04682b2f36188ad58dc9a5c29272d85586afe1127ff04f24b2128f"
+    }
+  ],
+  "sha256": {
+    "uni": "f02112d531319f377e283d4f1598ad1fcf7d632c000078eaac3554248aedd18a",
+    "multi": "d9eff872c5d93375147f06a4d0e4e64be3a89a60c0ab1a0f52fd61bc2c3924c6"
+  },
+  "latest_rows": [
+    {
+      "city": "Antalya",
+      "date": "2026-11-25",
+      "lat": 36.89,
+      "lon": 30.7,
+      "lst": 13.89,
+      "qc": 65,
+      "raw": 14352,
+      "product": "MOD11A2",
+      "pixel_x": 2729838.526026985,
+      "pixel_y": 4101244.167072263,
+      "ndvi": 0.1780712285,
+      "ndbi": 0.0235489221,
+      "air": 12.7734375,
+      "dew": 5.2270833333,
+      "height": 51.8181818182,
+      "slope": 2.5995809278
+    },
+    {
+      "city": "Erzurum",
+      "date": "2026-11-25",
+      "lat": 39.9,
+      "lon": 41.27,
+      "lst": -10.09,
+      "qc": 33,
+      "raw": 13153,
+      "product": "MOD11A2",
+      "pixel_x": 3520250.020494528,
+      "pixel_y": 4435755.948435201,
+      "ndvi": null,
+      "ndbi": null,
+      "air": -0.7364583333,
+      "dew": -4.7182291667,
+      "height": 1930.5594405594,
+      "slope": 5.04989486
+    },
+    {
+      "city": "İstanbul",
+      "date": "2026-11-25",
+      "lat": 41.05,
+      "lon": 28.86,
+      "lst": null,
+      "qc": 145,
+      "raw": 13990,
+      "product": "MOD11A2",
+      "pixel_x": 2419419.0059253643,
+      "pixel_y": 4563630.258208396,
+      "ndvi": null,
+      "ndbi": null,
+      "air": 8.1583333333,
+      "dew": 3.7598958333,
+      "height": 91.0909090909,
+      "slope": 4.5633312105
+    }
+  ]
+}

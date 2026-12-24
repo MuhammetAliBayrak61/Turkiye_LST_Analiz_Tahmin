@@ -1,0 +1,60 @@
+{
+  "source_sha256": "94e5dce328178deb4be18bd197c388b432757cf3d6a06ed97b8f113d11e44b57",
+  "frozen_sha256": "71814e8040d97ffd24273e6aeeb4b3fb8859ec87a862f4b9297ef8dc0640b7a8",
+  "test": "2026 retrospective; no test-based model selection or activation",
+  "matched_keys": 6891,
+  "training": "through 2022; expanding validation in 2021 and 2022",
+  "calibration": "2023 pooled residuals per horizon; retrospective coverage measured before frozen-key intersection",
+  "dependence": "Nominal 90% intervals do not guarantee conditional or independent time-series coverage",
+  "origin": "Composite start. Actual publication timestamps unavailable for historic hindcasts.",
+  "features": {
+    "lag": [
+      "current"
+    ],
+    "cycle": [
+      "current",
+      "sin",
+      "cos"
+    ],
+    "rolling": [
+      "current",
+      "sin",
+      "cos",
+      "lag1",
+      "past3",
+      "past6"
+    ],
+    "annual": [
+      "current",
+      "sin",
+      "cos",
+      "lag1",
+      "past3",
+      "past6",
+      "seasonal"
+    ]
+  },
+  "files": {
+    "city-macro.csv": "605cb3d4fa5ceb2e492ef132cb11bf8f92d32c9d90d2ae2edf65957532451aab",
+    "intervals.csv": "a9d972ef269047a9b526a1e0178dc0469d34b1bd4ff0376989edc3d9e579fc28",
+    "paired-predictions.csv.gz": "0456741cd187f0d09d8a27266b675493461fa9dc71e5f0e0db062336255e54e6",
+    "ridge-annual-1.joblib": "49d0ab2e602e7021b6dccd2ef95c4f11fa5c429040f98a5473c00d334f374ed5",
+    "ridge-annual-2.joblib": "82667f4c9f841602260bd7e65f661b6cad96abe9cbcf672cb664d9ceb02579bd",
+    "ridge-annual-3.joblib": "22cddbb701843db8de34ed99c760e25fd0166d6f5f605b656e6eabf259c0f80d",
+    "ridge-annual-4.joblib": "d6b7e64e5a177c5da4d5deb83595f0df447c79e59b4a295f221c2cac288f2546",
+    "ridge-cycle-1.joblib": "e4f91352e41b4a28c7477f764346d06ea935ce06827cc27ed5f689d9ad2544b8",
+    "ridge-cycle-2.joblib": "4c4d6611e5dbcb1cd4f0e1fea96f0cc9101115605f798ca8ad8e9758f05cf941",
+    "ridge-cycle-3.joblib": "915f9b615cfd45f61389de40402c2c20b8cbfd5ef86526ed4fc9e46ffdfe90cd",
+    "ridge-cycle-4.joblib": "3d352de5692aea73f22ec952b91b497a6bb856bf77028c399b9d39b33cb8c1c6",
+    "ridge-lag-1.joblib": "e311ca3939729d12b9deeec9763778a11b59312c2b2b024b6bac9b81b1e160ac",
+    "ridge-lag-2.joblib": "567666f997871b643139d34a757c00a629003867feecf054913b5a1aeaa475ae",
+    "ridge-lag-3.joblib": "b9f4b83970ca38de218df60abaab7aaa44699a48a557bd0bbf6b3ede4f169cd7",
+    "ridge-lag-4.joblib": "20d12de607ea764a81b84cc1a847985aed632982a30c3fd6cdea38aea1cde1ef",
+    "ridge-rolling-1.joblib": "6ebef18079c1d4c19607c2313673f17254835f3e00498774537c27c55aa1ea2d",
+    "ridge-rolling-2.joblib": "12531d91ffbf654f3233efa98b70d6367de400ea71f2784859aee383fdeeea6b",
+    "ridge-rolling-3.joblib": "fdf2066c0b7f8c0ec4062493fa98856fa4a11f9f82789f302b3a7c2220da8522",
+    "ridge-rolling-4.joblib": "ccaa43bfb7e0e685f3427491df2bae962ef6ece869c074d926511658e049a6a8",
+    "rolling-validation.csv": "33a404c7c781b0b9e2a0350c996310d9a9a69b68710be41cee395f99452e5f3e",
+    "scores.csv": "83df256f18d7ad0cc37f6089e8db080c2032f8d89ac6033ad8d63fbefcffee88"
+  }
+}

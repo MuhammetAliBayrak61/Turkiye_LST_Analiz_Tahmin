@@ -1,0 +1,13 @@
+{
+  "status": "recorded",
+  "forecast_file": "/opt/airflow/candidates/b4b4818c3b3a53f85bfc7069/prepared/2026-12-12T13-50-24.596355+00-00-7bbd2d0b/latest-province.csv",
+  "forecast_rows_seen": 648,
+  "forecast_rows_added": 648,
+  "forecast_rows_total": 1296,
+  "forecasts_sha256": "d4fedfb5dd1e2a7f1626b3d1e98c4415485757814f2c68fe100adc8ffc4bd400",
+  "new_observation_rows": 80,
+  "outcomes_added": 0,
+  "outcomes_total": 0,
+  "outcomes_sha256": null,
+  "verification_rule": "outcome appended only when an exact city/target-date observation is newly added"
+}

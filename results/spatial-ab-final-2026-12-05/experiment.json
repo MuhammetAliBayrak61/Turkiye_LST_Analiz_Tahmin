@@ -1,0 +1,210 @@
+{
+  "created_at": "2026-12-05T12:14:36.609451+00:00",
+  "seed": 42,
+  "groups": {
+    "A": [
+      "ndvi",
+      "ndbi"
+    ],
+    "B": [
+      "ndvi",
+      "ndbi",
+      "height",
+      "slope"
+    ]
+  },
+  "rows_before": 19600,
+  "rows_complete": 13370,
+  "split": "held-out city AND held-out 2024-2025; inner validation groups all dates of site",
+  "selection": "training_only",
+  "interpretation": "Existing test period; exploratory reanalysis, not a new confirmation set",
+  "input_source": "data\\summer.csv",
+  "input_sha256": "06afc5eb785ac0f05991d6351e467029fc55b1e68ba053104749b7e8ceb84911",
+  "source_metadata": {},
+  "feature_sources": {
+    "lst": "Landsat C2 L2 pilot observations",
+    "ndvi_ndbi": "Sentinel-2 SR Harmonized input table",
+    "height_slope": "USGS/SRTMGL1_003 in enriched EE table; legacy A/B archives use AWS Terrain Tiles / Skadi HGT",
+    "dynamic_world": "GOOGLE/DYNAMICWORLD/V1",
+    "air_dew": "ECMWF/ERA5_LAND/DAILY_AGGR"
+  },
+  "code_sha256": "d10c8d3fda9f823e5a8a891dccfac6e36ad806d43c662cfd9f174d352fad5ef3",
+  "model_versions": [
+    {
+      "city": "Antalya",
+      "group": "A",
+      "model": "LinearRegression",
+      "version": "18a1e895c2e928ad61725fa9b250e5eed1634c823036227e80318882445e193c",
+      "artifact": "Antalya-A-LinearRegression.joblib"
+    },
+    {
+      "city": "Antalya",
+      "group": "A",
+      "model": "Ridge",
+      "version": "ec036e7e4563d7ebb6bea7decdc28f9d6a646c4a42c85c7a82e5c65943b0be97",
+      "artifact": "Antalya-A-Ridge.joblib"
+    },
+    {
+      "city": "Antalya",
+      "group": "A",
+      "model": "RandomForest",
+      "version": "930dd7c72fa41c455d8c33c253c13339286d1bed6786803cb5357436d5d0f204",
+      "artifact": "Antalya-A-RandomForest.joblib"
+    },
+    {
+      "city": "Antalya",
+      "group": "A",
+      "model": "XGBoost",
+      "version": "a45e9f0dbc65c12fccc4ba75588be07b946b93a4b86d49587147aeafebff9473",
+      "artifact": "Antalya-A-XGBoost.joblib"
+    },
+    {
+      "city": "Antalya",
+      "group": "B",
+      "model": "LinearRegression",
+      "version": "78c7e10be635949956b4e2c35873a3bd960b4bb45f08ee3d6cfc97b003418fda",
+      "artifact": "Antalya-B-LinearRegression.joblib"
+    },
+    {
+      "city": "Antalya",
+      "group": "B",
+      "model": "Ridge",
+      "version": "5b701a5ab61205e0a492c848296b86882d76a943e59f3dfb4d789a457f8c6c4f",
+      "artifact": "Antalya-B-Ridge.joblib"
+    },
+    {
+      "city": "Antalya",
+      "group": "B",
+      "model": "RandomForest",
+      "version": "635be0520db146caedf805738b290e6de5f755bb25ca40f769f2c099854c988a",
+      "artifact": "Antalya-B-RandomForest.joblib"
+    },
+    {
+      "city": "Antalya",
+      "group": "B",
+      "model": "XGBoost",
+      "version": "92ffce202af93cd438c6e78bb3d898fc1d91b625556908a39176ca52fbbd14a9",
+      "artifact": "Antalya-B-XGBoost.joblib"
+    },
+    {
+      "city": "Erzurum",
+      "group": "A",
+      "model": "LinearRegression",
+      "version": "522e2c7600b96c6f9a1ae1671510519be759cb3502ec2ee6af762c9d09cd81c1",
+      "artifact": "Erzurum-A-LinearRegression.joblib"
+    },
+    {
+      "city": "Erzurum",
+      "group": "A",
+      "model": "Ridge",
+      "version": "c4e546d1a0897a5fe0f2135888da72ed3ee4b75244d1c64816713d4d9bc9464b",
+      "artifact": "Erzurum-A-Ridge.joblib"
+    },
+    {
+      "city": "Erzurum",
+      "group": "A",
+      "model": "RandomForest",
+      "version": "e9f52d2b048a4651d189ae3faf0654c92cf76440b6f23962fd3f32dbd6b277d4",
+      "artifact": "Erzurum-A-RandomForest.joblib"
+    },
+    {
+      "city": "Erzurum",
+      "group": "A",
+      "model": "XGBoost",
+      "version": "88ea64a345bf9be7c5b21f627b57268655b7d0e887965171c68d6ccace79294a",
+      "artifact": "Erzurum-A-XGBoost.joblib"
+    },
+    {
+      "city": "Erzurum",
+      "group": "B",
+      "model": "LinearRegression",
+      "version": "7ce7763077282cdc94815be2f8c023035662cdb15e595266d62b29f09ac94a5c",
+      "artifact": "Erzurum-B-LinearRegression.joblib"
+    },
+    {
+      "city": "Erzurum",
+      "group": "B",
+      "model": "Ridge",
+      "version": "c985f23ff029009b1f2b7675132c3145fe409f233284751b4ad13455b290010c",
+      "artifact": "Erzurum-B-Ridge.joblib"
+    },
+    {
+      "city": "Erzurum",
+      "group": "B",
+      "model": "RandomForest",
+      "version": "33778040d1bb9e4505881621687667a3eae8153862610412a79103d6b150e012",
+      "artifact": "Erzurum-B-RandomForest.joblib"
+    },
+    {
+      "city": "Erzurum",
+      "group": "B",
+      "model": "XGBoost",
+      "version": "32444f256192a51262ec0b052a2bd9c52658a6c2f8598070a10221215e968df5",
+      "artifact": "Erzurum-B-XGBoost.joblib"
+    },
+    {
+      "city": "İstanbul",
+      "group": "A",
+      "model": "LinearRegression",
+      "version": "3bb4ca792246aa22b6bad3871c013debd7ee83497dc632d2d90ceb71420d0591",
+      "artifact": "İstanbul-A-LinearRegression.joblib"
+    },
+    {
+      "city": "İstanbul",
+      "group": "A",
+      "model": "Ridge",
+      "version": "404e8ce681bb54897c26384e1ec42225db064b4a4ada2d38894543ef99f60f9c",
+      "artifact": "İstanbul-A-Ridge.joblib"
+    },
+    {
+      "city": "İstanbul",
+      "group": "A",
+      "model": "RandomForest",
+      "version": "d6a91ef7d2256b88bceec515a169c4c1af2a46bad4c7b7d99e057cfa50b92909",
+      "artifact": "İstanbul-A-RandomForest.joblib"
+    },
+    {
+      "city": "İstanbul",
+      "group": "A",
+      "model": "XGBoost",
+      "version": "cd570983f056df8f21bc1d6cd32becf5cf57cfc73ba41e531abe25a0e926d7a1",
+      "artifact": "İstanbul-A-XGBoost.joblib"
+    },
+    {
+      "city": "İstanbul",
+      "group": "B",
+      "model": "LinearRegression",
+      "version": "9965e9762a2099f3d9d299e6d8fe22c77dc09bf5b103399c462251f821ed2999",
+      "artifact": "İstanbul-B-LinearRegression.joblib"
+    },
+    {
+      "city": "İstanbul",
+      "group": "B",
+      "model": "Ridge",
+      "version": "555e4a2b894daabd238395d83ad5738878ece996fd2bd65b84610e7819848d34",
+      "artifact": "İstanbul-B-Ridge.joblib"
+    },
+    {
+      "city": "İstanbul",
+      "group": "B",
+      "model": "RandomForest",
+      "version": "4d9e11934fa3b6896cf17625e6f68aa4d311a3ee0229c886fe82641600717019",
+      "artifact": "İstanbul-B-RandomForest.joblib"
+    },
+    {
+      "city": "İstanbul",
+      "group": "B",
+      "model": "XGBoost",
+      "version": "c5bf56f1b2badd2da099de67887f33f38a2cb908a5531f090d3cd705770539ec",
+      "artifact": "İstanbul-B-XGBoost.joblib"
+    }
+  ],
+  "bootstrap": {
+    "file": "spatial-confidence.csv",
+    "unit": "complete spatial site block",
+    "resamples": 1000,
+    "seed": 42,
+    "limited_clusters_below": 10,
+    "interpretation": "exploratory paired uncertainty; only three pilot sites per city"
+  }
+}

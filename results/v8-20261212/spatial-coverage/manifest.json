@@ -1,0 +1,18 @@
+{
+  "data_sha256": "cb74775bb394821ba94ee83a4b90dbdd1c662c3acffdf423010c14d121080b5d",
+  "rows": 19600,
+  "scenes": 49,
+  "coverage": {
+    "lst": 14644,
+    "optical": 16914,
+    "srtm": 19600,
+    "dw": 14371,
+    "era5": 17200,
+    "A": 13370,
+    "B": 13370,
+    "C": 11437,
+    "D": 9690
+  },
+  "date_match_max": 3,
+  "interpretation": "Counts are observed availability. Missingness alone does not identify cloud, shadow or causal mechanism."
+}

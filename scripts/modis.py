@@ -13,10 +13,11 @@ POINTS = {"Antalya": (36.89, 30.70), "Erzurum": (39.90, 41.27), "İstanbul": (41
 TEMPORAL_POINTS = {**POINTS,"İstanbul": (41.05,28.86)}
 API = "https://modis.ornl.gov/rst/api/v1/MOD11A2/subset"
 
-def download(task):
+def download(task, *, exact_window=False):
     city, year, first, last = task
     lat, lon = TEMPORAL_POINTS[city]
-    cache = Path("cache/modis") / city / f"{year}-{first}.json"
+    name = f"{year}-{first}-{last}.json" if exact_window else f"{year}-{first}.json"
+    cache = Path("cache/modis") / city / name
     cache.parent.mkdir(parents=True, exist_ok=True)
     if cache.exists():
         obj = json.loads(cache.read_text(encoding="utf8"))

@@ -1,0 +1,184 @@
+name: turkiye-lst-v7-staging
+
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    environment:
+      POSTGRES_DB: lst_v7_staging
+      POSTGRES_USER: lst_staging
+      POSTGRES_PASSWORD_FILE: /run/secrets/staging_db_password
+    secrets: [staging_db_password]
+    volumes: [v7stagingdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lst_staging -d lst_v7_staging"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+    restart: unless-stopped
+    security_opt: [no-new-privileges:true]
+    cap_drop: [NET_RAW]
+    networks: [staging_internal]
+
+  seed:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.seed
+    environment:
+      LST_DB_HOST: db
+      LST_DB_NAME: lst_v7_staging
+      LST_DB_USER: lst_staging
+      LST_DB_PASSWORD_FILE: /run/secrets/staging_db_password
+      LST_PROJECT_ROOT: /project
+      LST_BOOTSTRAP_SNAPSHOT: /project/release/snapshot.json
+    secrets: [staging_db_password]
+    volumes: ["../:/project:ro"]
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [staging_internal]
+    restart: "no"
+
+  api-reader-init:
+    build:
+      context: ..
+      dockerfile: airflow/Dockerfile
+    entrypoint: [/opt/research/bin/python, /project/scripts/staging_reader.py]
+    volumes: ["../:/project:ro"]
+    secrets: [staging_db_password, staging_api_password]
+    depends_on:
+      seed:
+        condition: service_completed_successfully
+    networks: [staging_internal]
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: [no-new-privileges:true]
+    restart: "no"
+
+  api:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    environment:
+      LST_DB_HOST: db
+      LST_DB_NAME: lst_v7_staging
+      LST_DB_USER: lst_api_reader
+      LST_DB_PASSWORD_FILE: /run/secrets/staging_api_password
+      LST_UPDATE_STATUS_PATH: /run/lst-status/status.json
+    secrets: [staging_api_password]
+    volumes: [v7status_v2:/run/lst-status:ro]
+    ports: ["127.0.0.1:5277:8080"]
+    depends_on:
+      api-reader-init:
+        condition: service_completed_successfully
+      seed:
+        condition: service_completed_successfully
+      airflow:
+        condition: service_started
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    restart: unless-stopped
+    networks: [staging_internal, staging_host]
+
+  airflow:
+    build:
+      context: ..
+      dockerfile: airflow/Dockerfile
+    command: standalone
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /project/airflow
+      LST_ROOT: /project
+      LST_BASELINE: ${LST_V7_BASELINE:-results/audit-2026-11-29/incoming/province-modis-2026-11-17.csv}
+      LST_POINT_UNI: ${LST_V7_POINT_UNI:-/project/staging-data/v8-points-2026-11-25/uni.csv}
+      LST_POINT_MULTI: ${LST_V7_POINT_MULTI:-/project/staging-data/v8-points-2026-11-25/multi.csv}
+      LST_AUTO_POINTS: "1"
+      LST_PREVIOUS_SPATIAL_MANIFEST: /project/releases/candidate-v7-spatial-ui-merge-20261211/manifest.json
+      LST_PYTHON: /opt/research/bin/python
+      LST_WORK_ROOT: /opt/airflow/candidates
+      LST_PROVINCE_CACHE: /opt/airflow/cache/province-v7
+      LST_UPDATE_STATUS_PATH: /run/lst-status/status.json
+      LST_MODIS_SOURCE: ${LST_V7_MODIS_SOURCE:-public_stac}
+      LST_EE_PROJECT: turkiye-lst-bitirme
+      # v7 defaults to manual. The separate, explicitly selected v8 staging
+      # override supplies 0 6 * * * after its manual rehearsal succeeds.
+      LST_AIRFLOW_SCHEDULE: ${LST_V7_AIRFLOW_SCHEDULE:-}
+      HOME: /run/ee
+      # Keep npm's writable cache separate from the read-only EE credential mount.
+      npm_config_cache: /tmp/npm-cache
+    volumes:
+      - "../:/project:ro"
+      - v7airflow:/opt/airflow
+      - v7status_v2:/run/lst-status
+      - ${LST_EE_CREDENTIALS_DIR:?Set the existing Earth Engine credential directory outside the repository}:/run/ee/.config/earthengine:ro
+    ports: ["127.0.0.1:8087:8080"]
+    restart: unless-stopped
+    security_opt: [no-new-privileges:true]
+    cap_drop: [NET_RAW]
+    networks: [staging_egress]
+
+  staging-acceptance:
+    profiles: [acceptance]
+    build:
+      context: ..
+      dockerfile: airflow/Dockerfile
+    entrypoint: [/opt/research/bin/python, /project/scripts/staging_acceptance.py]
+    environment:
+      LST_V7_STAGING_HOST: db
+      LST_V7_STAGING_DB: lst_v7_staging
+      LST_V7_STAGING_USER: lst_staging
+      LST_V7_STAGING_PASSWORD_FILE: /run/secrets/staging_db_password
+      LST_V7_STAGING_API: http://api:8080
+      LST_V7_STAGING_SNAPSHOT: /project/release/snapshot.json
+      LST_V7_CANDIDATE_ROOT: /opt/airflow/candidates
+    secrets: [staging_db_password]
+    volumes:
+      - "../:/project:ro"
+      - v7airflow:/opt/airflow:ro
+    depends_on:
+      api:
+        condition: service_started
+    networks: [staging_internal]
+    restart: "no"
+
+  staging-backup:
+    profiles: [backup]
+    image: postgis/postgis:17-3.5
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        umask 077
+        stamp="$$(date -u +%Y%m%dT%H%M%SZ)"
+        export PGPASSWORD="$$(tr -d '\r\n' < /run/secrets/staging_db_password)"
+        pg_dump -h db -U lst_staging -d lst_v7_staging -Fc -f "/backups/lst-v7-staging-$${stamp}.dump"
+        sha256sum "/backups/lst-v7-staging-$${stamp}.dump" > "/backups/lst-v7-staging-$${stamp}.dump.sha256"
+        echo "staging_backup_complete=$${stamp}"
+    secrets: [staging_db_password]
+    volumes:
+      - type: bind
+        source: ${LST_V7_BACKUP_DIR:?Set a private writable backup directory outside the repository}
+        target: /backups
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [staging_internal]
+    restart: "no"
+
+secrets:
+  staging_api_password:
+    file: ${LST_V8_STAGING_API_PASSWORD_FILE:-../../v8-staging-private/api-reader.secret}
+  staging_db_password:
+    file: ${LST_V7_STAGING_DB_PASSWORD_FILE:?Set a test-only staging password file outside the repository}
+
+networks:
+  staging_internal:
+    internal: true
+  staging_host: {}
+  staging_egress: {}
+
+volumes:
+  v7stagingdata:
+  # New writable staging status volume. The previous v7status is retained.
+  v7status_v2:
+  v7airflow:

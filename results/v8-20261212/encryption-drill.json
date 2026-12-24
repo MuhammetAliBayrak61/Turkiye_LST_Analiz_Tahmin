@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "time": "2026-12-12T16:43:46.434370+00:00",
+  "scope": "local disposable recipient; no offsite copy",
+  "encryption": "CMS AES-256-GCM",
+  "dump_sha256": "1bf0bffe93d903a67e91f044d4c45dd1f6428af571276d5804abbd6872b16b17",
+  "cipher_sha256": "6c7cf146c543d5ea2cff2fdc4c86104c2006cd8b48b4eabfdb603f970c12bc73"
+}

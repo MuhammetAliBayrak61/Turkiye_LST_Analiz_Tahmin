@@ -1,0 +1,11 @@
+{
+  "phase": "download",
+  "status": "completed",
+  "completed_at": "2026-12-17T13:05:09.770640+00:00",
+  "run_id": "d8572775c526bb111b27a9b4",
+  "outputs": {
+    "incoming/data.csv": "ecc18cbcb1135222cdecee52ac3395c312467d7ab221f365f2edf359444fa5ae",
+    "incoming/quality.json": "949643c6e7057e7d5289c237da257dc7c203a88defa963fd98ba77acbcb96ec1",
+    "incoming/data.csv.source.json": "c9c15448f9fa9b0fb218b63d5960bcc92773119f1aea462833848dd09fb81acd"
+  }
+}

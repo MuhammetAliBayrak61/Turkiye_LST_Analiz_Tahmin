@@ -1,0 +1,268 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="438fc40b-f2e0-4eda-a2a0-bff2768a6477" name="User@MUHAMMET 2026-12-17 09:37:22" runUser="MUHAMMET\User" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-17T09:37:22.9383221+03:00" queuing="2026-12-17T09:37:22.9383224+03:00" start="2026-12-17T09:37:18.9021561+03:00" finish="2026-12-17T09:37:23.7543726+03:00" />
+  <TestSettings name="default" id="af80a12b-4290-4792-bab3-6cc0229775d8">
+    <Deployment runDeploymentRoot="User_MUHAMMET_2026-12-17_09_37_22" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="f30f0f54-a796-4504-9f32-a815a62b242b" testId="4f366035-5a25-3d4c-83ed-38e6dbbcf1aa" testName="ContractTests.InvalidCoordinatesAreRejectedBeforeDatabase(path: &quot;/api/konum?lat=20&amp;lon=181&quot;)" computerName="MUHAMMET" duration="00:00:00.0165738" startTime="2026-12-17T09:37:21.5060623+03:00" endTime="2026-12-17T09:37:21.5229554+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f30f0f54-a796-4504-9f32-a815a62b242b" />
+    <UnitTestResult executionId="4b778c60-a25e-4863-bef4-cebe084948c0" testId="55ef61c7-fc20-bd6a-97a5-62280411c38a" testName="ContractTests.LivenessDoesNotRequireDatabase" computerName="MUHAMMET" duration="00:00:00.0173905" startTime="2026-12-17T09:37:23.6663536+03:00" endTime="2026-12-17T09:37:23.6838305+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4b778c60-a25e-4863-bef4-cebe084948c0" />
+    <UnitTestResult executionId="73381ffb-b9fa-4c85-8964-0c2c3fd5485b" testId="d37e1b27-7be1-9584-9143-fab12b66ec01" testName="ContractTests.OverlongReleaseSelectorsAreRejectedBeforeDatabase" computerName="MUHAMMET" duration="00:00:00.7501930" startTime="2026-12-17T09:37:20.6566336+03:00" endTime="2026-12-17T09:37:21.4199576+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="73381ffb-b9fa-4c85-8964-0c2c3fd5485b" />
+    <UnitTestResult executionId="c88a5fed-a193-4deb-b6b5-2e662b2d6b25" testId="a1f1e336-f7e4-678c-0d20-c3454976bbe3" testName="ContractTests.InvalidCoordinatesAreRejectedBeforeDatabase(path: &quot;/api/konum?lat=abc&amp;lon=30&quot;)" computerName="MUHAMMET" duration="00:00:00.0208098" startTime="2026-12-17T09:37:21.4860347+03:00" endTime="2026-12-17T09:37:21.5058767+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c88a5fed-a193-4deb-b6b5-2e662b2d6b25" />
+    <UnitTestResult executionId="9a343391-e850-497b-a7ff-f13dd27ed679" testId="c61982fd-8dc5-06ee-da11-587246004c8e" testName="ContractTests.InvalidCoordinatesAreRejectedBeforeDatabase(path: &quot;/api/konum?lat=91&amp;lon=30&quot;)" computerName="MUHAMMET" duration="00:00:00.0617944" startTime="2026-12-17T09:37:21.4390466+03:00" endTime="2026-12-17T09:37:21.4846973+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9a343391-e850-497b-a7ff-f13dd27ed679" />
+    <UnitTestResult executionId="8feea91e-68b5-4040-9e1a-7f17150520c7" testId="7fbb4b57-5020-d5f2-b9aa-dbba29a99113" testName="ContractTests.InvalidCoordinatesAreRejectedBeforeDatabase(path: &quot;/api/konum&quot;)" computerName="MUHAMMET" duration="00:00:00.0313939" startTime="2026-12-17T09:37:21.5231324+03:00" endTime="2026-12-17T09:37:21.5548452+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8feea91e-68b5-4040-9e1a-7f17150520c7" />
+    <UnitTestResult executionId="ef5b5af2-1da0-4e12-b5be-0169467c6b85" testId="043cce17-d43e-52ac-4b3b-36842da3af33" testName="ContractTests.MissingDatabaseReturnsControlledProblem" computerName="MUHAMMET" duration="00:00:02.0954121" startTime="2026-12-17T09:37:21.5551040+03:00" endTime="2026-12-17T09:37:23.6506368+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ef5b5af2-1da0-4e12-b5be-0169467c6b85" />
+    <UnitTestResult executionId="511d07c0-7b63-4465-af34-deb4936414a6" testId="b57d97c5-3f7c-d4a9-9617-2b3932152530" testName="ContractTests.OverlongProvinceNameIsRejectedBeforeDatabase" computerName="MUHAMMET" duration="00:00:00.0150738" startTime="2026-12-17T09:37:23.6513571+03:00" endTime="2026-12-17T09:37:23.6661168+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="511d07c0-7b63-4465-af34-deb4936414a6" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ContractTests.OverlongProvinceNameIsRejectedBeforeDatabase" storage="c:\users\bayra\documents\codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\lst.api.tests\debug\lst.api.tests.dll" id="b57d97c5-3f7c-d4a9-9617-2b3932152530">
+      <Execution id="511d07c0-7b63-4465-af34-deb4936414a6" />
+      <TestMethod codeBase="C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\Lst.Api.Tests\debug\Lst.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ContractTests" name="OverlongProvinceNameIsRejectedBeforeDatabase" />
+    </UnitTest>
+    <UnitTest name="ContractTests.InvalidCoordinatesAreRejectedBeforeDatabase(path: &quot;/api/konum?lat=91&amp;lon=30&quot;)" storage="c:\users\bayra\documents\codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\lst.api.tests\debug\lst.api.tests.dll" id="c61982fd-8dc5-06ee-da11-587246004c8e">
+      <Execution id="9a343391-e850-497b-a7ff-f13dd27ed679" />
+      <TestMethod codeBase="C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\Lst.Api.Tests\debug\Lst.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ContractTests" name="InvalidCoordinatesAreRejectedBeforeDatabase" />
+    </UnitTest>
+    <UnitTest name="ContractTests.LivenessDoesNotRequireDatabase" storage="c:\users\bayra\documents\codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\lst.api.tests\debug\lst.api.tests.dll" id="55ef61c7-fc20-bd6a-97a5-62280411c38a">
+      <Execution id="4b778c60-a25e-4863-bef4-cebe084948c0" />
+      <TestMethod codeBase="C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\Lst.Api.Tests\debug\Lst.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ContractTests" name="LivenessDoesNotRequireDatabase" />
+    </UnitTest>
+    <UnitTest name="ContractTests.InvalidCoordinatesAreRejectedBeforeDatabase(path: &quot;/api/konum?lat=20&amp;lon=181&quot;)" storage="c:\users\bayra\documents\codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\lst.api.tests\debug\lst.api.tests.dll" id="4f366035-5a25-3d4c-83ed-38e6dbbcf1aa">
+      <Execution id="f30f0f54-a796-4504-9f32-a815a62b242b" />
+      <TestMethod codeBase="C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\Lst.Api.Tests\debug\Lst.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ContractTests" name="InvalidCoordinatesAreRejectedBeforeDatabase" />
+    </UnitTest>
+    <UnitTest name="ContractTests.MissingDatabaseReturnsControlledProblem" storage="c:\users\bayra\documents\codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\lst.api.tests\debug\lst.api.tests.dll" id="043cce17-d43e-52ac-4b3b-36842da3af33">
+      <Execution id="ef5b5af2-1da0-4e12-b5be-0169467c6b85" />
+      <TestMethod codeBase="C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\Lst.Api.Tests\debug\Lst.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ContractTests" name="MissingDatabaseReturnsControlledProblem" />
+    </UnitTest>
+    <UnitTest name="ContractTests.OverlongReleaseSelectorsAreRejectedBeforeDatabase" storage="c:\users\bayra\documents\codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\lst.api.tests\debug\lst.api.tests.dll" id="d37e1b27-7be1-9584-9143-fab12b66ec01">
+      <Execution id="73381ffb-b9fa-4c85-8964-0c2c3fd5485b" />
+      <TestMethod codeBase="C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\Lst.Api.Tests\debug\Lst.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ContractTests" name="OverlongReleaseSelectorsAreRejectedBeforeDatabase" />
+    </UnitTest>
+    <UnitTest name="ContractTests.InvalidCoordinatesAreRejectedBeforeDatabase(path: &quot;/api/konum&quot;)" storage="c:\users\bayra\documents\codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\lst.api.tests\debug\lst.api.tests.dll" id="7fbb4b57-5020-d5f2-b9aa-dbba29a99113">
+      <Execution id="8feea91e-68b5-4040-9e1a-7f17150520c7" />
+      <TestMethod codeBase="C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\Lst.Api.Tests\debug\Lst.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ContractTests" name="InvalidCoordinatesAreRejectedBeforeDatabase" />
+    </UnitTest>
+    <UnitTest name="ContractTests.InvalidCoordinatesAreRejectedBeforeDatabase(path: &quot;/api/konum?lat=abc&amp;lon=30&quot;)" storage="c:\users\bayra\documents\codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\lst.api.tests\debug\lst.api.tests.dll" id="a1f1e336-f7e4-678c-0d20-c3454976bbe3">
+      <Execution id="c88a5fed-a193-4deb-b6b5-2e662b2d6b25" />
+      <TestMethod codeBase="C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\v11-dotnet\bin\Lst.Api.Tests\debug\Lst.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ContractTests" name="InvalidCoordinatesAreRejectedBeforeDatabase" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="4f366035-5a25-3d4c-83ed-38e6dbbcf1aa" executionId="f30f0f54-a796-4504-9f32-a815a62b242b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="55ef61c7-fc20-bd6a-97a5-62280411c38a" executionId="4b778c60-a25e-4863-bef4-cebe084948c0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d37e1b27-7be1-9584-9143-fab12b66ec01" executionId="73381ffb-b9fa-4c85-8964-0c2c3fd5485b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a1f1e336-f7e4-678c-0d20-c3454976bbe3" executionId="c88a5fed-a193-4deb-b6b5-2e662b2d6b25" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c61982fd-8dc5-06ee-da11-587246004c8e" executionId="9a343391-e850-497b-a7ff-f13dd27ed679" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7fbb4b57-5020-d5f2-b9aa-dbba29a99113" executionId="8feea91e-68b5-4040-9e1a-7f17150520c7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="043cce17-d43e-52ac-4b3b-36842da3af33" executionId="ef5b5af2-1da0-4e12-b5be-0169467c6b85" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b57d97c5-3f7c-d4a9-9617-2b3932152530" executionId="511d07c0-7b63-4465-af34-deb4936414a6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Bir Listede Olmayan Sonuçlar" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Yüklenen Tüm Sonuçlar" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="8" executed="8" passed="8" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.0.2+dd36e86129 (64-bit .NET 10.0.15)&#xD;
+[xUnit.net 00:00:00.56]   Discovering: Lst.Api.Tests&#xD;
+[xUnit.net 00:00:00.62]   Discovered:  Lst.Api.Tests&#xD;
+[xUnit.net 00:00:00.65]   Starting:    Lst.Api.Tests&#xD;
+warn: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[16]&#xD;
+      The WebRootPath was not found: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api\wwwroot. Static files may be unavailable.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/iller/Antalya?release=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/iller/{name}'&#xD;
+info: Microsoft.AspNetCore.Http.HttpResults.ProblemHttpResult[1]&#xD;
+      Setting HTTP status code 400.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/iller/{name}'&#xD;
+info: Lst.Api[0]&#xD;
+      GET /api/iller/Antalya 400 59ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/iller/Antalya?release=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx - 400 - application/problem+json 108.2809ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/tahmin-katmani?release=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/tahmin-katmani'&#xD;
+info: Microsoft.AspNetCore.Http.HttpResults.ProblemHttpResult[1]&#xD;
+      Setting HTTP status code 400.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/tahmin-katmani'&#xD;
+info: Lst.Api[0]&#xD;
+      GET /api/tahmin-katmani 400 2ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/tahmin-katmani?release=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx - 400 - application/problem+json 4.2212ms&#xD;
+warn: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[16]&#xD;
+      The WebRootPath was not found: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api\wwwroot. Static files may be unavailable.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/konum?lat=91&amp;lon=30 - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/konum'&#xD;
+info: Microsoft.AspNetCore.Http.HttpResults.ProblemHttpResult[1]&#xD;
+      Setting HTTP status code 400.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/konum'&#xD;
+info: Lst.Api[0]&#xD;
+      GET /api/konum 400 3ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/konum?lat=91&amp;lon=30 - 400 - application/problem+json 15.0055ms&#xD;
+warn: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[16]&#xD;
+      The WebRootPath was not found: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api\wwwroot. Static files may be unavailable.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/konum?lat=abc&amp;lon=30 - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/konum'&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/konum'&#xD;
+info: Microsoft.AspNetCore.Http.HttpResults.ProblemHttpResult[1]&#xD;
+      Setting HTTP status code 400.&#xD;
+info: Lst.Api[0]&#xD;
+      GET /api/konum 400 1ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/konum?lat=abc&amp;lon=30 - 400 - application/problem+json 11.8198ms&#xD;
+warn: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[16]&#xD;
+      The WebRootPath was not found: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api\wwwroot. Static files may be unavailable.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/konum?lat=20&amp;lon=181 - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/konum'&#xD;
+info: Microsoft.AspNetCore.Http.HttpResults.ProblemHttpResult[1]&#xD;
+      Setting HTTP status code 400.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/konum'&#xD;
+info: Lst.Api[0]&#xD;
+      GET /api/konum 400 0ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/konum?lat=20&amp;lon=181 - 400 - application/problem+json 8.3682ms&#xD;
+warn: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[16]&#xD;
+      The WebRootPath was not found: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api\wwwroot. Static files may be unavailable.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/konum - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/konum'&#xD;
+info: Microsoft.AspNetCore.Http.HttpResults.ProblemHttpResult[1]&#xD;
+      Setting HTTP status code 400.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/konum'&#xD;
+info: Lst.Api[0]&#xD;
+      GET /api/konum 400 0ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/konum - 400 - application/problem+json 20.9234ms&#xD;
+warn: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[16]&#xD;
+      The WebRootPath was not found: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api\wwwroot. Static files may be unavailable.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/health - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Http.HttpResults.ProblemHttpResult[1]&#xD;
+      Setting HTTP status code 503.&#xD;
+warn: Lst.Api[0]&#xD;
+      Database request failed: NpgsqlException&#xD;
+info: Lst.Api[0]&#xD;
+      GET /health 503 2076ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/health - 503 - application/problem+json 2084.2615ms&#xD;
+warn: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[16]&#xD;
+      The WebRootPath was not found: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api\wwwroot. Static files may be unavailable.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/api/iller/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /api/iller/{name}'&#xD;
+info: Microsoft.AspNetCore.Http.HttpResults.ProblemHttpResult[1]&#xD;
+      Setting HTTP status code 400.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /api/iller/{name}'&#xD;
+info: Lst.Api[0]&#xD;
+      GET /api/iller/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 400 0ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/api/iller/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx - 400 - application/problem+json 7.5557ms&#xD;
+warn: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[16]&#xD;
+      The WebRootPath was not found: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api\wwwroot. Static files may be unavailable.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\bayra\Documents\Codex\2026-12-05\files-pasted-by-the-user-g\work\project-v11\api&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/health/live - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /health/live'&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]&#xD;
+      Writing value of type '&lt;&gt;f__AnonymousType0`1' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /health/live'&#xD;
+info: Lst.Api[0]&#xD;
+      GET /health/live 200 3ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/health/live - 200 - application/json;+charset=utf-8 10.7194ms&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[xUnit.net 00:00:03.72]   Finished:    Lst.Api.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

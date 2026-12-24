@@ -1,0 +1,4 @@
+city,rows,unique_scenes,unique_sites,month_counts,landsat_sentinel_gap_max_days,lst_valid_n,ndvi_ndbi_valid_n,dynamic_world_valid_n,srtm_valid_n,era5_valid_n,common_abcd_n
+Antalya,6400,16,3,"{""6"": 3200, ""8"": 3200}",1,4707,5590,5260,6400,4000,2491
+Erzurum,6400,16,3,"{""6"": 3200, ""8"": 3200}",1,5091,5799,4445,6400,6400,3595
+İstanbul,6800,17,3,"{""6"": 3200, ""7"": 400, ""8"": 3200}",3,4846,5525,4666,6800,6800,3604

@@ -1,0 +1,28 @@
+[
+  {
+    "city": "Antalya",
+    "cell_id": "Antalya|2026-04-30|2|2",
+    "daily_air": 14.50142631530764,
+    "daily_dew": 9.003755187988304,
+    "native_scale_m": 11131.949079327358,
+    "nearest_utc": "2026-04-30T09:00:00",
+    "sample": {
+      "dewpoint_temperature_2m": 7.734826660156273,
+      "temperature_2m": 18.667871093750023
+    },
+    "utc": "2026-04-30T08:40:30"
+  },
+  {
+    "city": "Erzurum",
+    "cell_id": "Erzurum|2026-10-15|2|2",
+    "daily_air": 9.85833574930831,
+    "daily_dew": 8.507477060953818,
+    "native_scale_m": 11131.949079327358,
+    "nearest_utc": "2026-10-15T08:00:00",
+    "sample": {
+      "dewpoint_temperature_2m": 9.883889770507835,
+      "temperature_2m": 11.647195434570335
+    },
+    "utc": "2026-10-15T07:50:42"
+  }
+]

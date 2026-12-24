@@ -1,0 +1,28 @@
+{
+  "phase": "prepare",
+  "status": "completed",
+  "completed_at": "2026-12-16T19:06:55.983162+00:00",
+  "run_id": "ccd1d437502d7401d9fc76e2",
+  "outputs": {
+    "prepared/2026-12-16T19-06-59.235691+00-00-2726842e/latest-common.csv": "5533d82be3b24ac1f8c7a17b61d7e8c841fcede750f32ac161f8cd0d53f12349",
+    "prepared/2026-12-16T19-06-59.235691+00-00-2726842e/latest-multi.csv": "35d5313ce1e5de3ede959250dd473eb0918a17b674619029a615813543ba6885",
+    "prepared/2026-12-16T19-06-59.235691+00-00-2726842e/latest-province.csv": "1df2370d120ac830484bd2eaae3b586f9bdfe682102ffe76b6f21e575e153b7e",
+    "prepared/2026-12-16T19-06-59.235691+00-00-2726842e/latest-uni.csv": "395a2e105e3ee3436e7b3dc7e346bb8705fc7a8a34ef9f7804291e4701afcc2b",
+    "prepared/2026-12-16T19-06-59.235691+00-00-2726842e/manifest.json": "811af4200d3144a5e416915c195f7aa4909ea54316686eff9f0b704d4729d872",
+    "prepared/2026-12-16T19-06-59.235691+00-00-2726842e/snapshot.json": "34549ad0808916b936be4e4696bb64f294ee8baf129cc62e201fc6bec2264fa7",
+    "prepared/forecast-ledger-receipt.json": "a2d18d2636545ef5809e55b63b7eba6c91c9b9f75216318c3457d72ae3f0aacd"
+  },
+  "forecast_ledger": {
+    "status": "recorded",
+    "forecast_file": "/tmp/v10-replay-final/ccd1d437502d7401d9fc76e2/prepared/2026-12-16T19-06-59.235691+00-00-2726842e/latest-province.csv",
+    "forecast_rows_seen": 648,
+    "forecast_rows_added": 648,
+    "forecast_rows_total": 648,
+    "forecasts_sha256": "222c731afe64459c96f2301080804c03951a08ff2acce80eefab303eb4782059",
+    "new_observation_rows": 80,
+    "outcomes_added": 0,
+    "outcomes_total": 0,
+    "outcomes_sha256": null,
+    "verification_rule": "outcome appended only when an exact city/target-date observation is newly added"
+  }
+}

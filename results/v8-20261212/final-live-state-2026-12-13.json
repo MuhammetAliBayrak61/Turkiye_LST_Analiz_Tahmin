@@ -1,0 +1,98 @@
+{
+  "verified_at_utc": "2026-12-12T23:58:42.5222070Z",
+  "staging": {
+    "compose_services": [
+      "airflow",
+      "api",
+      "postgis"
+    ],
+    "api_health": {
+      "status": "ready",
+      "release_id": "v7-staging-spatial-ui-merge-20261211-01"
+    },
+    "active_release_id": "v7-staging-spatial-ui-merge-20261211-01",
+    "latest_candidate_date": "2026-11-25",
+    "candidate_valid_provinces": 80,
+    "candidate_total_provinces": 81,
+    "update_state": "no_new_data"
+  },
+  "airflow": {
+    "dag_id": "turkiye_lst_guncelleme",
+    "scheduling_state": "active",
+    "paused": "False",
+    "schedule": "0 6 * * *",
+    "import_errors": "False",
+    "next_run_utc": "2026-12-13 06:00:00+00:00",
+    "first_scheduled_run": {
+      "run_id": "scheduled__2026-12-12T06:00:00+00:00",
+      "state": "success",
+      "tasks": [
+        {
+          "dag_id": "turkiye_lst_guncelleme",
+          "logical_date": "2026-12-12T09:00:00+03:00",
+          "task_id": "aday_veri",
+          "state": "skipped",
+          "start_date": "2026-12-12T19:46:29.52989+03:00",
+          "end_date": "2026-12-12T19:46:29.52989+03:00"
+        },
+        {
+          "dag_id": "turkiye_lst_guncelleme",
+          "logical_date": "2026-12-12T09:00:00+03:00",
+          "task_id": "kalite_kontrol",
+          "state": "skipped",
+          "start_date": "2026-12-12T19:46:29.52989+03:00",
+          "end_date": "2026-12-12T19:46:29.52989+03:00"
+        },
+        {
+          "dag_id": "turkiye_lst_guncelleme",
+          "logical_date": "2026-12-12T09:00:00+03:00",
+          "task_id": "sabit_model_degerlendirme",
+          "state": "skipped",
+          "start_date": "2026-12-12T19:46:29.52989+03:00",
+          "end_date": "2026-12-12T19:46:29.52989+03:00"
+        },
+        {
+          "dag_id": "turkiye_lst_guncelleme",
+          "logical_date": "2026-12-12T09:00:00+03:00",
+          "task_id": "yayin_adayi",
+          "state": "skipped",
+          "start_date": "2026-12-12T19:46:29.52989+03:00",
+          "end_date": "2026-12-12T19:46:29.52989+03:00"
+        },
+        {
+          "dag_id": "turkiye_lst_guncelleme",
+          "logical_date": "2026-12-12T09:00:00+03:00",
+          "task_id": "yeni_veri_var_mi",
+          "state": "success",
+          "start_date": "2026-12-12T19:46:12.770879+03:00",
+          "end_date": "2026-12-12T19:46:29.539213+03:00"
+        }
+      ]
+    }
+  },
+  "api_reader": {
+    "reader": "lst_api_reader",
+    "database": "lst_v7_staging",
+    "rejected": {
+      "INSERT": "42501",
+      "UPDATE": "42501",
+      "DELETE": "42501",
+      "CREATE": "42501",
+      "CREATE_TEMP": "42501",
+      "TRUNCATE": "42501",
+      "ALTER": "42501",
+      "SET_ROLE": "42501",
+      "DROP": "42501"
+    },
+    "readable_relations": [
+      "lst_active_release",
+      "lst_release",
+      "lst_release_province"
+    ],
+    "role_memberships": 0,
+    "connected_databases": [
+      "lst_v7_staging"
+    ],
+    "active_release": "v7-staging-spatial-ui-merge-20261211-01"
+  }
+}

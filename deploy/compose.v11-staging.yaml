@@ -1,0 +1,8 @@
+name: turkiye-lst-v11-staging
+services:
+  api:
+    ports: !override ["127.0.0.1:5281:8080"]
+  airflow:
+    ports: !override ["127.0.0.1:8089:8080"]
+    environment:
+      LST_DAILY_INFERENCE: "1"

@@ -1,0 +1,4 @@
+city,target_valid_n,ABCD_common_n,retained_fraction_of_target,target_mean_lst_c,common_mean_lst_c,common_minus_target_mean_lst_c,target_city_p90_lst_c,target_top_decile_n,top_decile_retained_n,top_decile_excluded_fraction,interpretation
+Antalya,4707,2491,0.529211812195,40.4738881919,43.0552664316,2.58137823978,48.2695888672,471,425,0.0976645435244,descriptive complete-case selection diagnostic; clustered cells; no causal inference
+Erzurum,5091,3595,0.706148104498,35.6186214424,37.3763035436,1.75768210121,42.6855371094,510,466,0.0862745098039,descriptive complete-case selection diagnostic; clustered cells; no causal inference
+İstanbul,4846,3604,0.743706149402,39.548427325,39.9836862393,0.435258914275,46.3724804687,485,401,0.173195876289,descriptive complete-case selection diagnostic; clustered cells; no causal inference

@@ -1,0 +1,125 @@
+name: turkiye-lst-deployment-template
+
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: lst
+      POSTGRES_USER: lst
+      POSTGRES_PASSWORD_FILE: /run/secrets/postgres_password
+    secrets: [postgres_password]
+    volumes:
+      - lstdata:/var/lib/postgresql/data
+      - ${LST_BACKUP_DIR:?Set an absolute, writable backup directory}:/backups
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lst -d lst"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    security_opt: [no-new-privileges:true]
+    cap_drop: [NET_RAW]
+    networks: [backend]
+
+  seed:
+    profiles: [bootstrap]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.seed
+    environment:
+      LST_DB_HOST: db
+      LST_DB_NAME: lst
+      LST_DB_USER: lst
+      LST_DB_PASSWORD_FILE: /run/secrets/postgres_password
+      LST_PROJECT_ROOT: /project
+      LST_BOOTSTRAP_SNAPSHOT: ${LST_BOOTSTRAP_SNAPSHOT:-/project/release/snapshot.json}
+    secrets: [postgres_password]
+    volumes:
+      - ..:/project:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [backend]
+    restart: "no"
+
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    environment:
+      LST_DB_HOST: db
+      LST_DB_NAME: lst
+      LST_DB_USER: ${LST_API_DB_USER:-lst_api_reader}
+      LST_DB_PASSWORD_FILE: /run/secrets/api_reader_password
+      LST_UPDATE_STATUS_PATH: /run/lst-status/status.json
+    secrets: [api_reader_password]
+    volumes:
+      - ${LST_STATUS_DIR:?Set an absolute status directory}:/run/lst-status:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [backend]
+
+  caddy:
+    profiles: [public]
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      LST_DOMAIN: ${LST_DOMAIN:?Set a DNS name pointing to this host}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on: [app]
+    networks: [backend, edge]
+
+  airflow:
+    profiles: [automation]
+    build:
+      context: ..
+      dockerfile: airflow/Dockerfile
+    command: standalone
+    restart: unless-stopped
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /project/airflow
+      LST_ROOT: /project
+      LST_PYTHON: /opt/research/bin/python
+      LST_WORK_ROOT: /opt/airflow/candidates
+      LST_PROVINCE_CACHE: /opt/airflow/cache/province-v2
+      LST_UPDATE_STATUS_PATH: /run/lst-status/status.json
+      LST_AIRFLOW_SCHEDULE: ${LST_AIRFLOW_SCHEDULE:-}
+    ports:
+      - "127.0.0.1:8082:8080"
+    volumes:
+      - ..:/project:ro
+      - lstairflow:/opt/airflow
+      - ${LST_STATUS_DIR:?Set an absolute status directory}:/run/lst-status:rw
+    networks: [automation]
+
+secrets:
+  api_reader_password:
+    file: ${LST_API_DB_PASSWORD_FILE:?Set an external secret path for the provisioned read-only API login}
+  postgres_password:
+    file: ${LST_POSTGRES_PASSWORD_FILE:?Set a path outside the repository}
+
+networks:
+  backend:
+    internal: true
+  edge: {}
+  automation: {}
+
+volumes:
+  lstdata:
+  caddy_data:
+  caddy_config:
+  lstairflow:

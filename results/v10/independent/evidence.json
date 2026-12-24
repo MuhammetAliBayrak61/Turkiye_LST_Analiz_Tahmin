@@ -1,0 +1,36 @@
+[
+  {
+    "city": "Antalya",
+    "month": 4,
+    "lat": 36.73,
+    "lon": 29.92,
+    "year": 2026,
+    "scene": "LC09_L2SP_179035_20260430_02_T1",
+    "date": "2026-04-30",
+    "sha256": "4d02b2515b410bbdb1095b12e0745a87b6d7099a681d96c872b8fd5dd2fb4a48",
+    "group_counts": {
+      "A": 12,
+      "B": 12,
+      "C": 12,
+      "D": 12
+    },
+    "common": 12
+  },
+  {
+    "city": "Erzurum",
+    "month": 10,
+    "lat": 39.9,
+    "lon": 41.27,
+    "year": 2026,
+    "scene": "LC09_L2SP_171033_20261015_02_T2",
+    "date": "2026-10-15",
+    "sha256": "4aca8fff7bcad7f0e041e185ba6e68f8b0464a161c52c514b82285099c4f6457",
+    "group_counts": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "common": 0
+  }
+]

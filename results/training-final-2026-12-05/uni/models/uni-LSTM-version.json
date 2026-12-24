@@ -1,0 +1,20 @@
+{
+  "version": "beb953a4568f6a8e23b5ecb035fc195011274c2e9c21aae1e5ecabc6d64762e0",
+  "trained_at": "2026-12-05T11:31:25.337289+00:00",
+  "training_end_year": 2021,
+  "archive_end": "2025-12-27",
+  "model": "LSTM",
+  "mode": "uni",
+  "scope": "point",
+  "features": [
+    "lst"
+  ],
+  "schema_version": 2,
+  "files": {
+    "uni-LSTM.keras": "bcf0187a14d293bbb991af43f019cd042f876ef331ca37d0ca97ec5849644e2f",
+    "uni-LSTM-preprocess.joblib": "a2985afeb75922f80c9d2b0faa8a549fb3a0c4992d02dceb0255b961b9283fc9"
+  },
+  "window": 24,
+  "input_width": 3,
+  "training_data_sha256": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf"
+}

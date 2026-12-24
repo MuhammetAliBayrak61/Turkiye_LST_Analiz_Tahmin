@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "source": "dataset.csv",
+  "source_sha256": "cb74775bb394821ba94ee83a4b90dbdd1c662c3acffdf423010c14d121080b5d",
+  "source_rows": 19600,
+  "operation": "group by city and year; mean observed LST",
+  "aggregate_rows": 24,
+  "pandas_repeats_seconds": [
+    0.2364,
+    0.1875,
+    0.1836
+  ],
+  "spark_version": "4.0.1",
+  "pyspark_version": "4.0.1",
+  "spark_master": "local[2]",
+  "spark_session_startup_seconds": 11.3403,
+  "spark_repeats_seconds": [
+    6.9223,
+    1.0832,
+    0.7364
+  ],
+  "max_abs_diff": 5.3290705182007514e-14,
+  "tolerance": 1e-09,
+  "peak_process_tree_rss_bytes": 819838976,
+  "cpu_limit": "local[2]; Java ActiveProcessorCount=2",
+  "memory_limit": "spark.driver.memory=3g; process-tree RSS sampled"
+}

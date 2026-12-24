@@ -1,0 +1,1 @@
+{"dependencies": [{"name": "lightgbm", "version": "4.7.0", "vulns": []}, {"name": "catboost", "version": "1.2.10", "vulns": []}], "fixes": []}

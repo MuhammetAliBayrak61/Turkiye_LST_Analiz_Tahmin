@@ -35,6 +35,12 @@ def samples(df,features,cutoff,window):
                 targets.append(y)
                 meta.append((city,dates[i],dates[target],h,data.lst.iloc[target-46],i==last))
     return np.array(seq,dtype="float32"),np.array(targets),pd.DataFrame(meta,columns=["city","origin","date","h","baseline","latest"])
+
+def observed_targets(meta, target, first_year, last_year, city_mask):
+    """Select real targets independent of Seasonal Naive coverage."""
+    return (meta.date.dt.year.between(first_year,last_year)
+            & np.isfinite(target)
+            & city_mask)
 def run(path,mode,windows,epochs,*,start_year=None,train_end=None,val_end=2023,test_end=None,out=None,holdout_cities=()):
     from data_quality import validate
     from provenance import atomic_json, now
@@ -59,7 +65,8 @@ def run(path,mode,windows,epochs,*,start_year=None,train_end=None,val_end=2023,t
         seen=~m.city.isin(holdout_cities)
         test_cities=m.city.isin(holdout_cities) if holdout_cities else pd.Series(True,index=m.index)
         train=(year<=endtrain)&np.isfinite(y)&seen
-        val=year.between(endtrain+1,val_end)&np.isfinite(y)&m.baseline.notna()&seen
+        # Seasonal Naive is a comparator, not a prerequisite for model selection.
+        val=observed_targets(m,y,endtrain+1,val_end,seen)
         if not train.any() or not val.any(): raise ValueError("Eğitim/doğrulama gözlemi eksik.")
         width=X.shape[-1]
         scaler=StandardScaler().fit(X[train].reshape(-1,width))
@@ -92,28 +99,39 @@ def run(path,mode,windows,epochs,*,start_year=None,train_end=None,val_end=2023,t
             joblib.dump(dict(scaler=scaler,center=center,scale=scale,window=w,features=features),pathbase+"-preprocess.joblib")
             from registry import register
             register(mode,name,"province" if mode=="province" else "point",endtrain,df.date.max(),features,w,path,models)
-            mask=((year.between(val_end+1,test_end)&np.isfinite(y)&m.baseline.notna())|m.latest)&test_cities
+            # Retain all real independent targets even if the 46-period reference is absent.
+            mask=observed_targets(m,y,val_end+1,test_end,test_cities)|(m.latest&test_cities)
             out=m[mask].copy()
             out["actual"]=y[mask]; out["prediction"]=predict(mask); out["model"]=name
             winners[name]=(score,out)
     pred=pd.concat([r[1] for r in winners.values()])
     pred[pred.latest].to_csv(results/f"future-{mode}.csv",index=False)
-    test=pred[pred.date.dt.year.between(val_end+1,test_end)&pred.actual.notna()&pred.baseline.notna()].copy()
-    baseline=test[test.model=="XGBoost"].copy()
-    baseline["model"]="SeasonalNaive"; baseline["prediction"]=baseline.baseline
-    test=pd.concat([test,baseline],ignore_index=True)
-    test.to_csv(results/f"backtest-{mode}.csv",index=False)
+    test=pred[pred.date.dt.year.between(val_end+1,test_end)&pred.actual.notna()].copy()
+    if set(test.model)!={"LSTM","XGBoost"}:
+        raise ValueError("Bağımsız testte iki gerçek model de gerekli.")
+    from evaluation_cohorts import write_reports
+    populations=write_reports(test,results)
+    # Preserve every paired model target and separately expose the subset with a
+    # valid Seasonal Naive reference. The legacy filename remains the 3-model set.
+    populations["common_three"].to_csv(results/f"backtest-{mode}.csv",index=False)
+    populations["paired_models"].to_csv(results/f"backtest-{mode}-paired.csv",index=False)
+    populations["without_naive"].to_csv(results/f"backtest-{mode}-without-naive.csv",index=False)
     report=[]
-    for (city,h,model),g in test.groupby(["city","h","model"]):
-        ref=metrics(g.actual,g.baseline)["rmse"]
-        stats=metrics(g.actual,g.prediction)
-        report.append(dict(city=city,h=int(h),model=model,change_pct=100*(1-stats["rmse"]/ref) if ref else None,**stats))
+    for cohort,population in populations.items():
+        for (city,h,model),g in population.groupby(["city","h","model"]):
+            stats=metrics(g.actual,g.prediction)
+            report.append(dict(cohort=cohort,city=city,h=int(h),model=model,
+                               bias=float((g.prediction-g.actual).mean()),**stats,
+                               first_target=str(g.date.min().date()),last_target=str(g.date.max().date())))
     (results/f"temporal-{mode}.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf8")
     pd.DataFrame(validation).to_csv(results/f"validation-{mode}.csv",index=False)
     from registry import sha256
     atomic_json(results/"experiment.json",dict(mode=mode,data=str(path),data_sha256=sha256(path),
         features=features,start_year=start_year,train_end=endtrain,validation_end=val_end,test_end=test_end,
-        windows=windows,epochs=epochs,seed=42,created_at=now(),model_selection="validation_only",holdout_cities=list(holdout_cities)))
+        windows=windows,epochs=epochs,seed=42,created_at=now(),model_selection="validation_only",
+        test_rule="LSTM/XGBoost use every observed independent target; Seasonal Naive is scored only when its 46-period target exists",
+        target_populations={name:int(len(frame)) for name,frame in populations.items()},
+        holdout_cities=list(holdout_cities)))
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--data",default="data/modis.csv")

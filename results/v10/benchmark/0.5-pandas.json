@@ -1,0 +1,26 @@
+[
+  {
+    "repeat": 0,
+    "phase": "first_action",
+    "seconds": 0.5189090000000078,
+    "cpu_seconds": 0.53125,
+    "peak_process_tree_bytes": 128532480,
+    "startup_seconds": 0.4774185999999645
+  },
+  {
+    "repeat": 1,
+    "phase": "warm_action",
+    "seconds": 0.49990300000001753,
+    "cpu_seconds": 0.5,
+    "peak_process_tree_bytes": 158752768,
+    "startup_seconds": 0.4774185999999645
+  },
+  {
+    "repeat": 2,
+    "phase": "warm_action",
+    "seconds": 0.5504040000000714,
+    "cpu_seconds": 0.546875,
+    "peak_process_tree_bytes": 158863360,
+    "startup_seconds": 0.4774185999999645
+  }
+]

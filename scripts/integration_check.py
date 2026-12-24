@@ -66,6 +66,9 @@ def run(pg_bin,dotnet,snapshot,browser=False,out=None):
             from urllib.parse import quote
             import math
             layer=call(base,'/api/tahmin-katmani?release='+quote(before,safe=''))[2]
+            province=call(base,'/api/iller/Antalya?release='+quote(before,safe=''))[2]
+            expected_spatial=value['regions']['Antalya'].get('spatialExperiments',[])
+            assert province.get('spatialExperiments',[])==expected_spatial
             key=lambda r:(r['city'],r['mode'],r['model'],r['h'],r['date'],r['origin'])
             expected={key(r):r['prediction'] for region in value['regions'].values() for r in region.get('runs',[]) if r['mode']=='province' and r['publishable']}
             assert len(layer)==len(expected)
@@ -108,6 +111,7 @@ def run(pg_bin,dotnet,snapshot,browser=False,out=None):
             if browser:
                 env['LST_TEST_REPORT']=str((out/'web-tests.json').resolve())
                 env['LST_RECENT_EVALUATION']='1' if value['regions']['Antalya'].get('recentEvaluation') else '0'
+                env['LST_SPATIAL_ABCD']='1' if expected_spatial else '0'
                 subprocess.run(['npm','exec','playwright','test'],cwd=root/'web',env=env,check=True)
             pg.send_signal(signal.SIGINT);pg.wait(timeout=10)
             assert call(base,'/health')[0]==503
@@ -118,7 +122,7 @@ def run(pg_bin,dotnet,snapshot,browser=False,out=None):
             atomic_json(out/'system-integration.json',dict(status='passed',time=now(),
                 database='isolated temporary PostgreSQL/PostGIS',http_contract_checks=10,rollback=True,
                 database_outage_503=True,reconnect=True,restart_preserves_rows=True,coverage_drop_rejected=True,
-                snapshot_api_forecasts_equal=True,province_forecasts=len(layer),dump_restore_equal=True,dump_unchanged=True,rollback_to_previous_release=True,stale_rollback_rejected=True,no_active_release_503=True,publishable_coverage_drop_rejected=True,browser=browser,release_id=before))
+                snapshot_api_forecasts_equal=True,spatial_experiment_route_equal=bool(expected_spatial),province_forecasts=len(layer),dump_restore_equal=True,dump_unchanged=True,rollback_to_previous_release=True,stale_rollback_rejected=True,no_active_release_503=True,publishable_coverage_drop_rejected=True,browser=browser,release_id=before))
         finally:
             if api is not None:api.terminate();api.wait(timeout=10)
             if pg.poll() is None:pg.send_signal(signal.SIGINT);pg.wait(timeout=10)

@@ -1,0 +1,18 @@
+{
+  "phase": "detect",
+  "status": "completed",
+  "completed_at": "2026-12-12T13:49:04.034159+00:00",
+  "run_id": "b4b4818c3b3a53f85bfc7069",
+  "new_data": true,
+  "last_local": "2026-11-17",
+  "last_source": "2026-11-25",
+  "source_period_count": 2,
+  "new_period_count": 1,
+  "new_dates": [
+    "2026-11-25"
+  ],
+  "pending_source_periods": 1,
+  "source_sha256": "03d4e5d35851452b9e975a01fe6625e8109a3b7e7cc24fc5a9754855fdbd5a30",
+  "source": "Terra MOD11A2.061 public STAC",
+  "outputs": {}
+}

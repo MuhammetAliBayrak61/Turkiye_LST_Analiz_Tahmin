@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "mode": "offline candidate snapshot; no live API",
+  "browser": "141.0.7390.37",
+  "provinceOptions": 81,
+  "releaseText": "Çevrimdışı rapor · Yayın candidate-spatial-abcd-full-grid-20261206",
+  "spatialExperimentVisible": true,
+  "sourceCellMapsVisible": 2,
+  "mobile": {
+    "innerWidth": 390,
+    "scrollWidth": 390
+  },
+  "externalRequests": 0,
+  "pageErrors": []
+}

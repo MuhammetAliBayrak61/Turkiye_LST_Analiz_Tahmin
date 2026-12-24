@@ -1,0 +1,6 @@
+# Apply only to compose.v7-staging.yaml after a successful manual candidate rehearsal.
+services:
+  airflow:
+    environment:
+      LST_AIRFLOW_SCHEDULE: "0 6 * * *"
+      LST_MODIS_SOURCE: public_stac

@@ -10,10 +10,14 @@ services:
       LST_ROOT: /project
       LST_PYTHON: /opt/research/bin/python
       LST_WORK_ROOT: /opt/airflow/candidates
+      LST_PROVINCE_CACHE: /opt/airflow/cache/province-v2
+      LST_UPDATE_STATUS_PATH: /run/lst-status/status.json
+      LST_AIRFLOW_SCHEDULE: ${LST_AIRFLOW_SCHEDULE:-}
     ports:
-      - "127.0.0.1:8081:8080"
+      - "${LST_AIRFLOW_BIND:-127.0.0.1:8081:8080}"
     volumes:
       - .:/project:ro
       - airflowcandidatev3:/opt/airflow
+      - ${LST_UPDATE_STATUS_DIR:-./work/platform-update-v6/status}:/run/lst-status:rw
 volumes:
   airflowcandidatev3:

@@ -1,0 +1,590 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\web\\playwright.config.ts",
+    "rootDir": "C:/Users/bayra/Documents/Codex/2026-12-05/files-pasted-by-the-user-g/work/project-working-copy-20261205/web/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\results\\v8-20261212\\playwright-candidate.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/bayra/Documents/Codex/2026-12-05/files-pasted-by-the-user-g/work/project-working-copy-20261205/results/v8-20261212/pw-runtime",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/bayra/Documents/Codex/2026-12-05/files-pasted-by-the-user-g/work/project-working-copy-20261205/web/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "atlas.spec.ts",
+      "file": "atlas.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "API mode loads only one province and presents release, scope and legend",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2699,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "{\"scenario\":\"first_load_and_keyboard_switch\",\"elapsed_ms\":1893}\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:07.997Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-7e978e06d2097aeb112d",
+          "file": "atlas.spec.ts",
+          "line": 29,
+          "column": 1
+        },
+        {
+          "title": "new province year remains distinct from the point series year",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 776,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:11.212Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-40e648ad39b90ab884fe",
+          "file": "atlas.spec.ts",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "API failure shows an actionable error, without stale province results",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 408,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:12.010Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-9f1bf6a4c7228a212f75",
+          "file": "atlas.spec.ts",
+          "line": 90,
+          "column": 1
+        },
+        {
+          "title": "mobile retains province selection and the temperature legend",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 738,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:12.436Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-8be65c6f40e7f25f4004",
+          "file": "atlas.spec.ts",
+          "line": 109,
+          "column": 1
+        },
+        {
+          "title": "archive toggle keeps historical forecasts separate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1522,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:13.192Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-bf8ff5674864655c6d95",
+          "file": "atlas.spec.ts",
+          "line": 125,
+          "column": 1
+        },
+        {
+          "title": "forecast is labelled separately from an observed and verified MODIS value",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 832,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:14.732Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-78cdd199e67e371d2806",
+          "file": "atlas.spec.ts",
+          "line": 147,
+          "column": 1
+        },
+        {
+          "title": "evaluation cohorts and winter errors are explicit",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 705,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:15.582Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-b085c257b9b69c024ea5",
+          "file": "atlas.spec.ts",
+          "line": 170,
+          "column": 1
+        },
+        {
+          "title": "missing quality-approved prediction is not shown as reliable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 757,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:16.309Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-f5852962653dfabfc4de",
+          "file": "atlas.spec.ts",
+          "line": 190,
+          "column": 1
+        },
+        {
+          "title": "CSV export payload contains the selected province real observation records",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 718,
+                  "error": {
+                    "message": "Error: page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:290:30), <anonymous>:6:30)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+                    "stack": "Error: page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:290:30), <anonymous>:6:30)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at eval (eval at evaluate (:290:30), <anonymous>:6:30)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at captureCsvPayload (C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\web\\tests\\atlas.spec.ts:16:14)\n    at C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\web\\tests\\atlas.spec.ts:113:17",
+                    "location": {
+                      "file": "eval at evaluate (:290:30), <anonymous>",
+                      "column": 30,
+                      "line": 6
+                    }
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "eval at evaluate (:290:30), <anonymous>",
+                        "column": 30,
+                        "line": 6
+                      },
+                      "message": "Error: page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:290:30), <anonymous>:6:30)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at eval (eval at evaluate (:290:30), <anonymous>:6:30)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at captureCsvPayload (C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\web\\tests\\atlas.spec.ts:16:14)\n    at C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\web\\tests\\atlas.spec.ts:113:17"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:17.082Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\results\\v8-20261212\\pw-runtime\\atlas-CSV-export-payload-c-8a98c-ce-real-observation-records\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "eval at evaluate (:290:30), <anonymous>",
+                    "column": 30,
+                    "line": 6
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-b4e77499da305cab2b0e",
+          "file": "atlas.spec.ts",
+          "line": 209,
+          "column": 1
+        },
+        {
+          "title": "spatial status does not invent results for missing C/D groups",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1035,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:19.823Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-0e97626687a0eca76801",
+          "file": "atlas.spec.ts",
+          "line": 226,
+          "column": 1
+        },
+        {
+          "title": "real 49-scene A/B/C/D scores show shared sample and selection-bias provenance",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1679,
+                  "error": {
+                    "message": "Error: page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:290:30), <anonymous>:6:30)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+                    "stack": "Error: page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:290:30), <anonymous>:6:30)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at eval (eval at evaluate (:290:30), <anonymous>:6:30)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at captureCsvPayload (C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\web\\tests\\atlas.spec.ts:16:14)\n    at C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\web\\tests\\atlas.spec.ts:155:17",
+                    "location": {
+                      "file": "eval at evaluate (:290:30), <anonymous>",
+                      "column": 30,
+                      "line": 6
+                    }
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "eval at evaluate (:290:30), <anonymous>",
+                        "column": 30,
+                        "line": 6
+                      },
+                      "message": "Error: page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:290:30), <anonymous>:6:30)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at eval (eval at evaluate (:290:30), <anonymous>:6:30)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at captureCsvPayload (C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\web\\tests\\atlas.spec.ts:16:14)\n    at C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\web\\tests\\atlas.spec.ts:155:17"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:21.052Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\bayra\\Documents\\Codex\\2026-12-05\\files-pasted-by-the-user-g\\work\\project-working-copy-20261205\\results\\v8-20261212\\pw-runtime\\atlas-real-49-scene-A-B-C--9901d-d-selection-bias-provenance\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "eval at evaluate (:290:30), <anonymous>",
+                    "column": 30,
+                    "line": 6
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-aaef9577c0cfbd2a681a",
+          "file": "atlas.spec.ts",
+          "line": 262,
+          "column": 1
+        },
+        {
+          "title": "live platform status separates the active release from a prepared candidate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 618,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:24.964Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bed8efe74e8526a653f7-d01e24461cfba8349346",
+          "file": "atlas.spec.ts",
+          "line": 291,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "v8.spec.ts",
+      "file": "v8.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "new province observation, pilot dates and four seasons use the live candidate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1160,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T16:43:25.795Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7486470b6b1087067636-02be372322a6a1acb4bb",
+          "file": "v8.spec.ts",
+          "line": 2,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-12T16:43:05.677Z",
+    "duration": 21414.96,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

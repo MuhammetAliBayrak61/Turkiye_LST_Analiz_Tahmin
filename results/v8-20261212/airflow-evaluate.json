@@ -1,0 +1,21 @@
+{
+  "phase": "evaluate",
+  "status": "completed",
+  "completed_at": "2026-12-12T13:49:32.999115+00:00",
+  "run_id": "b4b4818c3b3a53f85bfc7069",
+  "outputs": {
+    "evaluation/aggregate-scores.csv": "bbc7077a1dcbf44ce2f922e09267e92c614abdb7c3f4435deaebedd77e664352",
+    "evaluation/all-observed.csv": "535c17a5927794feb7c3aef749107ba0dcf3d2b2a1552806233aa636e5d325b7",
+    "evaluation/backtest.csv": "e2a77821d33ccbad0586c8f4855d325a729031a718877046dd6a9fa5306904d3",
+    "evaluation/common_three.csv": "e2a77821d33ccbad0586c8f4855d325a729031a718877046dd6a9fa5306904d3",
+    "evaluation/coverage.csv": "71c2cfde136d8224a54b6c3413f479c691b1be24f23a51be31122a1188fa906a",
+    "evaluation/error-slices.csv": "2800f68a434b800e7b013391bae09806d2a213bfbab3356731bfdea1a8733458",
+    "evaluation/experiment.json": "3bdf0d8a0b3b58052f69dd3a272a70d2533f91eddfecbf83dc75a3d69288b495",
+    "evaluation/paired-confidence.csv": "2518277de197f5bbb396b39b523a9dd962b1c36e3a8aad4420ac149e707c0b9a",
+    "evaluation/paired_models.csv": "535c17a5927794feb7c3aef749107ba0dcf3d2b2a1552806233aa636e5d325b7",
+    "evaluation/performance-monitor.csv": "5ece7f968935b2c7e33c067f6f8085ff6c5b506659b580b665eb5641dd2a71e5",
+    "evaluation/scores.csv": "98568b73f783222d1fbd6a082614772e3824ca7e6945f50f680f251fafba0b25",
+    "evaluation/timings.csv": "0a2445ee6bacdcada2714ecdcf756b810a47ff24c38c1fc37c2d95b61f1a4ed8",
+    "evaluation/without_naive.csv": "9736b2285b753e98bc29143d088cc51d11a05c869ced68f379e771c55d7de05e"
+  }
+}

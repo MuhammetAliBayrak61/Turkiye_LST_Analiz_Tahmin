@@ -1,0 +1,20 @@
+{
+  "version": "1d73a1f5d1aed43cc7c0228bc508bba83fa229684a5316095e950484da3c202b",
+  "trained_at": "2026-12-05T11:31:37.246504+00:00",
+  "training_end_year": 2022,
+  "archive_end": "2025-12-27",
+  "model": "XGBoost",
+  "mode": "common",
+  "scope": "point",
+  "features": [
+    "lst"
+  ],
+  "schema_version": 2,
+  "files": {
+    "common-XGBoost.json": "6beb2fa77c13eccefd8d92f2bf6dee8361f6cb235486368262b639117b8beaf4",
+    "common-XGBoost-preprocess.joblib": "23c32f9eca52fb3fc972d42ce336f4c084614c6b847758f8df0d236fb0864bf9"
+  },
+  "window": 24,
+  "input_width": 3,
+  "training_data_sha256": "ad62c3acec5284b6dbf849f852197bf1df990b6637dbc6e2771f65c6d1355bbf"
+}

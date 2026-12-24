@@ -1,6 +1,7 @@
 """Contract fixtures are synthetic and are never scientific results."""
 import sys
 import os
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -72,7 +73,7 @@ class CohortTests(unittest.TestCase):
 class AccessAndSafetyTests(unittest.TestCase):
     def test_partial_dynamic_world_values_are_validated(self):
         from enrich_summer import validate_features,DW
-        frame=pd.DataFrame([dict(id='fixture',air=20.,dew=10.,**{name:np.nan for name in DW})])
+        frame=pd.DataFrame([dict(id='fixture',air=20.,dew=10.,height=120.,slope=5.,**{name:np.nan for name in DW})])
         frame.loc[0,'water']=1.2
         with self.assertRaises(ValueError):validate_features(frame)
         frame.loc[0,'water']=np.inf
@@ -107,11 +108,12 @@ class AccessAndSafetyTests(unittest.TestCase):
     def test_pipeline_lock_prevents_overlap(self):
         from isolated_pipeline import run_lock
         with tempfile.TemporaryDirectory() as folder:
-            root=Path(folder)
-            with run_lock(root):
+            lock=Path(folder)/'.task-lock'
+            with run_lock(lock):
                 with self.assertRaises(RuntimeError):
-                    with run_lock(root):pass
-            self.assertFalse((root/'.task-lock').exists())
+                    with run_lock(lock):pass
+            self.assertTrue(lock.exists())
+            with run_lock(lock):pass
 
     @unittest.skipIf(os.name == 'nt', 'Airflow candidate workspace is a Linux/WSL runtime')
     def test_pipeline_records_failure_and_accepts_retry(self):
@@ -121,20 +123,26 @@ class AccessAndSafetyTests(unittest.TestCase):
             source=Path(folder)/'source';source.mkdir()
             for name in ['scripts','data','models','results','web']:(source/name).mkdir()
             (source/'data/base.csv').write_text('fixture')
-            with patch('data_quality.report',side_effect=ValueError('injected invalid data')):
-                with self.assertRaises(ValueError):task(source,Path(folder)/'work','fixture','detect','data/base.csv',source/'data/base.csv',False)
+            with patch('isolated_pipeline._status_path',return_value=Path(folder)/'status.json'):
+                with patch('isolated_pipeline.report',side_effect=ValueError('injected invalid data')):
+                    with self.assertRaises(ValueError):task(source,Path(folder)/'work','fixture','detect','data/base.csv',source/'data/base.csv',False)
             root=Path(folder)/'work/fixture'
-            self.assertTrue((root/'detect.failure.json').exists())
+            failures=list((root/'failures').glob('detect-*.json'))
+            self.assertEqual(len(failures),1)
+            self.assertEqual(json.loads(failures[0].read_text(encoding='utf-8'))['error_type'],'ValueError')
             self.assertFalse((root/'detect.json').exists())
-            with patch('data_quality.report',return_value={'last_date':'2026-01-01'}):
-                first=task(source,Path(folder)/'work','fixture','detect','data/base.csv',source/'data/base.csv',False)
-                again=task(source,Path(folder)/'work','fixture','detect','data/base.csv',source/'data/base.csv',False)
+            with patch('isolated_pipeline._status_path',return_value=Path(folder)/'status.json'):
+                with patch('isolated_pipeline.report',return_value={'last_date':'2026-01-01'}):
+                    first=task(source,Path(folder)/'work','fixture','detect','data/base.csv',source/'data/base.csv',False)
+                    again=task(source,Path(folder)/'work','fixture','detect','data/base.csv',source/'data/base.csv',False)
             self.assertEqual(first,again)
             self.assertFalse(first['new_data'])
-            with self.assertRaises(ValueError):task(source,Path(folder)/'work','fixture','download','data/base.csv',source/'data/base.csv',False)
+            with patch('isolated_pipeline._status_path',return_value=Path(folder)/'status.json'):
+                with self.assertRaises(ValueError):task(source,Path(folder)/'work','fixture','download','data/base.csv',source/'data/base.csv',False)
             (source/'web/package.json').write_text('{}')
-            with self.assertRaisesRegex(ValueError,'Run inputs changed'):
-                task(source,Path(folder)/'work','fixture','detect','data/base.csv',source/'data/base.csv',False)
+            with patch('isolated_pipeline._status_path',return_value=Path(folder)/'status.json'):
+                with self.assertRaisesRegex(ValueError,'Run inputs changed'):
+                    task(source,Path(folder)/'work','fixture','detect','data/base.csv',source/'data/base.csv',False)
 
 
 if __name__ == '__main__':

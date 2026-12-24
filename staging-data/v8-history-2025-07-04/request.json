@@ -1,0 +1,8 @@
+{
+  "day": "2025-07-04",
+  "baseline_sha256": "94e5dce328178deb4be18bd197c388b432757cf3d6a06ed97b8f113d11e44b57",
+  "started": "2026-12-12T13:37:14.813641+00:00",
+  "maximum_reductions": 1,
+  "max_provinces": 81,
+  "network_retries": 0
+}

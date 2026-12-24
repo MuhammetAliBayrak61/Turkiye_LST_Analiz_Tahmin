@@ -1,0 +1,15 @@
+{
+  "status": "sealed_before_target",
+  "sealed_at": "2026-12-12T23:40:40.388113+00:00",
+  "predictions_sha256": "f52c7d49269a7bb4e581878f9b6b52bdb36c5f8bca1d0c093b839fc29d357536",
+  "snapshot_sha256": "ada632e4f6585a709a890f2759d30d220a7c5bfeb320e6e8d95993c9dbf35584",
+  "input_sha256": "c76cafef779be201f89d565ade12fbaee3c23301621bfa88c4a766b1cced0848",
+  "rows": 322,
+  "cities": 81,
+  "target_dates": [
+    "2026-12-19",
+    "2026-12-27"
+  ],
+  "protocol": "Frozen province predictions; evaluate only first published QA-passing observations. Pair by province and composite start. Positive bias is a warm error. No selection or retraining.",
+  "incomplete": "Missing observations remain explicitly unscored."
+}

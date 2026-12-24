@@ -57,7 +57,10 @@ def _evaluate(path,mode,out,start):
     compared=pd.DataFrame(rows,columns=['city','h','model','n','mae','rmse','r2']).merge(previous[['city','h','model','rmse']],on=['city','h','model'],suffixes=('_recent','_archive'),validate='one_to_one')
     compared['review']=compared.rmse_recent>compared.rmse_archive*1.25
     compared.to_csv(out/'performance-monitor.csv',index=False)
-    atomic_json(out/'experiment.json',dict(created_at=now(),data_sha256=sha256(path),start=start,last_observed=str(df.date.max().date()),
+    atomic_json(out/'experiment.json',dict(created_at=now(),data_sha256=sha256(path),
+        evaluation_code_sha256=sha256(__file__),
+        cohort_code_sha256=sha256(Path(__file__).with_name('evaluation_cohorts.py')),
+        start=start,last_observed=str(df.date.max().date()),
         description='Frozen models; targets after training-data cutoff; model creation timestamp is distinct from training-data period; no retraining',models=timings,rows=len(result),
         cohorts={k:dict(rows=len(v),first_target=str(v.date.min().date()) if len(v) else None,last_target=str(v.date.max().date()) if len(v) else None) for k,v in populations.items()},
         legacy_contract='backtest.csv and scores.csv contain common_three only',

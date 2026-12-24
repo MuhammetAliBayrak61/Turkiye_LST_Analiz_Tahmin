@@ -1,0 +1,20 @@
+{
+  "version": "3b971275ca1d7ffe9d390190a99a68a79e20f8a399bf7905f194669de7482952",
+  "trained_at": "2026-12-05T11:32:43.233861+00:00",
+  "training_end_year": 2022,
+  "archive_end": "2025-12-27",
+  "model": "LSTM",
+  "mode": "province",
+  "scope": "province",
+  "features": [
+    "lst"
+  ],
+  "schema_version": 2,
+  "files": {
+    "province-LSTM.keras": "9f376ebc5b0dc1792eaaf96e0b45bce169020ee41012820f5958cb2026aef4f9",
+    "province-LSTM-preprocess.joblib": "8967077a575a3b2e0c0b6275f19052dfe53b1307a82d530264ea2d2ccee0e203"
+  },
+  "window": 24,
+  "input_width": 3,
+  "training_data_sha256": "41543010cb4f8648b23a7bb6431950003c4646f7f9ff643193761c1abe9864b6"
+}

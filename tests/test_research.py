@@ -4,9 +4,21 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from forecast import calendar,samples
+from forecast import calendar,samples,observed_targets
 
 class CalendarTests(unittest.TestCase):
+    def test_observed_targets_do_not_require_seasonal_naive(self):
+        meta=pd.DataFrame({'date':pd.to_datetime(['2024-01-01','2024-01-09','2025-01-01']),
+                           'baseline':[np.nan,20.,np.nan]})
+        mask=observed_targets(meta,np.array([10.,11.,12.]),2024,2025,pd.Series([True,True,True]))
+        self.assertEqual(mask.tolist(),[True,True,True])
+
+    def test_observed_targets_respect_years_holdout_and_missing_actuals(self):
+        meta=pd.DataFrame({'date':pd.to_datetime(['2023-12-27','2024-01-01','2025-01-01']),
+                           'baseline':[np.nan,np.nan,20.]})
+        mask=observed_targets(meta,np.array([10.,11.,np.nan]),2024,2025,pd.Series([True,False,True]))
+        self.assertEqual(mask.tolist(),[False,False,False])
+
     def test_year_boundary(self):
         periods=calendar(2025)
         i=periods.get_loc("2025-12-27")
@@ -43,5 +55,12 @@ class CalendarTests(unittest.TestCase):
             joined=expected.merge(output,on=["city","date","model","h"],validate="one_to_one")
             self.assertEqual(len(joined),len(expected))
             np.testing.assert_allclose(joined.prediction_x,joined.prediction_y,atol=.0001)
+
+    def test_temporal_cohort_metric_record_includes_signed_bias(self):
+        from evaluation_cohorts import metrics_with_bias
+        frame=pd.DataFrame({'actual':[10.,20.],'prediction':[13.,18.]})
+        score=metrics_with_bias(frame)
+        self.assertEqual(score['mae'],2.5)
+        self.assertEqual(score['bias'],.5)
 
 if __name__=="__main__":unittest.main()
